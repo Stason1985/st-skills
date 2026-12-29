@@ -1,11 +1,11 @@
-# ST Skills — all 21 skills in one command
+# ST Skills — all 26 skills in one command
 
-A collection of 21 AI agent skills (Claude Code, Codex, Cursor, Copilot, Windsurf).
+A collection of 26 AI agent skills (Claude Code, Codex, Cursor, Copilot, Windsurf).
 Every skill is a folder with a `SKILL.md`, a local CLI and an optional MCP endpoint. Everything runs offline.
 
 ## Install
 
-One command installs all 21 skills into `~/.agents/skills` (and `~/.claude/skills` if that folder exists):
+One command installs all 26 skills into `~/.agents/skills` (and `~/.claude/skills` if that folder exists):
 
 ```bash
 npx -y @szhmi/st-skills
@@ -29,7 +29,7 @@ Verify the installation:
 npx -y @szhmi/st-skills verify
 ```
 
-## All 21 skills
+## All 26 skills
 
 | Skill | npm | GitHub | MCP endpoint |
 | --- | --- | --- | --- |
@@ -48,12 +48,17 @@ npx -y @szhmi/st-skills verify
 | lead-qualifier | @szhmi/lead-qualifier-spru | Stason1985/lead-qualifier | https://spru-skills-mcp.spru.run/mcp/lead-qualifier/mcp |
 | research-brief | @szhmi/research-brief-spru | Stason1985/research-brief | https://spru-skills-mcp.spru.run/mcp/research-brief/mcp |
 | price-tracker | @szhmi/price-tracker-spru | Stason1985/price-tracker | https://spru-skills-mcp.spru.run/mcp/price-tracker/mcp |
-| trust-check | @szhmi/trust-check-spru | — (repository in preparation) | https://spru-skills-mcp.spru.run/mcp/trust-check/mcp |
-| text-humanizer | @szhmi/text-humanizer-spru | — (repository in preparation) | https://spru-skills-mcp.spru.run/mcp/text-humanizer/mcp |
-| model-router | @szhmi/model-router-spru | — (repository in preparation) | https://spru-skills-mcp.spru.run/mcp/model-router/mcp |
-| project-map | @szhmi/project-map-spru | — (repository in preparation) | https://spru-skills-mcp.spru.run/mcp/project-map/mcp |
+| trust-check | @szhmi/trust-check-spru | Stason1985/trust-check | https://spru-skills-mcp.spru.run/mcp/trust-check/mcp |
+| text-humanizer | @szhmi/text-humanizer-spru | Stason1985/text-humanizer | https://spru-skills-mcp.spru.run/mcp/text-humanizer/mcp |
+| model-router | @szhmi/model-router-spru | Stason1985/model-router | https://spru-skills-mcp.spru.run/mcp/model-router/mcp |
+| project-map | @szhmi/project-map-spru | Stason1985/project-map | https://spru-skills-mcp.spru.run/mcp/project-map/mcp |
 | minimal-code | @szhmi/minimal-code-spru | — (repository in preparation) | https://spru-skills-mcp.spru.run/mcp/minimal-code/mcp |
 | plan-verify | @szhmi/plan-verify-spru | — (repository in preparation) | https://spru-skills-mcp.spru.run/mcp/plan-verify/mcp |
+| office-docs | @szhmi/office-docs-spru | Stason1985/office-docs | https://spru-skills-mcp.spru.run/mcp/office-docs/mcp |
+| frontend-ui | @szhmi/frontend-ui-spru | Stason1985/frontend-ui | https://spru-skills-mcp.spru.run/mcp/frontend-ui/mcp |
+| browser-check | @szhmi/browser-check-spru | Stason1985/browser-check | https://spru-skills-mcp.spru.run/mcp/browser-check/mcp |
+| skill-mcp-builder | @szhmi/skill-mcp-builder-spru | Stason1985/skill-mcp-builder | https://spru-skills-mcp.spru.run/mcp/skill-mcp-builder/mcp |
+| deliverability | @szhmi/deliverability-spru | Stason1985/deliverability | https://spru-skills-mcp.spru.run/mcp/deliverability/mcp |
 
 MCP server with every endpoint: https://spru-skills-mcp.spru.run/
 Agent catalog: https://spru-skills-mcp.spru.run/.well-known/ai-catalog.json
