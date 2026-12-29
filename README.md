@@ -53,7 +53,7 @@ npx -y @szhmi/st-skills verify
 | model-router | @szhmi/model-router-spru | Stason1985/model-router | https://spru-skills-mcp.spru.run/mcp/model-router/mcp |
 | project-map | @szhmi/project-map-spru | Stason1985/project-map | https://spru-skills-mcp.spru.run/mcp/project-map/mcp |
 | minimal-code | @szhmi/minimal-code-spru | https://github.com/Stason1985/minimal-code | https://spru-skills-mcp.spru.run/mcp/minimal-code/mcp |
-| plan-verify | @szhmi/plan-verify-spru | — (репозиторий готовится) | https://spru-skills-mcp.spru.run/mcp/plan-verify/mcp |
+| plan-verify | @szhmi/plan-verify-spru | https://github.com/Stason1985/plan-verify | https://spru-skills-mcp.spru.run/mcp/plan-verify/mcp |
 | office-docs | @szhmi/office-docs-spru | Stason1985/office-docs | https://spru-skills-mcp.spru.run/mcp/office-docs/mcp |
 | frontend-ui | @szhmi/frontend-ui-spru | Stason1985/frontend-ui | https://spru-skills-mcp.spru.run/mcp/frontend-ui/mcp |
 | browser-check | @szhmi/browser-check-spru | Stason1985/browser-check | https://spru-skills-mcp.spru.run/mcp/browser-check/mcp |
