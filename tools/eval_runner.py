@@ -78,6 +78,17 @@ def output_keys(text: str) -> list[str]:
     return keys
 
 
+def declared_output_fields(manifest_text: str) -> set[str]:
+    """Поля, объявленные в output_schema.properties манифеста."""
+    m = re.search(r"output_schema:\n((?:[ ]+.*\n|\n)*)", manifest_text)
+    if not m:
+        return set()
+    body = m.group(1)
+    if not re.search(r"^\s{4}properties:\s*$", body, re.M):
+        return set()
+    return set(re.findall(r"^\s{4}([a-z_]+):", body, re.M))
+
+
 def eval_skill(skill_dir: Path) -> dict:
     """Проверить один навык по золотой фикстуре (по тем же правилам, что и platform/run_tests.py)."""
     name = skill_dir.name
@@ -126,13 +137,20 @@ def eval_skill(skill_dir: Path) -> dict:
             detail["network_code_found"] = net_hit.group(0)
     checks["read_only"] = True
 
-    # ключи вывода не должны появляться из ниоткуда
-    declared = set(re.findall(r"^\s{4}([a-z_]+):\s*$", mf, re.M))
+    # ключи вывода не должны появляться из ниоткуда.
+    # Проверка применима только к навыкам со структурированной схемой вывода
+    # (output_schema.properties). У навыков с человекочитаемым отчётом схема пуста,
+    # и строки «поле: значение» — это текст отчёта, а не поля API.
+    declared = declared_output_fields(mf)
     if gold and not detail.get("sha_mismatch"):
-        extra = [k for k in output_keys(gold.get("snapshot", ""))
-                 if k and k not in declared and k.lower() not in {"input", "demo", "text"}]
-        checks["no_invented_fields"] = not extra
-        detail["invented_fields"] = extra[:5]
+        if declared:
+            extra = [k for k in output_keys(gold.get("snapshot", ""))
+                     if k and k not in declared and k.lower() not in {"input", "demo", "text"}]
+            checks["no_invented_fields"] = not extra
+            detail["invented_fields"] = extra[:5]
+        else:
+            checks["no_invented_fields"] = True
+            detail["invented_fields_note"] = "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст"
 
     demo_out = run(script, ["--demo"])[1]
     checks["output_substantive"] = len(demo_out.strip()) >= 120

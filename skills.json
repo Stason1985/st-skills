@@ -38,7 +38,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -60,7 +60,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -82,7 +82,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -104,7 +104,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -126,7 +126,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -148,7 +148,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -170,7 +170,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -214,7 +214,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -236,7 +236,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -258,7 +258,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -280,7 +280,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -324,7 +324,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -368,7 +368,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -390,7 +390,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -431,7 +431,7 @@
       "free": false,
       "access": "pro",
       "status": "beta",
-      "evalScore": 100,
+      "evalScore": 92,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -456,7 +456,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -475,7 +475,7 @@
       "free": false,
       "access": "pro",
       "status": "beta",
-      "evalScore": 100,
+      "evalScore": 92,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -500,7 +500,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -519,10 +519,10 @@
       "free": false,
       "access": "pro",
       "status": "beta",
-      "evalScore": 100,
+      "evalScore": 92,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -544,7 +544,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -566,7 +566,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -588,7 +588,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -607,10 +607,10 @@
       "free": false,
       "access": "pro",
       "status": "beta",
-      "evalScore": 100,
+      "evalScore": 92,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -632,7 +632,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -676,7 +676,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -698,7 +698,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -717,10 +717,10 @@
       "free": true,
       "access": "free",
       "status": "beta",
-      "evalScore": 100,
+      "evalScore": 92,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -742,7 +742,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -761,10 +761,10 @@
       "free": true,
       "access": "free",
       "status": "beta",
-      "evalScore": 100,
+      "evalScore": 92,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -786,7 +786,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -830,7 +830,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -852,7 +852,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -874,7 +874,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -896,7 +896,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -918,7 +918,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -940,7 +940,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -981,10 +981,10 @@
       "free": false,
       "access": "pro",
       "status": "beta",
-      "evalScore": 100,
+      "evalScore": 92,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1003,7 +1003,7 @@
       "free": false,
       "access": "pro",
       "status": "beta",
-      "evalScore": 100,
+      "evalScore": 92,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -1028,7 +1028,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1050,7 +1050,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1072,7 +1072,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1094,7 +1094,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1138,7 +1138,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1160,7 +1160,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1182,7 +1182,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1201,10 +1201,10 @@
       "free": false,
       "access": "pro",
       "status": "beta",
-      "evalScore": 92,
+      "evalScore": 86,
       "permissions": {
         "network": true,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1226,7 +1226,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1248,7 +1248,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1270,7 +1270,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1292,7 +1292,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1311,10 +1311,10 @@
       "free": false,
       "access": "pro",
       "status": "beta",
-      "evalScore": 100,
+      "evalScore": 92,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1336,7 +1336,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1377,10 +1377,10 @@
       "free": true,
       "access": "free",
       "status": "beta",
-      "evalScore": 100,
+      "evalScore": 92,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1402,7 +1402,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1424,7 +1424,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1490,7 +1490,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1512,7 +1512,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1534,7 +1534,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1556,7 +1556,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1578,7 +1578,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1600,7 +1600,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1644,7 +1644,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1666,7 +1666,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1688,7 +1688,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1710,7 +1710,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1732,7 +1732,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1754,7 +1754,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1773,7 +1773,7 @@
       "free": false,
       "access": "pro",
       "status": "beta",
-      "evalScore": 100,
+      "evalScore": 92,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -1795,10 +1795,10 @@
       "free": false,
       "access": "pro",
       "status": "beta",
-      "evalScore": 100,
+      "evalScore": 92,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1820,7 +1820,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1850,7 +1850,7 @@
       "evalScore": 100,
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
