@@ -9,15 +9,15 @@
 
 | Блок | Навыков | Цена | Для кого |
 |---|---|---|---|
-| **Маркетинг и контент-продвижение** (`marketing`) | 13 | 0 ₽ | 13 навыков |
-| **Продажи и outreach** (`sales`) | 6 | 0 ₽ | 6 навыков |
-| **Качество веба** (`web-quality`) | 10 | 0 ₽ | 10 навыков |
-| **Данные и аналитика** (`data`) | 12 | 0 ₽ | 12 навыков |
-| **Финансы и расчёты** (`finance`) | 5 | 0 ₽ | 5 навыков |
-| **Операции и планирование** (`ops`) | 6 | 0 ₽ | 6 навыков |
-| **Инфраструктура агента** (`agent-infra`) | 10 | 0 ₽ | 10 навыков |
-| **Контент и документы** (`content`) | 14 | 0 ₽ | 14 навыков |
-| **Безопасность и риск** (`risk`) | 7 | 0 ₽ | 7 навыков |
+| **Маркетинг и контент-продвижение** (`marketing`) | 13 | входит в Pro | 13 навыков |
+| **Продажи и outreach** (`sales`) | 6 | входит в Pro | 6 навыков |
+| **Качество веба** (`web-quality`) | 10 | входит в Pro | 10 навыков |
+| **Данные и аналитика** (`data`) | 12 | входит в Pro | 12 навыков |
+| **Финансы и расчёты** (`finance`) | 5 | входит в Pro | 5 навыков |
+| **Операции и планирование** (`ops`) | 6 | входит в Pro | 6 навыков |
+| **Инфраструктура агента** (`agent-infra`) | 10 | входит в Pro | 10 навыков |
+| **Контент и документы** (`content`) | 14 | входит в Pro | 14 навыков |
+| **Безопасность и риск** (`risk`) | 7 | входит в Pro | 7 навыков |
 
 Полный состав — таблица ниже и в `skills.json`.
 
@@ -108,89 +108,89 @@ npx -y skills add Stason1985/st-skills
 
 | Навык | Блок | npm-пакет | Цена |
 |---|---|---|---|
-| `api-client-generator` | Инфраструктура агента | `api-client-generator-spru` | 1490 ₽ |
-| `code-redundancy-auditor` | Инфраструктура агента | `code-redundancy-auditor-spru` | 1490 ₽ |
-| `ffmpeg-recipe` | Инфраструктура агента | `ffmpeg-recipe-spru` | 1490 ₽ |
-| `json-schema-generator` | Инфраструктура агента | `json-schema-generator-spru` | 1490 ₽ |
-| `llm-model-router` | Инфраструктура агента | `llm-model-router-spru` | 1490 ₽ |
-| `mcp-skill-builder` | Инфраструктура агента | `mcp-skill-builder-spru` | 1490 ₽ |
-| `semver-check` | Инфраструктура агента | `semver-check-spru` | 1490 ₽ |
-| `subtitle-srt` | Инфраструктура агента | `subtitle-srt-spru` | 1490 ₽ |
-| `test-case-generator` | Инфраструктура агента | `test-case-generator-spru` | 1490 ₽ |
-| `video-studio` | Инфраструктура агента | `video-studio-spru` | 1490 ₽ |
-| `competitor-deep-dive` | Контент и документы | `competitor-deep-dive-spru` | 990 ₽ |
-| `demand-trends` | Контент и документы | `demand-trends-spru` | 990 ₽ |
-| `document-extractor` | Контент и документы | `document-extractor-spru` | 990 ₽ |
-| `docx-writer` | Контент и документы | `docx-writer-spru` | 990 ₽ |
-| `growth-plan-90d` | Контент и документы | `growth-plan-90d-spru` | 990 ₽ |
-| `markdown-toc` | Контент и документы | `markdown-toc-spru` | 990 ₽ |
-| `meeting-notes-summarizer` | Контент и документы | `meeting-notes-summarizer-spru` | 990 ₽ |
-| `office-doc-generator` | Контент и документы | `office-doc-generator-spru` | 990 ₽ |
-| `pdf-report-builder` | Контент и документы | `pdf-report-builder-spru` | 0 ₽ |
-| `plain-translate` | Контент и документы | `plain-translate-spru` | 990 ₽ |
-| `storyboard-card-writer` | Контент и документы | `storyboard-card-writer-spru` | 990 ₽ |
-| `tam-sam-som-calculator` | Контент и документы | `tam-sam-som-calculator-spru` | 990 ₽ |
-| `text-summarizer` | Контент и документы | `text-summarizer-spru` | 990 ₽ |
-| `tone-of-voice-editor` | Контент и документы | `tone-of-voice-editor-spru` | 990 ₽ |
-| `anomaly-scan` | Данные и аналитика | `anomaly-scan-spru` | 1490 ₽ |
-| `cohort` | Данные и аналитика | `cohort-spru` | 1490 ₽ |
-| `correlation-scan` | Данные и аналитика | `correlation-scan-spru` | 1490 ₽ |
-| `data-dictionary` | Данные и аналитика | `data-dictionary-spru` | 1490 ₽ |
-| `log-parser` | Данные и аналитика | `log-parser-spru` | 1490 ₽ |
-| `metric-defs` | Данные и аналитика | `metric-defs-spru` | 1490 ₽ |
-| `pivot` | Данные и аналитика | `pivot-spru` | 1490 ₽ |
-| `spreadsheet-insight-analyzer` | Данные и аналитика | `spreadsheet-insight-analyzer-spru` | 1490 ₽ |
-| `sql-explainer-optimizer` | Данные и аналитика | `sql-explainer-optimizer-spru` | 1490 ₽ |
-| `sql-migration-planner` | Данные и аналитика | `sql-migration-planner-spru` | 1490 ₽ |
-| `top-n-report` | Данные и аналитика | `top-n-report-spru` | 1490 ₽ |
-| `xlsx-formulas` | Данные и аналитика | `xlsx-formulas-spru` | 1490 ₽ |
-| `budget-check` | Финансы и расчёты | `budget-check-spru` | 990 ₽ |
-| `expense-categorizer` | Финансы и расчёты | `expense-categorizer-spru` | 990 ₽ |
-| `forecast-simple` | Финансы и расчёты | `forecast-simple-spru` | 990 ₽ |
-| `invoice-generator` | Финансы и расчёты | `invoice-generator-spru` | 990 ₽ |
-| `unit-economics-calculator` | Финансы и расчёты | `unit-economics-calculator-spru` | 990 ₽ |
-| `ad-copy-generator` | Маркетинг и контент-продвижение | `ad-copy-generator-spru` | 1490 ₽ |
-| `blog-outline-builder` | Маркетинг и контент-продвижение | `blog-outline-builder-spru` | 1490 ₽ |
-| `brand-system` | Маркетинг и контент-продвижение | `brand-system-spru` | 1490 ₽ |
-| `motion-rules` | Маркетинг и контент-продвижение | `motion-rules-spru` | 1490 ₽ |
-| `newsletter-draft-writer` | Маркетинг и контент-продвижение | `newsletter-draft-writer-spru` | 1490 ₽ |
-| `palette-from-image` | Маркетинг и контент-продвижение | `palette-from-image-spru` | 1490 ₽ |
-| `pr-description` | Маркетинг и контент-продвижение | `pr-description-spru` | 1490 ₽ |
-| `redirect-map` | Маркетинг и контент-продвижение | `redirect-map-spru` | 1490 ₽ |
-| `robots-txt-generator` | Маркетинг и контент-продвижение | `robots-txt-generator-spru` | 1490 ₽ |
-| `sitemap-xml-generator` | Маркетинг и контент-продвижение | `sitemap-xml-generator-spru` | 1490 ₽ |
-| `style-guide` | Маркетинг и контент-продвижение | `style-guide-spru` | 1490 ₽ |
-| `svg-icon-gen` | Маркетинг и контент-продвижение | `svg-icon-gen-spru` | 1490 ₽ |
-| `thumbnail-plan` | Маркетинг и контент-продвижение | `thumbnail-plan-spru` | 1490 ₽ |
-| `calendar-plan` | Операции и планирование | `calendar-plan-spru` | 990 ₽ |
-| `decision-log` | Операции и планирование | `decision-log-spru` | 990 ₽ |
-| `market-research-report` | Операции и планирование | `market-research-report-spru` | 990 ₽ |
-| `okr-drafting-assistant` | Операции и планирование | `okr-drafting-assistant-spru` | 990 ₽ |
-| `plan-verification-check` | Операции и планирование | `plan-verification-check-spru` | 990 ₽ |
-| `project-map` | Операции и планирование | `project-map-spru` | 990 ₽ |
-| `citation-fact-checker` | Безопасность и риск | `citation-fact-checker-spru` | 1490 ₽ |
-| `deliverability` | Безопасность и риск | `deliverability-spru` | 1490 ₽ |
-| `i18n-audit` | Безопасность и риск | `i18n-audit-spru` | 1490 ₽ |
-| `pii-redactor` | Безопасность и риск | `pii-redactor-spru` | 1490 ₽ |
-| `secrets-scan` | Безопасность и риск | `secrets-scan-spru` | 1490 ₽ |
-| `survey-parse` | Безопасность и риск | `survey-parse-spru` | 1490 ₽ |
-| `trust-signal-auditor` | Безопасность и риск | `trust-signal-auditor-spru` | 1490 ₽ |
-| `cold-call-script-writer` | Продажи и outreach | `cold-call-script-writer-spru` | 1490 ₽ |
-| `cold-email-writer` | Продажи и outreach | `cold-email-writer-spru` | 1490 ₽ |
-| `lead-scoring-rubric` | Продажи и outreach | `lead-scoring-rubric-spru` | 1490 ₽ |
-| `price-monitoring-tracker` | Продажи и outreach | `price-monitoring-tracker-spru` | 1490 ₽ |
-| `pricing-page-copywriter` | Продажи и outreach | `pricing-page-copywriter-spru` | 1490 ₽ |
-| `quote-calc` | Продажи и outreach | `quote-calc-spru` | 1490 ₽ |
-| `a11y-audit` | Качество веба | `a11y-audit-spru` | 1490 ₽ |
-| `browser-qa-check` | Качество веба | `browser-qa-check-spru` | 1490 ₽ |
-| `content-audit` | Качество веба | `content-audit-spru` | 0 ₽ |
-| `design-audit` | Качество веба | `design-audit-spru` | 1490 ₽ |
-| `frontend-ui-review` | Качество веба | `frontend-ui-review-spru` | 1490 ₽ |
-| `keyword-research` | Качество веба | `keyword-research-spru` | 0 ₽ |
-| `landing-composer` | Качество веба | `landing-composer-spru` | 1490 ₽ |
-| `landing-page-anatomy` | Качество веба | `landing-page-anatomy-spru` | 0 ₽ |
-| `seo-audit` | Качество веба | `seo-audit-spru` | 0 ₽ |
-| `web-performance-auditor` | Качество веба | `web-performance-auditor-spru` | 1490 ₽ |
+| `api-client-generator` | Инфраструктура агента | `api-client-generator-spru` | Pro |
+| `code-redundancy-auditor` | Инфраструктура агента | `code-redundancy-auditor-spru` | Pro |
+| `ffmpeg-recipe` | Инфраструктура агента | `ffmpeg-recipe-spru` | Pro |
+| `json-schema-generator` | Инфраструктура агента | `json-schema-generator-spru` | Pro |
+| `llm-model-router` | Инфраструктура агента | `llm-model-router-spru` | Pro |
+| `mcp-skill-builder` | Инфраструктура агента | `mcp-skill-builder-spru` | Pro |
+| `semver-check` | Инфраструктура агента | `semver-check-spru` | Pro |
+| `subtitle-srt` | Инфраструктура агента | `subtitle-srt-spru` | Pro |
+| `test-case-generator` | Инфраструктура агента | `test-case-generator-spru` | Pro |
+| `video-studio` | Инфраструктура агента | `video-studio-spru` | Pro |
+| `competitor-deep-dive` | Контент и документы | `competitor-deep-dive-spru` | Pro |
+| `demand-trends` | Контент и документы | `demand-trends-spru` | Pro |
+| `document-extractor` | Контент и документы | `document-extractor-spru` | Pro |
+| `docx-writer` | Контент и документы | `docx-writer-spru` | Pro |
+| `growth-plan-90d` | Контент и документы | `growth-plan-90d-spru` | Pro |
+| `markdown-toc` | Контент и документы | `markdown-toc-spru` | Pro |
+| `meeting-notes-summarizer` | Контент и документы | `meeting-notes-summarizer-spru` | Pro |
+| `office-doc-generator` | Контент и документы | `office-doc-generator-spru` | Pro |
+| `pdf-report-builder` | Контент и документы | `pdf-report-builder-spru` | Free |
+| `plain-translate` | Контент и документы | `plain-translate-spru` | Pro |
+| `storyboard-card-writer` | Контент и документы | `storyboard-card-writer-spru` | Pro |
+| `tam-sam-som-calculator` | Контент и документы | `tam-sam-som-calculator-spru` | Pro |
+| `text-summarizer` | Контент и документы | `text-summarizer-spru` | Pro |
+| `tone-of-voice-editor` | Контент и документы | `tone-of-voice-editor-spru` | Pro |
+| `anomaly-scan` | Данные и аналитика | `anomaly-scan-spru` | Pro |
+| `cohort` | Данные и аналитика | `cohort-spru` | Pro |
+| `correlation-scan` | Данные и аналитика | `correlation-scan-spru` | Pro |
+| `data-dictionary` | Данные и аналитика | `data-dictionary-spru` | Pro |
+| `log-parser` | Данные и аналитика | `log-parser-spru` | Pro |
+| `metric-defs` | Данные и аналитика | `metric-defs-spru` | Pro |
+| `pivot` | Данные и аналитика | `pivot-spru` | Pro |
+| `spreadsheet-insight-analyzer` | Данные и аналитика | `spreadsheet-insight-analyzer-spru` | Pro |
+| `sql-explainer-optimizer` | Данные и аналитика | `sql-explainer-optimizer-spru` | Pro |
+| `sql-migration-planner` | Данные и аналитика | `sql-migration-planner-spru` | Pro |
+| `top-n-report` | Данные и аналитика | `top-n-report-spru` | Pro |
+| `xlsx-formulas` | Данные и аналитика | `xlsx-formulas-spru` | Pro |
+| `budget-check` | Финансы и расчёты | `budget-check-spru` | Pro |
+| `expense-categorizer` | Финансы и расчёты | `expense-categorizer-spru` | Pro |
+| `forecast-simple` | Финансы и расчёты | `forecast-simple-spru` | Pro |
+| `invoice-generator` | Финансы и расчёты | `invoice-generator-spru` | Pro |
+| `unit-economics-calculator` | Финансы и расчёты | `unit-economics-calculator-spru` | Pro |
+| `ad-copy-generator` | Маркетинг и контент-продвижение | `ad-copy-generator-spru` | Pro |
+| `blog-outline-builder` | Маркетинг и контент-продвижение | `blog-outline-builder-spru` | Pro |
+| `brand-system` | Маркетинг и контент-продвижение | `brand-system-spru` | Pro |
+| `motion-rules` | Маркетинг и контент-продвижение | `motion-rules-spru` | Pro |
+| `newsletter-draft-writer` | Маркетинг и контент-продвижение | `newsletter-draft-writer-spru` | Pro |
+| `palette-from-image` | Маркетинг и контент-продвижение | `palette-from-image-spru` | Pro |
+| `pr-description` | Маркетинг и контент-продвижение | `pr-description-spru` | Pro |
+| `redirect-map` | Маркетинг и контент-продвижение | `redirect-map-spru` | Pro |
+| `robots-txt-generator` | Маркетинг и контент-продвижение | `robots-txt-generator-spru` | Pro |
+| `sitemap-xml-generator` | Маркетинг и контент-продвижение | `sitemap-xml-generator-spru` | Pro |
+| `style-guide` | Маркетинг и контент-продвижение | `style-guide-spru` | Pro |
+| `svg-icon-gen` | Маркетинг и контент-продвижение | `svg-icon-gen-spru` | Pro |
+| `thumbnail-plan` | Маркетинг и контент-продвижение | `thumbnail-plan-spru` | Pro |
+| `calendar-plan` | Операции и планирование | `calendar-plan-spru` | Pro |
+| `decision-log` | Операции и планирование | `decision-log-spru` | Pro |
+| `market-research-report` | Операции и планирование | `market-research-report-spru` | Pro |
+| `okr-drafting-assistant` | Операции и планирование | `okr-drafting-assistant-spru` | Pro |
+| `plan-verification-check` | Операции и планирование | `plan-verification-check-spru` | Pro |
+| `project-map` | Операции и планирование | `project-map-spru` | Pro |
+| `citation-fact-checker` | Безопасность и риск | `citation-fact-checker-spru` | Pro |
+| `deliverability` | Безопасность и риск | `deliverability-spru` | Pro |
+| `i18n-audit` | Безопасность и риск | `i18n-audit-spru` | Pro |
+| `pii-redactor` | Безопасность и риск | `pii-redactor-spru` | Pro |
+| `secrets-scan` | Безопасность и риск | `secrets-scan-spru` | Pro |
+| `survey-parse` | Безопасность и риск | `survey-parse-spru` | Pro |
+| `trust-signal-auditor` | Безопасность и риск | `trust-signal-auditor-spru` | Pro |
+| `cold-call-script-writer` | Продажи и outreach | `cold-call-script-writer-spru` | Pro |
+| `cold-email-writer` | Продажи и outreach | `cold-email-writer-spru` | Pro |
+| `lead-scoring-rubric` | Продажи и outreach | `lead-scoring-rubric-spru` | Pro |
+| `price-monitoring-tracker` | Продажи и outreach | `price-monitoring-tracker-spru` | Pro |
+| `pricing-page-copywriter` | Продажи и outreach | `pricing-page-copywriter-spru` | Pro |
+| `quote-calc` | Продажи и outreach | `quote-calc-spru` | Pro |
+| `a11y-audit` | Качество веба | `a11y-audit-spru` | Pro |
+| `browser-qa-check` | Качество веба | `browser-qa-check-spru` | Pro |
+| `content-audit` | Качество веба | `content-audit-spru` | Free |
+| `design-audit` | Качество веба | `design-audit-spru` | Pro |
+| `frontend-ui-review` | Качество веба | `frontend-ui-review-spru` | Pro |
+| `keyword-research` | Качество веба | `keyword-research-spru` | Free |
+| `landing-composer` | Качество веба | `landing-composer-spru` | Pro |
+| `landing-page-anatomy` | Качество веба | `landing-page-anatomy-spru` | Free |
+| `seo-audit` | Качество веба | `seo-audit-spru` | Free |
+| `web-performance-auditor` | Качество веба | `web-performance-auditor-spru` | Pro |
 
 ## Телеметрия
 
