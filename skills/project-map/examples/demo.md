@@ -11,7 +11,7 @@ python3 scripts/project_map.py --demo
 ```
 # Карта проекта
 
-- Корень: `/tmp/tmpgfeyo1hy`
+- Корень: `/tmp/tmpmow811w2`
 - Файлов: 6, модулей: 6, строк: 13
 
 ## Языки

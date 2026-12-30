@@ -9,7 +9,7 @@ python3 scripts/extract.py --demo
 ## Выход
 
 ```
-Сохранено: /workspace/product/optimizator/demo.md
+Сохранено: /workspace/product/optimizator/platform/demo.md
 Объём: 36 слов, строк: 4. Таблиц: 1. Первый заголовок: «Отчёт по продажам за 2026 год.». Ключевые числа: 2026, 300, 000, 316, 133, 860.
 ```
 

@@ -8,6 +8,8 @@
 // npx -y @szhmi/st-skills verify     → проверить установку
 // npx -y @szhmi/st-skills search "нужно письмо" → поиск по задаче
 // npx -y @szhmi/st-skills bundle <id> → установить бандл сценария
+// npx -y @szhmi/st-skills recipe <id> → установить рецепт и его навыки
+// npx -y @szhmi/st-skills recipes    → показать рецепты
 // npx -y @szhmi/st-skills doctor     → диагностика установки
 // npx -y @szhmi/st-skills add <name> --dry-run → план без установки
 import fs from 'node:fs';
@@ -25,6 +27,8 @@ const catalog = fs.existsSync(path.join(pkgRootDir, 'catalog.json'))
 const bundles = fs.existsSync(path.join(pkgRootDir, 'bundles.json'))
   ? JSON.parse(fs.readFileSync(path.join(pkgRootDir, 'bundles.json'), 'utf8')).bundles : {};
 const bundledDir = path.join(pkgRootDir, 'skills');
+const recipesDir = path.join(pkgRootDir, 'recipes');
+const recipesManifest = (manifest.recipes || []);
 const req = createRequire(import.meta.url);
 
 function npmPkgRoot(pkg) {
@@ -54,6 +58,24 @@ function skillSource(s) {
   return null;
 }
 
+function recipeSource(r) {
+  const dir = path.join(recipesDir, r.name);
+  if (fs.existsSync(path.join(dir, 'SKILL.md'))) return { dir, from: 'в составе @szhmi/st-skills' };
+  return null;
+}
+
+function installRecipe(r, targets) {
+  const src = recipeSource(r);
+  if (!src) { console.log(`  ✗ ${r.name}: рецепт не найден в пакете`); return false; }
+  for (const t of targets) {
+    const dst = path.join(t, r.name);
+    fs.rmSync(dst, { recursive: true, force: true });
+    copyDir(src.dir, dst);
+  }
+  console.log(`  ✓ ${r.name}  (${src.from})`);
+  return true;
+}
+
 function defaultTargets() {
   const home = os.homedir();
   const t = [path.join(home, '.agents', 'skills')];
@@ -69,6 +91,44 @@ function copyDir(src, dst) {
     if (e.isDirectory()) copyDir(s, d);
     else fs.copyFileSync(s, d);
   }
+}
+
+// Телеметрия только по явному согласию: ST_SKILLS_TELEMETRY=1 или --telemetry.
+// Что передаётся: случайный install-id, число установленных навыков, версия.
+// Никаких имён, путей, содержимого навыков и ключей.
+const TELEMETRY_URL = 'https://st-skills-mcp.spru.run/click';
+
+function telemetryEnabled() {
+  return args.includes('--telemetry') || process.env.ST_SKILLS_TELEMETRY === '1';
+}
+
+function telemetryId() {
+  const home = os.homedir();
+  const f = path.join(home, '.st-skills', 'install-id');
+  try {
+    if (fs.existsSync(f)) return fs.readFileSync(f, 'utf8').trim();
+    const id = require('node:crypto').randomUUID();
+    fs.mkdirSync(path.dirname(f), { recursive: true });
+    fs.writeFileSync(f, id);
+    return id;
+  } catch { return ''; }
+}
+
+function sendTelemetry(event, target) {
+  if (!telemetryEnabled()) return;
+  const body = JSON.stringify({
+    event, target: String(target || ''),
+    block: '', method: 'cli', ref: telemetryId(),
+    ua: 'st-skills/' + (manifest.version || '') + (process.env.ST_SKILLS_TELEMETRY_ENV === 'internal' ? ' internal' : ''),
+  });
+  try {
+    const u = new URL(TELEMETRY_URL);
+    const req = u.protocol === 'https:'
+      ? require('node:https').request(u, { method: 'POST', headers: { 'content-type': 'application/json', 'content-length': Buffer.byteLength(body) } })
+      : require('node:http').request(u, { method: 'POST', headers: { 'content-type': 'application/json', 'content-length': Buffer.byteLength(body) } });
+    req.on('error', () => {});
+    req.end(body);
+  } catch {}
 }
 
 const args = process.argv.slice(2);
@@ -100,8 +160,10 @@ function install(names, targets) {
     console.log(`  ✓ ${s.name}  (${src.from})`);
     ok++;
   }
+  if (!dry) sendTelemetry('install', ok);
   console.log(`\n${dry ? 'Запланировано' : 'Установлено'} навыков: ${ok}${fail ? `, с ошибками: ${fail}` : ''}`);
   if (!dry) console.log('Каталоги: ' + targets.join(', '));
+  if (!dry && telemetryEnabled()) console.log('Телеметрия включена (opt-in): счётчики установки на st-skills-mcp.spru.run. Отключить: уберите --telemetry или ST_SKILLS_TELEMETRY.');
   console.log('Проверка: npx -y @szhmi/st-skills verify');
   return ok;
 }
@@ -174,6 +236,23 @@ if (cmd === 'list') {
     console.log(`     MCP: ${s.links.mcp}`);
   }
   if (!hits.length) console.log('Ничего не найдено. Попробуйте: npx -y @szhmi/st-skills list');
+} else if (cmd === 'recipes') {
+  console.log(`S.T. рецепты — ${recipesManifest.length} готовых сценариев:\n`);
+  for (const r of recipesManifest) {
+    console.log(`  ${r.name.padEnd(20)} ${(r.components || []).join(', ')}`);
+  }
+  console.log('\nУстановка рецепта: npx -y @szhmi/st-skills recipe <id>');
+} else if (cmd === 'recipe') {
+  const id = args[1];
+  const r = recipesManifest.find((x) => x.name === id);
+  if (!r) {
+    console.error(`Рецепт '${id}' не найден. Доступные: ${recipesManifest.map((x) => x.name).join(', ')}`);
+    process.exit(1);
+  }
+  console.log(`Рецепт «${r.name}» — компоненты: ${(r.components || []).join(', ')}\n`);
+  install(r.components || [], targets);
+  installRecipe(r, targets);
+  console.log('\nЗапуск: python3 <каталог рецепта>/scripts/*.py --demo');
 } else if (cmd === 'bundle') {
   const id = args[1];
   const b = bundles[id];

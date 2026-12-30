@@ -90,11 +90,11 @@
       "id": "web-quality",
       "title": "Качество веба",
       "what": "Аудиты, доступность и производительность сайта",
-      "who": "8 навыков",
+      "who": "10 навыков",
       "packNpm": "@szhmi/pack-web-quality",
-      "count": 8,
+      "count": 10,
       "priceRub": 1490,
-      "perSkillRub": 186,
+      "perSkillRub": 149,
       "skills": [
         {
           "name": "a11y-audit"
@@ -112,17 +112,23 @@
           "name": "frontend-ui-review"
         },
         {
+          "name": "keyword-research"
+        },
+        {
           "name": "landing-composer"
         },
         {
           "name": "landing-page-anatomy"
         },
         {
+          "name": "seo-audit"
+        },
+        {
           "name": "web-performance-auditor"
         }
       ],
       "perSkillRubSingle": 990,
-      "saveRub": 6430
+      "saveRub": 8410
     },
     {
       "id": "data",
@@ -373,7 +379,7 @@
   ],
   "pricing": {
     "note": "Тариф вместо 81 отдельной покупки: один платёж — один ключ.",
-    "fullCollectionNote": "Полная коллекция: 81 навыков одним установщиком",
+    "fullCollectionNote": "Полная коллекция: 83 навыков и 1 рецептов одним установщиком",
     "tiers": [
       {
         "id": "free",
@@ -382,28 +388,28 @@
         "period": "навсегда",
         "what": "Базовые навыки, установка одной командой, без регистрации и без ключа",
         "includes": [
-          "ad-copy-generator",
+          "seo-audit",
+          "landing-page-anatomy",
+          "keyword-research",
+          "content-audit",
+          "pdf-report-builder",
           "cold-email-writer",
           "text-summarizer",
-          "content-audit",
           "markdown-toc",
-          "price-monitoring-tracker",
-          "decision-log",
-          "meeting-notes-summarizer",
           "secrets-scan",
-          "browser-qa-check"
+          "decision-log"
         ],
         "skills": [
-          "ad-copy-generator",
+          "seo-audit",
+          "landing-page-anatomy",
+          "keyword-research",
+          "content-audit",
+          "pdf-report-builder",
           "cold-email-writer",
           "text-summarizer",
-          "content-audit",
           "markdown-toc",
-          "price-monitoring-tracker",
-          "decision-log",
-          "meeting-notes-summarizer",
           "secrets-scan",
-          "browser-qa-check"
+          "decision-log"
         ]
       },
       {
@@ -445,6 +451,7 @@
           "i18n-audit",
           "invoice-generator",
           "json-schema-generator",
+          "keyword-research",
           "landing-composer",
           "landing-page-anatomy",
           "lead-scoring-rubric",
@@ -474,6 +481,7 @@
           "robots-txt-generator",
           "secrets-scan",
           "semver-check",
+          "seo-audit",
           "sitemap-xml-generator",
           "spreadsheet-insight-analyzer",
           "sql-explainer-optimizer",
@@ -493,7 +501,11 @@
           "unit-economics-calculator",
           "video-studio",
           "web-performance-auditor",
-          "xlsx-formulas"
+          "xlsx-formulas",
+          "seo-audit-4"
+        ],
+        "recipes": [
+          "seo-audit-4"
         ]
       },
       {
@@ -535,6 +547,7 @@
           "i18n-audit",
           "invoice-generator",
           "json-schema-generator",
+          "keyword-research",
           "landing-composer",
           "landing-page-anatomy",
           "lead-scoring-rubric",
@@ -564,6 +577,7 @@
           "robots-txt-generator",
           "secrets-scan",
           "semver-check",
+          "seo-audit",
           "sitemap-xml-generator",
           "spreadsheet-insight-analyzer",
           "sql-explainer-optimizer",
@@ -588,16 +602,19 @@
       }
     ],
     "starterPack": [
-      "ad-copy-generator",
+      "seo-audit",
+      "landing-page-anatomy",
+      "keyword-research",
+      "content-audit",
+      "pdf-report-builder",
       "cold-email-writer",
       "text-summarizer",
-      "content-audit",
       "markdown-toc",
-      "price-monitoring-tracker",
-      "decision-log",
-      "meeting-notes-summarizer",
       "secrets-scan",
-      "browser-qa-check"
+      "decision-log"
+    ],
+    "recipes": [
+      "seo-audit-4"
     ]
   }
 }

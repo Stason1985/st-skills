@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "generated": "auto",
-  "count": 81,
+  "count": 83,
   "skills": [
     {
       "name": "a11y-audit",
@@ -785,8 +785,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 1490,
-      "agent_price_rub": 4,
+      "price_rub": 0,
+      "agent_price_rub": 0,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -914,8 +914,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 1490,
-      "agent_price_rub": 4,
+      "price_rub": 0,
+      "agent_price_rub": 0,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -1102,8 +1102,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 990,
-      "agent_price_rub": 3,
+      "price_rub": 0,
+      "agent_price_rub": 0,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -1910,6 +1910,70 @@
       }
     },
     {
+      "name": "keyword-research",
+      "slug": "keyword-research",
+      "task": "Keyword Research — семантика страницы",
+      "description": "Собирает семантику страницы из видимого текста: частотность униграмм и биграмм, вес заголовков, title и description, плотность ключевых слов и рекомендации — какие термины вынести в title, где перебор. Keywords: семантика страницы, ключевые слова, частотность запросов, keyword research, что вынести в title.",
+      "triggers": [
+        "понять, какие термины реально есть на странице, без обращения к внешним сервисам;",
+        "найти перебор плотности: где ключевое слово повторяется слишком часто;",
+        "решить, что вынести в title и description;",
+        "собрать ядро запросов перед правкой текста."
+      ],
+      "capabilities": [
+        "`--file FILE` — HTML-файл для разбора;",
+        "`--out FILE` — сохранить Markdown-отчёт;",
+        "`--json` — вывод в JSON;",
+        "`--demo` — офлайн-пример;",
+        "`--self-test` — самопроверка."
+      ],
+      "block": "web-quality",
+      "category": "web-quality",
+      "subgroup": "",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 0,
+      "agent_price_rub": 0,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "keyword-research-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/keyword-research/mcp",
+        "page": "https://st-skills.ru/skills/keyword-research/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/keyword-research"
+      }
+    },
+    {
       "name": "landing-composer",
       "slug": "landing-composer",
       "task": "Landing Composer — сборка лендинга из брифа",
@@ -1975,8 +2039,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 1490,
-      "agent_price_rub": 4,
+      "price_rub": 0,
+      "agent_price_rub": 0,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -2216,8 +2280,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 990,
-      "agent_price_rub": 3,
+      "price_rub": 0,
+      "agent_price_rub": 0,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -2795,8 +2859,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 990,
-      "agent_price_rub": 3,
+      "price_rub": 0,
+      "agent_price_rub": 0,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -3506,8 +3570,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 1490,
-      "agent_price_rub": 4,
+      "price_rub": 0,
+      "agent_price_rub": 0,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -3607,6 +3671,70 @@
         "mcp": "https://st-skills-mcp.spru.run/mcp/semver-check/mcp",
         "page": "https://st-skills.ru/skills/semver-check/",
         "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/semver-check"
+      }
+    },
+    {
+      "name": "seo-audit",
+      "slug": "seo-audit",
+      "task": "SEO Audit — технический аудит страницы",
+      "description": "Проверяет HTML-страницу на технические SEO-ошибки: title, description, canonical, robots, viewport, Open Graph, язык, заголовки, alt у картинок, якорные тексты и порядок H1-H3. Выдаёт список замечаний с приоритетами P0-P2. Keywords: техническое SEO, аудит SEO, SEO-проверка, seo audit, технический аудит сайта.",
+      "triggers": [
+        "проверить HTML-страницу до публикации: есть ли title, description, canonical, viewport, alt;",
+        "найти технические SEO-ошибки с приоритетом: что чинить первым;",
+        "проверить порядок заголовков H1-H3, Open Graph и язык страницы;",
+        "прогнать страницу как вход рецепта «SEO-аудит за 4 шага»."
+      ],
+      "capabilities": [
+        "`--file FILE` — HTML-файл для проверки;",
+        "`--out FILE` — сохранить Markdown-отчёт;",
+        "`--json` — вывод в JSON;",
+        "`--demo` — офлайн-пример;",
+        "`--self-test` — самопроверка."
+      ],
+      "block": "web-quality",
+      "category": "web-quality",
+      "subgroup": "audits",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 0,
+      "agent_price_rub": 0,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "seo-audit-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/seo-audit/mcp",
+        "page": "https://st-skills.ru/skills/seo-audit/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/seo-audit"
       }
     },
     {
@@ -4283,8 +4411,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 990,
-      "agent_price_rub": 3,
+      "price_rub": 0,
+      "agent_price_rub": 0,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -4801,6 +4929,51 @@
       }
     }
   ],
+  "recipes": [
+    {
+      "name": "seo-audit-4",
+      "slug": "seo-audit-4",
+      "type": "recipe",
+      "task": "SEO-аудит за 4 шага: технический аудит, структура и семантика, контент и PDF-отчёт для клиента.",
+      "description": "Рецепт из пяти навыков S.T.: технический аудит страницы, разбор структуры и семантики, проверка контента и сборка PDF-отчёта. Офлайн, без API-ключей, детерминированно.",
+      "triggers": [
+        " seo-аудит",
+        " техническое SEO",
+        " аудит страницы",
+        " отчёт по SEO",
+        " что переписать на странице"
+      ],
+      "components": [
+        "seo-audit",
+        "landing-page-anatomy",
+        "keyword-research",
+        "content-audit",
+        "pdf-report-builder"
+      ],
+      "version": "1.0.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 0,
+      "agent_price_rub": 0,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "links": {
+        "npm": "@szhmi/st-skills",
+        "page": "https://st-skills.ru/recipes/seo-audit-4/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/recipes/seo-audit-4"
+      }
+    }
+  ],
   "eval_avg": 100.0,
-  "eval_perfect": 81
+  "eval_perfect": 84
 }

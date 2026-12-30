@@ -34,6 +34,7 @@
 - **i18n-audit** 0.1.0 (beta) — Аудит локализации (i18n-audit)
 - **invoice-generator** 0.1.0 (beta) — Генератор счёта (invoice-generator)
 - **json-schema-generator** 0.1.0 (beta) — Генератор JSON Schema (json-schema-generator)
+- **keyword-research** 0.1.0 (beta) — Keyword Research — семантика страницы
 - **landing-composer** 0.1.0 (beta) — Landing Composer — сборка лендинга из брифа
 - **landing-page-anatomy** 0.1.0 (beta) — Page Anatomy — карта страницы и чек-лист
 - **lead-scoring-rubric** 0.1.0 (beta) — Lead Score — оценка лидов
@@ -63,6 +64,7 @@
 - **robots-txt-generator** 0.1.0 (beta) — Генератор robots.txt (robots-txt-generator)
 - **secrets-scan** 0.1.0 (beta) — Secrets Scan — поиск секретов
 - **semver-check** 0.1.0 (beta) — SemVer Check — проверка версий
+- **seo-audit** 0.1.0 (beta) — SEO Audit — технический аудит страницы
 - **sitemap-xml-generator** 0.1.0 (beta) — Sitemap Gen — карта сайта
 - **spreadsheet-insight-analyzer** 0.1.0 (beta) — Spreadsheet Insights — анализ CSV/XLSX без pandas
 - **sql-explainer-optimizer** 0.1.0 (beta) — SQL-ассистент
