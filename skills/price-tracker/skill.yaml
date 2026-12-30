@@ -7,10 +7,11 @@ modes:
   - npm
   - mcp
 read_only: true
-network: false
+network: true
+network_flag: "--check"
 dry_run: true
 npm_package: "price-tracker-spru"
-script: "_selftest.py"
+script: "price-tracker.py"
 input_schema:
   type: object
   properties:

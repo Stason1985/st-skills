@@ -10,7 +10,7 @@ read_only: true
 network: false
 dry_run: true
 npm_package: "spreadsheet-insights-spru"
-script: "_selftest.py"
+script: "spreadsheet-insights.py"
 input_schema:
   type: object
   properties:

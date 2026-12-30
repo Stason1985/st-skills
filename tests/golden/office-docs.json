@@ -1,12 +1,12 @@
 {
   "skill": "office-docs",
-  "entry": "_selftest.py",
+  "entry": "office_docs.py",
   "input": {
     "demo": true
   },
-  "expect_exit_code": 1,
-  "expect_stdout_sha256": "9f81c360866f01887b031bc25d2e1fcb6ae3a9b3567b1ec2011eade802fb0662",
-  "expect_stdout_lines": 10,
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "12f9f8ec1809f34ed9b152a348130d078845ba4370019736a912bf3e1487a064",
+  "expect_stdout_lines": 20,
   "expect_stderr_empty": true,
-  "snapshot": "  FAIL есть SKILL.md\n  FAIL SKILL.md не пустой\n  FAIL в SKILL.md есть поле name\n  FAIL name совпадает с каталогом\n  FAIL есть описание навыка\n  FAIL есть заголовки разделов\n  FAIL есть блок кода\n  FAIL есть SKILL.en.md\n  ok   в examples есть файлы\nPASS 1/9"
+  "snapshot": "# Office Docs — демо\n\ndocx: .office-docs-demo/demo.docx — абзацев: 9\n  · Квартира в ЖК «Крокус»\n  · Что предлагаем\n  · • 2-комнатная, 68 м², 12 этаж\n  · • Панорамные окна на юг\n  · • Сдача — III квартал 2027\n  · Цена\n  · • 9 400 000 ₽\n  · • Ипотека от 6,2 %\n  · Связаться: отдел продаж\n\npptx: .office-docs-demo/demo.pptx — слайдов: 2\n  слайд slide1.xml: Квартира в ЖК «Крокус» | • 2-комнатная, 68 м², 12 этаж | • Панорамные окна на юг | • Сдача — III квартал 2027\n  слайд slide2.xml: Цена и запуск | • 9 400 000 ₽ | • Ипотека от 6,2 % | • Отдел продаж\n\nПроверки пакета pptx:\n  [ok] pptx: rels для каждого слайда\n  [ok] pptx: число слайдов"
 }

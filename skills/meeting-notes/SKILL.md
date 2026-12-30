@@ -84,3 +84,19 @@ npx meeting-notes-spru --audio meeting.ogg --out ./notes
 ```bash
 $ npx meeting-notes-spru --text examples/meeting-ru.txt --json | head -40
 ```
+
+## Режим «meeting-agenda»
+
+Раньше это был отдельный навык, теперь — режим навыка «meeting-notes».
+
+Что делает: Собирает таймингованную повестку встречи: пункты, минуты, перерывы, бюджет времени. Keywords: повестка, тайминг, минуты, встреча.
+
+Запуск: `python3 scripts/meeting_agenda.py --demo` (файл лежит в этом же навыке).
+
+## Режим «interview-notes»
+
+Раньше это был отдельный навык, теперь — режим навыка «meeting-notes».
+
+Что делает: Разбирает запись интервью на вопросы и ответы, выделяет цитаты и задачи. Keywords: интервью, заметки, цитаты, задачи.
+
+Запуск: `python3 scripts/interview_notes.py --demo` (файл лежит в этом же навыке).

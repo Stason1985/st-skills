@@ -57,3 +57,11 @@ python3 scripts/tone_editor.py --self-test
 - не проверяет факты и орфографию
 
 Блок портфеля: content — Контент и текст.
+
+## Режим «text-humanizer»
+
+Раньше это был отдельный навык, теперь — режим навыка «tone-editor».
+
+Что делает: Чистит текст от AI-примет (RU/EN): пустые вводные, канцелярит, эмодзи, мёртвые лейблы, ровные абзацы. Отчёт: что и почему изменено, токены до/после. Keywords: text humanizer, ai text cleanup, редактура, текст для людей. Keywords: text humanizer,…
+
+Запуск: `python3 scripts/text_humanizer.py --demo` (файл лежит в этом же навыке).

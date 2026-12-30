@@ -1,12 +1,12 @@
 {
   "skill": "landing-composer",
-  "entry": "_selftest.py",
+  "entry": "landing_composer.py",
   "input": {
     "demo": true
   },
-  "expect_exit_code": 1,
-  "expect_stdout_sha256": "9f81c360866f01887b031bc25d2e1fcb6ae3a9b3567b1ec2011eade802fb0662",
-  "expect_stdout_lines": 10,
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "62eab3278c04a3b98c4ca765271daf8f67cfa5700e55ba0a7d11ea1b6045db78",
+  "expect_stdout_lines": 14,
   "expect_stderr_empty": true,
-  "snapshot": "  FAIL есть SKILL.md\n  FAIL SKILL.md не пустой\n  FAIL в SKILL.md есть поле name\n  FAIL name совпадает с каталогом\n  FAIL есть описание навыка\n  FAIL есть заголовки разделов\n  FAIL есть блок кода\n  FAIL есть SKILL.en.md\n  ok   в examples есть файлы\nPASS 1/9"
+  "snapshot": "<!doctype html>\n<html lang=\"ru\">\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>S.T. Skills</title></head>\n<body>\n<section id=\"hero\" class=\"sec\"><div class=\"wrap\"><h1>22 AI-скилла для агентов</h1><p class=\"lead\">Установка одной командой, работают офлайн</p><a class=\"btn\" href=\"#cta\">Получить доступ</a></div></section>\n<section id=\"promise\" class=\"sec\"><div class=\"wrap\"><ul><li>Работают без интернета</li><li>Есть MCP-эндпоинты</li><li>Лицензия на 30 дней</li></ul></div></section>\n<section id=\"proof\" class=\"sec\"><div class=\"wrap\"><h2>Proof</h2><p>Факты/цифры/логотипы: чем доказываем</p></div></section>\n<section id=\"how\" class=\"sec\"><div class=\"wrap\"><h2>How</h2><p>Как работает: 3 шага</p></div></section>\n<section id=\"features\" class=\"sec\"><div class=\"wrap\"><h2>Features</h2><p>Что входит: 4–6 конкретных пунктов</p></div></section>\n<section id=\"pricing\" class=\"sec\"><div class=\"wrap\"><div class=\"price\">Тариф</div><p>Цена: 300 ₽</p></div></section>\n<section id=\"faq\" class=\"sec\"><div class=\"wrap\"><details><summary>Вопрос?</summary><p>Ответ?</p></details><details><summary>Вопрос?</summary><p>Ответ?</p></details><details><summary>Вопрос?</summary><p>Ответ?</p></details><details><summary>Вопрос?</summary><p>Ответ?</p></details><details><summary>Вопрос?</summary><p>Ответ?</p></details><details><summary>Вопрос?</summary><p>Ответ?</p></details><details><summary>Вопрос?</summary><p>Ответ?</p></details></div></section>\n<section id=\"cta\" class=\"sec\"><div class=\"wrap\"><form action=\"/f/lead\" method=\"POST\"><input type=\"tel\" name=\"phone\" placeholder=\"+7 900 000-00-00\" required><button type=\"submit\">Получить доступ</button></form></div></section>\n</body>\n</html>"
 }

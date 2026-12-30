@@ -10,7 +10,7 @@ read_only: true
 network: false
 dry_run: true
 npm_package: "meeting-notes-spru"
-script: "_selftest.py"
+script: "interview_notes.py"
 input_schema:
   type: object
   properties:

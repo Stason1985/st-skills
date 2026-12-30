@@ -1,12 +1,12 @@
 {
   "skill": "deliverability",
-  "entry": "_selftest.py",
+  "entry": "deliverability.py",
   "input": {
     "demo": true
   },
-  "expect_exit_code": 1,
-  "expect_stdout_sha256": "9f81c360866f01887b031bc25d2e1fcb6ae3a9b3567b1ec2011eade802fb0662",
-  "expect_stdout_lines": 10,
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "e9e5ca35328ac994cc4c76592ab7e6c927ebb99eacafa53b8401616bbc57bf9c",
+  "expect_stdout_lines": 31,
   "expect_stderr_empty": true,
-  "snapshot": "  FAIL есть SKILL.md\n  FAIL SKILL.md не пустой\n  FAIL в SKILL.md есть поле name\n  FAIL name совпадает с каталогом\n  FAIL есть описание навыка\n  FAIL есть заголовки разделов\n  FAIL есть блок кода\n  FAIL есть SKILL.en.md\n  ok   в examples есть файлы\nPASS 1/9"
+  "snapshot": "Оценка доставляемости: 35/100 (плохо)\n\nSPF:\n  запись: v=spf1 include:_spf.provider.example a:mx.example.net ip4:203.0.113.10 ~all\n  all: ~all  include: 1  ip4: 1  ip6: 0  lookup: 2  +all: нет\nDKIM:\n  селектор: default  ключ: rsa\n  длина ключа: 1024 бит  align: не указан (relaxed по умолчанию)\nDMARC:\n  запись: v=dmarc1; p=none; sp=none; adkim=r; aspf=r; pct=100\n  p=none  sp=none  adkim=r  aspf=r  pct=100\nРиск баунса:\n  общий риск: высокий  (100/100)\n  почтовых ящиков: 12000  hard-bounce: 4.2%  soft: 12.0%\n  list-unsubscribe: нет  PTR: нет  подтверждающий отклик: нет\n\nЧто чинить (по приоритету):\n  [medium] DKIM_SHORT_KEY: DKIM-ключ короче 2048 бит (1024)\n      фикс: Перевыпустите RSA-ключ на 2048 бит\n  [medium] DMARC_NONE: DMARC p=none: политика только наблюдает, но не защищает\n      фикс: После прогрева переключите на p=quarantine, затем p=reject\n  [high] BOUNCE_HARD: Жёсткий баунс 4.2% — выше порога 3%\n      фикс: Чистите базу: удаляйте несуществующие адреса, отключайте неактивных получателей\n  [medium] BOUNCE_VOLUME: 12000 почтовых ящиков: нужна прогревающая отправка\n      фикс: Начните с 50–200 писем в день и наращивайте объём\n  [high] NO_LIST_UNSUBSCRIBE: Нет list-unsubscribe: риск жалоб и блокировок\n      фикс: Добавьте List-Unsubscribe и List-Unsubscribe-Post: List-Unsubscribe=One-Click\n  [medium] NO_PTR: Нет PTR для IP отправки: почта уходит через shared-серверы\n      фикс: Настройте PTR и прямую/обратную DNS-запись у провайдера\n  [low] NO_ENGAGEMENT: Нет отслеживания вовлечённости: отписки не видны\n      фикс: Считайте opens/clicks и отключайте неактивные адреса"
 }

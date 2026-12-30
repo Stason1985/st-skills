@@ -1,12 +1,12 @@
 {
   "skill": "text-humanizer",
-  "entry": "_selftest.py",
+  "entry": "text_humanizer.py",
   "input": {
     "demo": true
   },
-  "expect_exit_code": 1,
-  "expect_stdout_sha256": "9f81c360866f01887b031bc25d2e1fcb6ae3a9b3567b1ec2011eade802fb0662",
-  "expect_stdout_lines": 10,
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "5ed17ed11ca70001fc4a3859e31ad0e6975745738a2c7ed26ccdc1a39c58d3a5",
+  "expect_stdout_lines": 5,
   "expect_stderr_empty": true,
-  "snapshot": "  FAIL есть SKILL.md\n  FAIL SKILL.md не пустой\n  FAIL в SKILL.md есть поле name\n  FAIL name совпадает с каталогом\n  FAIL есть описание навыка\n  FAIL есть заголовки разделов\n  FAIL есть блок кода\n  FAIL есть SKILL.en.md\n  ok   в examples есть файлы\nPASS 1/9"
+  "snapshot": "сведения являются ключевым фактором. важность данного подхода.\n\nпроходит работа, которая происходит в каждом проекте. мы приходим к выводу.\n\nрешение найдено. Мы рады помочь!"
 }

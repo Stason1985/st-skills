@@ -1,12 +1,12 @@
 {
   "skill": "pdf-report",
-  "entry": "_selftest.py",
+  "entry": "pdf-report.py",
   "input": {
     "demo": true
   },
-  "expect_exit_code": 1,
-  "expect_stdout_sha256": "9f81c360866f01887b031bc25d2e1fcb6ae3a9b3567b1ec2011eade802fb0662",
-  "expect_stdout_lines": 10,
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "2de324de4f08ce1b38030d2d0e3f5cf550d9aa25d40dea40648fa24a80456ad7",
+  "expect_stdout_lines": 5,
   "expect_stderr_empty": true,
-  "snapshot": "  FAIL есть SKILL.md\n  FAIL SKILL.md не пустой\n  FAIL в SKILL.md есть поле name\n  FAIL name совпадает с каталогом\n  FAIL есть описание навыка\n  FAIL есть заголовки разделов\n  FAIL есть блок кода\n  FAIL есть SKILL.en.md\n  ok   в examples есть файлы\nPASS 1/9"
+  "snapshot": "Источник: --demo\nЗаголовок: Отчёт по продажам за ноябрь\nБлоков: 9, строк: 11\nPDF: /workspace/product/optimizator/platform/report.pdf (385631 байт)\nШрифт: DejaVuSans (встроен), страниц: 1"
 }

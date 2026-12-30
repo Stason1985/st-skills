@@ -31,3 +31,19 @@ Output in `./notes`: `notes.md`, `notes.json`, `transcript.txt`.
 - Never invent owners, deadlines or amounts.
 - The speaker is not automatically the responsible person.
 - Names, dates and amounts are verified against the transcript.
+
+## Mode “meeting-agenda”
+
+Раньше это был отдельный навык, теперь — режим навыка «meeting-notes».
+
+Что делает: Собирает таймингованную повестку встречи: пункты, минуты, перерывы, бюджет времени. Keywords: повестка, тайминг, минуты, встреча.
+
+Запуск: `python3 scripts/meeting_agenda.py --demo` (файл лежит в этом же навыке).
+
+## Mode “interview-notes”
+
+Раньше это был отдельный навык, теперь — режим навыка «meeting-notes».
+
+Что делает: Разбирает запись интервью на вопросы и ответы, выделяет цитаты и задачи. Keywords: интервью, заметки, цитаты, задачи.
+
+Запуск: `python3 scripts/interview_notes.py --demo` (файл лежит в этом же навыке).

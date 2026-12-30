@@ -10,7 +10,7 @@ read_only: true
 network: false
 dry_run: true
 npm_package: "cold-email-spru"
-script: "_selftest.py"
+script: "cold_email.py"
 input_schema:
   type: object
   properties:

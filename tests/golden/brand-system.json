@@ -1,12 +1,12 @@
 {
   "skill": "brand-system",
-  "entry": "_selftest.py",
+  "entry": "brand_system.py",
   "input": {
     "demo": true
   },
-  "expect_exit_code": 1,
-  "expect_stdout_sha256": "9f81c360866f01887b031bc25d2e1fcb6ae3a9b3567b1ec2011eade802fb0662",
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "1b0827320326a91f5a7d2338f1f83aeb1d92f653a6bc2cfa325767ac144cb9d1",
   "expect_stdout_lines": 10,
   "expect_stderr_empty": true,
-  "snapshot": "  FAIL есть SKILL.md\n  FAIL SKILL.md не пустой\n  FAIL в SKILL.md есть поле name\n  FAIL name совпадает с каталогом\n  FAIL есть описание навыка\n  FAIL есть заголовки разделов\n  FAIL есть блок кода\n  FAIL есть SKILL.en.md\n  ok   в examples есть файлы\nPASS 1/9"
+  "snapshot": "ЦВЕТА\n  primary  #F0B429\n  surface  #FFFFFF\n  ink      #0B1220\n  muted    #6B7280\n  accent   #F0B429\n  danger   #E5484D\nТИПОГРАФИКА: база 16px, интерлиньяж 1.5, шкала 12px, 14px, 16px, 20px, 28px, 40px, 56px\nРАДИУСЫ: 8px, 12px, 16px, 999px\nОТСТУПЫ: шаг 8px"
 }

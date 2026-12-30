@@ -10,7 +10,7 @@ read_only: true
 network: false
 dry_run: true
 npm_package: "page-anatomy-spru"
-script: "_selftest.py"
+script: "page_anatomy.py"
 input_schema:
   type: object
   properties:

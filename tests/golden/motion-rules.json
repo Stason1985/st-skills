@@ -1,12 +1,12 @@
 {
   "skill": "motion-rules",
-  "entry": "_selftest.py",
+  "entry": "motion_rules.py",
   "input": {
     "demo": true
   },
-  "expect_exit_code": 1,
-  "expect_stdout_sha256": "9f81c360866f01887b031bc25d2e1fcb6ae3a9b3567b1ec2011eade802fb0662",
-  "expect_stdout_lines": 10,
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "6afc3cc5fd11e187c1781e4e559c4a637889a2b39606e66fd6ae30a28b74895e",
+  "expect_stdout_lines": 21,
   "expect_stderr_empty": true,
-  "snapshot": "  FAIL есть SKILL.md\n  FAIL SKILL.md не пустой\n  FAIL в SKILL.md есть поле name\n  FAIL name совпадает с каталогом\n  FAIL есть описание навыка\n  FAIL есть заголовки разделов\n  FAIL есть блок кода\n  FAIL есть SKILL.en.md\n  ok   в examples есть файлы\nPASS 1/9"
+  "snapshot": "ТОКЕНЫ\n  --dur-fast     120ms\n  --dur-base     200ms\n  --dur-slow     320ms\n  --dur-scene    600ms\n  --ease-out     cubic-bezier(0.16,1,0.3,1)\n  --ease-in-out  cubic-bezier(0.65,0,0.35,1)\n  --ease-spring  cubic-bezier(0.34,1.56,0.64,1)\n\nПРАВИЛА\n  Появление                  fade + translateY(8px), 200ms, ease-out; не более одного источника движения\n  Hover                      только цвет/тень/масштаб 1.02, 120ms; без прыжков\n  Наведение на карточку      подъём тени, без сдвига layout\n  Появление списка           stagger 40ms, максимум 8 элементов, дальше — без задержек\n  Слайдер/аккордеон          высота через grid-template-rows или max-height, 200ms\n  Модальное окно             fade 120ms + scale 0.98→1, 160ms\n  Цифры/счётчик              600–900ms, ease-out, один раз\n  Видео/появление баннера    только fade, без зума поверх текста\n  Полоса прогресса           width 200ms linear, без дерганий\n\nОбщее: анимировать 1–2 свойства, не layout-свойства, уважать prefers-reduced-motion."
 }

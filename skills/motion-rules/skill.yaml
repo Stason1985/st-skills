@@ -10,7 +10,7 @@ read_only: true
 network: false
 dry_run: true
 npm_package: "motion-rules-spru"
-script: "_selftest.py"
+script: "motion_rules.py"
 input_schema:
   type: object
   properties:

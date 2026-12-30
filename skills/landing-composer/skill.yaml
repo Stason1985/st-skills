@@ -10,7 +10,7 @@ read_only: true
 network: false
 dry_run: true
 npm_package: "landing-composer-spru"
-script: "_selftest.py"
+script: "landing_composer.py"
 input_schema:
   type: object
   properties:

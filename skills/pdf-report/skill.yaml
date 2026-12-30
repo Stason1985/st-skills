@@ -10,7 +10,7 @@ read_only: true
 network: false
 dry_run: true
 npm_package: "pdf-report-spru"
-script: "_selftest.py"
+script: "pdf-report.py"
 input_schema:
   type: object
   properties:

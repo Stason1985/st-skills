@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.join(ROOT, "..", "..", "platform", "skill-core"))
 
 from skill_core import SkillRunner, emit, load_manifest, main as core_main  # noqa: E402
 
-SCRIPT = os.path.join(HERE, "scripts", '_selftest.py')
+SCRIPT = os.path.join(HERE, "scripts", 'trust_check.py')
 
 
 def _run(payload, dry_run=False):

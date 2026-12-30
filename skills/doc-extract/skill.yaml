@@ -10,7 +10,7 @@ read_only: true
 network: false
 dry_run: true
 npm_package: "doc-extract-spru"
-script: "_selftest.py"
+script: "doc_extract.py"
 input_schema:
   type: object
   properties:

@@ -1,12 +1,12 @@
 {
   "skill": "design-audit",
-  "entry": "_selftest.py",
+  "entry": "design_audit.py",
   "input": {
     "demo": true
   },
-  "expect_exit_code": 1,
-  "expect_stdout_sha256": "9f81c360866f01887b031bc25d2e1fcb6ae3a9b3567b1ec2011eade802fb0662",
-  "expect_stdout_lines": 10,
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "8dbc4762909607c83b10cf3794470fe3563d40f5d7cbd5aefbcb7135cac41ddf",
+  "expect_stdout_lines": 48,
   "expect_stderr_empty": true,
-  "snapshot": "  FAIL есть SKILL.md\n  FAIL SKILL.md не пустой\n  FAIL в SKILL.md есть поле name\n  FAIL name совпадает с каталогом\n  FAIL есть описание навыка\n  FAIL есть заголовки разделов\n  FAIL есть блок кода\n  FAIL есть SKILL.en.md\n  ok   в examples есть файлы\nPASS 1/9"
+  "snapshot": "Файлов проверено: 1, замечаний: 11\n\n-- HIGH --\n[gradient-text] <demo>:8\n    h1{background:linear-gradient(90deg,#f00,#00f);-webkit-background-clip:text;background-clip:text}\n    почему: Градиентный текст теряет читаемость при печати\n\n[lorem] <demo>:11\n    <section><h2>Возможности</h2><p>lorem ipsum dolor</p></section>\n    почему: Заглушка вместо продающего текста\n\n-- MEDIUM --\n[card-wall] <demo>\n    3 карточек\n    почему: Монотонная стена одинаковых блоков\n\n[duplicate-cta] <demo>\n    подробнее\n    почему: Один и тот же призыв 3 раз — шаги не различаются\n\n[glass-card] <demo>:9\n    .card{backdrop-filter:blur(12px);border-radius:32px;box-shadow:0 4px 20px #0001}\n    почему: Размытие фона ухудшает читаемость\n\n[tiny-font] <demo>:10\n    font-size:10px\n    почему: Минимум 12–14px\n\n-- LOW --\n[huge-radius] <demo>\n    radius 32px\n    почему: Скругление > 24px съедает площадь\n\n[no-width] <demo>\n\n    почему: Нет ограничения ширины\n\n[weak-anchor] <demo>:12\n    Подробнее\n    почему: Ссылка не говорит, куда ведёт\n\n[weak-anchor] <demo>:12\n    Подробнее\n    почему: Ссылка не говорит, куда ведёт\n\n[weak-anchor] <demo>:12\n    Подробнее\n    почему: Ссылка не говорит, куда ведёт"
 }

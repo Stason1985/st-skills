@@ -1,0 +1,12 @@
+{
+  "skill": "calendar-plan",
+  "entry": "calendar_plan.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "49d6aa79d1ec45c50b88ba19662a3b0266202f08460bf2674e968a60cfaae207",
+  "expect_stdout_lines": 14,
+  "expect_stderr_empty": true,
+  "snapshot": "Задач в плане: 6\nГоризонт: <DATE> — <DATE> (4 нед.)\n\n<DATE> … <DATE>  Лендинг (5 д.) → дедлайн <DATE>\n<DATE> … <DATE>  Дизайн баннеров (3 д.) → дедлайн <DATE>\n<DATE> … <DATE>  Реклама (4 д.) → дедлайн <DATE>\n<DATE> … <DATE>  Выкладка объявлений (3 д.) | окно: пн-ср\n<DATE> … <DATE>  Тест объявлений (1 д.) | блок: после 18:00\n<DATE> … <DATE>  Тексты для лендинга (2 д.)\n\nКонфликты:\n- Лендинг: срок сдвигается после дедлайна (<DATE>)\n- Дизайн баннеров: срок сдвигается после дедлайна (<DATE>)\n- Реклама: срок сдвигается после дедлайна (<DATE>)"
+}

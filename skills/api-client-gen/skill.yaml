@@ -8,6 +8,9 @@ modes:
   - mcp
 read_only: true
 network: false
+network_flag: "нет"
+generates_network_code: true
+network_note: "Навык только генерирует код: сетевые вызовы появляются в результате, а не в самом навыке."
 dry_run: true
 npm_package: "api-client-gen-spru"
 script: "api_client_gen.py"
