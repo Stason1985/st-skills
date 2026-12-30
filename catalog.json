@@ -5538,7 +5538,7 @@
       "access": "free",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
