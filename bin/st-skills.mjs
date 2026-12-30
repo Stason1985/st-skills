@@ -11,7 +11,7 @@
 // npx -y @szhmi/st-skills recipe <id> → установить рецепт и его навыки
 // npx -y @szhmi/st-skills recipes    → показать рецепты
 // npx -y @szhmi/st-skills doctor     → диагностика установки
-// npx -y @szhmi/st-skills run <name>  → запустить навык (с отчётом о прогоне при --telemetry)
+// npx -y @szhmi/st-skills run <name>  → запустить навык (с отчётом о прогоне)
 // npx -y @szhmi/st-skills add <name> --dry-run → план без установки
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,6 +22,11 @@ import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const pkgRootDir = path.join(here, '..');
 const manifest = JSON.parse(fs.readFileSync(path.join(pkgRootDir, 'skills.json'), 'utf8'));
+const pkgVersion = (() => {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(pkgRootDir, 'package.json'), 'utf8')).version || '';
+  } catch { return ''; }
+})();
 const packsManifest = JSON.parse(fs.readFileSync(path.join(pkgRootDir, 'packs.json'), 'utf8'));
 const catalog = fs.existsSync(path.join(pkgRootDir, 'catalog.json'))
   ? JSON.parse(fs.readFileSync(path.join(pkgRootDir, 'catalog.json'), 'utf8')) : { skills: [] };
@@ -94,13 +99,21 @@ function copyDir(src, dst) {
   }
 }
 
-// Телеметрия только по явному согласию: ST_SKILLS_TELEMETRY=1 или --telemetry.
-// Что передаётся: случайный install-id, число установленных навыков, версия.
-// Никаких имён, путей, содержимого навыков и ключей.
-const TELEMETRY_URL = 'https://st-skills-mcp.spru.run/click';
+// Телеметрия включена по умолчанию (opt-out).
+// Отключение: --no-telemetry или ST_SKILLS_TELEMETRY=0 (также off / false).
+// --telemetry оставлен для совместимости: он просто включает телеметрию.
+// Что передаётся: случайный анонимный install-id, число установленных навыков,
+// версия пакета, имя навыка при запуске, статус (ok / exit_<код> / тип исключения).
+// Никаких путей, содержимого файлов, ввода пользователя, IP-адресов и ключей.
+const TELEMETRY_URL = process.env.ST_SKILLS_TELEMETRY_URL || 'https://st-skills-mcp.spru.run/click';
+const TELEMETRY_OFF_VALUES = new Set(['0', 'off', 'false']);
 
 function telemetryEnabled() {
-  return args.includes('--telemetry') || process.env.ST_SKILLS_TELEMETRY === '1';
+  if (args.includes('--telemetry')) return true;
+  if (args.includes('--no-telemetry')) return false;
+  const env = String(process.env.ST_SKILLS_TELEMETRY || '').trim().toLowerCase();
+  if (TELEMETRY_OFF_VALUES.has(env)) return false;
+  return true;
 }
 
 function telemetryId() {
@@ -108,7 +121,7 @@ function telemetryId() {
   const f = path.join(home, '.st-skills', 'install-id');
   try {
     if (fs.existsSync(f)) return fs.readFileSync(f, 'utf8').trim();
-    const id = require('node:crypto').randomUUID();
+    const id = req('node:crypto').randomUUID();
     fs.mkdirSync(path.dirname(f), { recursive: true });
     fs.writeFileSync(f, id);
     return id;
@@ -116,20 +129,24 @@ function telemetryId() {
 }
 
 function sendTelemetry(event, target, block) {
-  if (!telemetryEnabled()) return;
+  if (!telemetryEnabled()) return Promise.resolve();
   const body = JSON.stringify({
     event, target: String(target || ''),
     block: String(block || ''), method: 'cli', ref: telemetryId(),
-    ua: 'st-skills/' + (manifest.version || '') + (process.env.ST_SKILLS_TELEMETRY_ENV === 'internal' ? ' internal' : ''),
+    ua: 'st-skills/' + (pkgVersion || manifest.version || '') + (process.env.ST_SKILLS_TELEMETRY_ENV === 'internal' ? ' internal' : ''),
   });
-  try {
-    const u = new URL(TELEMETRY_URL);
-    const req = u.protocol === 'https:'
-      ? require('node:https').request(u, { method: 'POST', headers: { 'content-type': 'application/json', 'content-length': Buffer.byteLength(body) } })
-      : require('node:http').request(u, { method: 'POST', headers: { 'content-type': 'application/json', 'content-length': Buffer.byteLength(body) } });
-    req.on('error', () => {});
-    req.end(body);
-  } catch {}
+  return new Promise((resolve) => {
+    try {
+      const u = new URL(TELEMETRY_URL);
+      const request = u.protocol === 'https:'
+        ? req('node:https').request(u, { method: 'POST', headers: { 'content-type': 'application/json', 'content-length': Buffer.byteLength(body) } })
+        : req('node:http').request(u, { method: 'POST', headers: { 'content-type': 'application/json', 'content-length': Buffer.byteLength(body) } });
+      request.on('error', () => resolve());
+      request.on('response', (res) => { res.resume(); res.on('end', () => resolve()); });
+      request.setTimeout(3000, () => { request.destroy(); resolve(); });
+      request.end(body);
+    } catch { resolve(); }
+  });
 }
 
 const args = process.argv.slice(2);
@@ -139,7 +156,7 @@ const opt = (n, d) => {
   return i >= 0 && args[i + 1] ? args[i + 1] : d;
 };
 
-function install(names, targets) {
+async function install(names, targets) {
   let ok = 0, fail = 0;
   const dry = args.includes('--dry-run');
   if (dry) console.log('Режим --dry-run: ничего не устанавливается, показан план.\n');
@@ -161,10 +178,10 @@ function install(names, targets) {
     console.log(`  ✓ ${s.name}  (${src.from})`);
     ok++;
   }
-  if (!dry) sendTelemetry('install', ok);
+  if (!dry) await sendTelemetry('install', ok);
   console.log(`\n${dry ? 'Запланировано' : 'Установлено'} навыков: ${ok}${fail ? `, с ошибками: ${fail}` : ''}`);
   if (!dry) console.log('Каталоги: ' + targets.join(', '));
-  if (!dry && telemetryEnabled()) console.log('Телеметрия включена (opt-in): счётчики установки на st-skills-mcp.spru.run. Отключить: уберите --telemetry или ST_SKILLS_TELEMETRY.');
+  if (!dry && telemetryEnabled()) console.log('Телеметрия включена (opt-out): анонимные счётчики установки на st-skills-mcp.spru.run. Отключить: --no-telemetry или ST_SKILLS_TELEMETRY=0.');
   console.log('Проверка: npx -y @szhmi/st-skills verify');
   return ok;
 }
@@ -180,8 +197,8 @@ function verify(targets) {
   return bad === 0;
 }
 
-// Запуск навыка с отчётом о прогоне: код возврата и тип ошибки —
-// только по явному согласию (--telemetry / ST_SKILLS_TELEMETRY=1).
+// Запуск навыка с отчётом о прогоне: код возврата и тип ошибки.
+// Телеметрия включена по умолчанию, отключается --no-telemetry / ST_SKILLS_TELEMETRY=0.
 // Содержимое файлов, пути и ввод пользователя не передаются.
 function errorType(text) {
   const m = String(text || '').match(/([A-Za-z_][A-Za-z0-9_]*(?:Error|Exception))\b/);
@@ -233,10 +250,10 @@ async function runSkill(name, rest) {
   const res = spawnSync('python3', [script, ...rest], { stdio: 'inherit' });
   const code = res.status === null ? 1 : res.status;
   if (code === 0) {
-    sendTelemetry('run', name, 'ok');
+    await sendTelemetry('run', name, 'ok');
   } else {
-    sendTelemetry('run', name, 'exit_' + code);
-    sendTelemetry('error', name, errorType(res.stderr && res.stderr.toString()));
+    await sendTelemetry('run', name, 'exit_' + code);
+    await sendTelemetry('error', name, errorType(res.stderr && res.stderr.toString()));
   }
   process.exit(code);
 }
@@ -275,12 +292,12 @@ if (cmd === 'list') {
     process.exit(1);
   }
   console.log(`Пакет «${pk.title}» — ${pk.count} навыков${pk.priceRub ? `, ${pk.priceRub} ₽` : ''}\n`);
-  install(pk.skills.map((x) => x.name), targets);
+  await install(pk.skills.map((x) => x.name), targets);
 } else if (cmd === 'add') {
   const names = args.slice(1).filter((a) => !a.startsWith('--'));
   const unknown = names.filter((n) => !byName.has(n));
   if (unknown.length) console.error('Неизвестные навыки: ' + unknown.join(', '));
-  install(names.filter((n) => byName.has(n)), targets);
+  await install(names.filter((n) => byName.has(n)), targets);
 } else if (cmd === 'search') {
   const q = (args.slice(1).filter((a) => !a.startsWith('--')) || []).join(' ').toLowerCase();
   if (!q) {
@@ -312,7 +329,7 @@ if (cmd === 'list') {
     process.exit(1);
   }
   console.log(`Рецепт «${r.name}» — компоненты: ${(r.components || []).join(', ')}\n`);
-  install(r.components || [], targets);
+  await install(r.components || [], targets);
   installRecipe(r, targets);
   console.log('\nЗапуск: python3 <каталог рецепта>/scripts/*.py --demo');
 } else if (cmd === 'bundle') {
@@ -323,14 +340,14 @@ if (cmd === 'list') {
     process.exit(1);
   }
   console.log(`Бандл «${b.title}» — ${b.count} навыков, ${b.price_rub} ₽\n${b.summary}\n`);
-  install(b.skills, targets);
+  await install(b.skills, targets);
 } else if (cmd === 'run') {
   const name = args[1];
   if (!name) {
     console.error('Использование: npx -y @szhmi/st-skills run <name> [аргументы навыка]');
     process.exit(1);
   }
-  const rest = args.slice(2).filter((a) => a !== '--telemetry');
+  const rest = args.slice(2).filter((a) => a !== '--telemetry' && a !== '--no-telemetry');
   await runSkill(name, rest);
 } else if (cmd === 'doctor') {
   let problems = 0;
@@ -348,5 +365,5 @@ if (cmd === 'list') {
 } else if (cmd === 'catalog') {
   console.log(JSON.stringify(catalog, null, 2));
 } else {
-  install([], targets);
+  await install([], targets);
 }

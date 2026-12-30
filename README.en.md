@@ -192,6 +192,23 @@ No per-skill purchases: 83 separate payments kill conversion. Prices are pinned 
 | `seo-audit` | Качество веба | `seo-audit-spru` | 0 ₽ |
 | `web-performance-auditor` | Качество веба | `web-performance-auditor-spru` | 1490 ₽ |
 
+## Telemetry
+
+Telemetry is **enabled by default**. It is anonymous: only a random install id
+(uuid), the number of installed skills, the package version, the skill name on
+run and the status (`ok`, `exit_<code>` or the exception type) are sent. No
+paths, file contents, user input, IP addresses or keys are transmitted.
+
+Disable it:
+
+```bash
+npx -y @szhmi/st-skills --no-telemetry
+ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills
+```
+
+`off` and `false` are accepted too. The `--telemetry` flag is kept for
+compatibility and simply turns telemetry on.
+
 ## License
 
 MIT — see `LICENSE`. Original code and texts, fully offline, Python 3.12.
