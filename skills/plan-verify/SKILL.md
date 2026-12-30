@@ -1,6 +1,6 @@
 ---
 name: plan-verify
-description: "Разбирает бриф на требования, строит план задач и критерии приёмки, показывает расхождения между требованиями и проверками. Keywords: plan, requirements, acceptance criteria, план, требования, критерии приёмки."
+description: "Разбирает бриф на требования, строит план задач и критерии приёмки, показывает расхождения между требованиями и проверками. Keywords: plan, requirements, acceptance criteria, план, требования, критерии приёмки. Keywords: plan, requirements,…"
 license: MIT
 ---
 

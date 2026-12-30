@@ -1,6 +1,6 @@
 ---
 name: deliverability
-description: "Офлайн-аудит почтовой доставляемости: разбор SPF/DKIM/DMARC, оценка риска баунса, план исправлений. Keywords: email, spf, dkim, dmarc, bounce, доставляемость."
+description: "Офлайн-аудит почтовой доставляемости: разбор SPF/DKIM/DMARC, оценка риска баунса, план исправлений. Keywords: email, spf, dkim, dmarc, bounce, доставляемость. Keywords: email, spf, dkim, dmarc, bounce."
 license: MIT
 ---
 

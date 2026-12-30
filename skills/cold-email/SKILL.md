@@ -1,6 +1,6 @@
 ---
 name: cold-email
-description: "Cold email outreach copy in Russian: three variants of one email… Keywords: cold email, cold outreach, prospecting, lead email, first contact, follow-up, письмо клиенту, холодное письмо, холодная рассылка, аутрич, продажа, первый контакт."
+description: "Cold email outreach copy in Russian: three variants of one email. Применяй, когда просят написать холодное письмо, письмо незнакомому клиенту, аутрич или follow-up. Keywords: cold email, cold outreach, prospecting, lead email, first contact."
 ---
 
 # Холодная рассылка RU

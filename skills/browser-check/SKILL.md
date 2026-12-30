@@ -1,6 +1,6 @@
 ---
 name: browser-check
-description: "Проверяет пользовательский сценарий по локальным HTML-снапшотам: текст, селектор, отсутствие элемента, поля формы. Keywords: browser, flow, test, snapshot, smoke, проверка."
+description: "Проверяет пользовательский сценарий по локальным HTML-снапшотам: текст, селектор, отсутствие элемента, поля формы. Keywords: browser, flow, test, snapshot, smoke, проверка. Keywords: browser, flow, test, snapshot, smoke."
 license: MIT
 ---
 

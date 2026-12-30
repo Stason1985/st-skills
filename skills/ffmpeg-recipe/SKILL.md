@@ -1,6 +1,6 @@
 ---
 name: ffmpeg-recipe
-description: "Собирает готовые команды ffmpeg под типовые задачи: масштаб, обрезка, склейка, звук, обложка, водяной знак, субтитры, web-ролик…. Используй, когда задача из блока «Видео и монтаж»: команды ffmpeg. Keywords: ffmpeg, монтаж, склейка, конвертация видео."
+description: "задачи: scale, crop, concat, audio, thumbnail, watermark, subtitles, web, gif, reels, trim. Применяй, когда задача из блока «Видео и монтаж»: команды ffmpeg. Keywords: ffmpeg, монтаж, склейка, конвертация видео."
 license: MIT
 ---
 

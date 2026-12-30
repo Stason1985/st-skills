@@ -1,6 +1,6 @@
 ---
 name: pivot-lite
-description: "Собирает сводную таблицу (pivot) из CSV: строки, столбцы, агрегация sum/count/avg/min/max, итоги и top-N строк. Используй, когда задача из блока «Данные и аналитика»: сводная таблица из csv. Keywords: сводная таблица, pivot, excel, агрегация."
+description: "агрегации: sum, count, avg, min, max. Применяй, когда задача из блока «Данные и аналитика»: сводная таблица из csv. Keywords: сводная таблица, pivot, excel, агрегация."
 license: MIT
 ---
 

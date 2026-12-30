@@ -1,6 +1,6 @@
 ---
 name: office-docs
-description: "Создаёт и читает DOCX/PPTX напрямую из OOXML: стандартная библиотека, без python-docx и python-pptx. Keywords: docx, pptx, ooxml, office, документы, презентация."
+description: "build-docx — абзацы и заголовки из CLI или JSON-файла. Keywords: docx, pptx, ooxml, office, документы."
 license: MIT
 ---
 

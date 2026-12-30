@@ -1,6 +1,6 @@
 ---
 name: doc-extract
-description: "Извлекает текст и структуру из PDF, DOCX, XLSX, PPTX, TXT, MD и HTML (только стандартная библиотека), отдаёт markdown и детерминированную оценку…. Keywords: pdf to markdown, docx extract, document parsing, токены, контекст, извлечение текста."
+description: "Извлекает текст и структуру из PDF, DOCX, XLSX, PPTX, TXT, MD и HTML (только стандартная библиотека), отдаёт markdown и детерминированную оценку. Keywords: pdf to markdown, docx extract, document parsing, токены, контекст."
 license: MIT
 ---
 

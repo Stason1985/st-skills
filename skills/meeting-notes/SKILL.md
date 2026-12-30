@@ -1,6 +1,6 @@
 ---
 name: meeting-notes
-description: "Meeting notes, transcript and action items from a Russian meeting… Keywords: meeting notes, minutes, transcript, action items, decisions, summary, протокол, конспект, планёрка, совещание, созвон, расшифровка, задачи, сроки, ответственные."
+description: "Meeting notes, transcript and action items from a Russian meeting. Применяй, когда прислали запись или расшифровку встречи, созвона, планёрки, совещания. Keywords: meeting notes, minutes, transcript, action items, decisions."
 ---
 
 # Конспекты встреч RU

@@ -1,6 +1,6 @@
 ---
 name: research-brief
-description: "Собирает досье по теме, компании или объекту: структура, таблица источников, ключевые факты, расчёты, риски. Keywords: research brief, due diligence, fact check, досье, проверка фактов."
+description: "Собирает досье по теме, компании или объекту: структура, таблица источников, ключевые факты, расчёты, риски. Keywords: research brief, due diligence, fact check, досье, проверка фактов. Keywords: research brief, due diligence, fact check."
 license: MIT
 ---
 

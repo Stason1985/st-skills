@@ -1,6 +1,6 @@
 ---
 name: text-humanizer
-description: "Чистит текст от AI-примет (RU/EN): пустые вводные, канцелярит, эмодзи, мёртвые лейблы, ровные абзацы. Отчёт: что и почему изменено, токены до/после. Keywords: text humanizer, ai text cleanup, редактура, текст для людей."
+description: "Чистит текст от AI-примет (RU/EN): пустые вводные, канцелярит, эмодзи, мёртвые лейблы, ровные абзацы. Отчёт: что и почему изменено, токены до/после. Keywords: text humanizer, ai text cleanup, редактура, текст для людей. Keywords: text humanizer,…"
 license: MIT
 ---
 

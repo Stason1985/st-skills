@@ -1,6 +1,6 @@
 ---
 name: video-studio
-description: "Vertical video studio… Keywords: reels, shorts, vertical video, storyboard, shot list, ffmpeg, render, montage, edit, preview, QC, ролик, рилс, вертикальное видео, монтаж, раскадровка, озвучка, субтитры, обложка, превью, проверка качества."
+description: "Vertical video studio. Keywords: reels, shorts, vertical video, storyboard, shot list."
 license: MIT
 ---
 

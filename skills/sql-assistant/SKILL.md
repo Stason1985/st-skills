@@ -1,6 +1,6 @@
 ---
 name: sql-assistant
-description: "Read-only SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table… Keywords: sql, query, select, schema, sqlite, postgres, read-only, database, text-to-sql, безопасный запрос, база данных, схема, агрегат, сводка."
+description: "Read-only SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite."
 ---
 
 # SQL-ассистент

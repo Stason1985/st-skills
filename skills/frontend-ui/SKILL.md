@@ -1,6 +1,6 @@
 ---
 name: frontend-ui
-description: "Разбирает HTML/CSS без браузера: доступность, контраст, адаптивность, семантика, отчёт в Markdown или JSON. Keywords: frontend, accessibility, a11y, html, css, ui."
+description: "--strict — ненулевой код возврата при критичных находках. Keywords: frontend, accessibility, a11y, html, css."
 license: MIT
 ---
 

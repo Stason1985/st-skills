@@ -18,6 +18,7 @@ No API keys, no secrets, no paid external services.
 | **Дизайн и бренд** (`design`) | 4 | 1990 ₽ | Дизайнер, моушн-дизайнер, бренд-менеджер |
 | **Контент и текст** (`content`) | 15 | 2990 ₽ | Копирайтер, редактор, SMM |
 | **Операционка и процессы** (`ops`) | 12 | 2490 ₽ | Руководитель, продюсер, операционщик |
+| **Анализ рынка и быстрый рост** (`market`) | 6 | 3490 ₽ | Аналитик, маркетолог, собственник бизнеса |
 
 Full roster below and in `skills.json`.
 
@@ -51,10 +52,10 @@ npx -y skills add Stason1985/st-skills
 
 | Command | What it does |
 |---|---|
-| `npx -y @szhmi/st-skills` | install all 80 skills |
+| `npx -y @szhmi/st-skills` | install all 86 skills |
 | `npx -y @szhmi/st-skills list` | catalogue with packs and prices |
 | `npx -y @szhmi/st-skills packs` | the nine packs with contents and prices |
-| `npx -y @szhmi/st-skills pack <id>` | install a pack (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`) |
+| `npx -y @szhmi/st-skills pack <id>` | install a pack (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
 | `npx -y @szhmi/st-skills add <name>` | install one skill |
 | `npx -y @szhmi/st-skills verify` | check what is installed |
 
@@ -94,86 +95,92 @@ Prices are pinned in `packs.json` and `skills.json`.
 
 | Навык | Блок | npm-пакет | Цена |
 |---|---|---|---|
-| `blog-outline` | content | `@szhmi/blog-outline-spru` | 990 ₽ |
-| `cold-email` | content | `cold-email-spru` | 990 ₽ |
-| `fact-check-lite` | content | `@szhmi/fact-check-lite-spru` | 990 ₽ |
-| `glossary` | content | `@szhmi/glossary-spru` | 0 ₽ |
-| `interview-notes` | content | `@szhmi/interview-notes-spru` | 990 ₽ |
-| `meeting-notes` | content | `meeting-notes-spru` | 990 ₽ |
-| `newsletter-draft` | content | `@szhmi/newsletter-draft-spru` | 990 ₽ |
-| `plain-translate` | content | `@szhmi/plain-translate-spru` | 990 ₽ |
-| `quote-card` | content | `@szhmi/quote-card-spru` | 990 ₽ |
-| `readability` | content | `@szhmi/readability-spru` | 990 ₽ |
-| `research-brief` | content | `@szhmi/research-brief-spru` | 990 ₽ |
-| `style-guide` | content | `@szhmi/style-guide-spru` | 990 ₽ |
-| `summarize` | content | `@szhmi/summarize-spru` | 0 ₽ |
-| `text-humanizer` | content | `@szhmi/text-humanizer-spru` | 990 ₽ |
-| `tone-editor` | content | `@szhmi/tone-editor-spru` | 990 ₽ |
-| `anomaly-scan` | data | `@szhmi/anomaly-scan-spru` | 990 ₽ |
-| `budget-check` | data | `@szhmi/budget-check-spru` | 990 ₽ |
-| `cohort-lite` | data | `@szhmi/cohort-lite-spru` | 990 ₽ |
-| `correlation-scan` | data | `@szhmi/correlation-scan-spru` | 990 ₽ |
-| `data-dictionary` | data | `@szhmi/data-dictionary-spru` | 990 ₽ |
-| `expense-categorize` | data | `@szhmi/expense-categorize-spru` | 990 ₽ |
-| `forecast-simple` | data | `@szhmi/forecast-simple-spru` | 1490 ₽ |
-| `log-parser` | data | `@szhmi/log-parser-spru` | 1490 ₽ |
-| `metric-defs` | data | `@szhmi/metric-defs-spru` | 0 ₽ |
-| `pivot-lite` | data | `@szhmi/pivot-lite-spru` | 990 ₽ |
-| `price-tracker` | data | `@szhmi/price-tracker-spru` | 990 ₽ |
-| `spreadsheet-insights` | data | `@szhmi/spreadsheet-insights-spru` | 990 ₽ |
-| `survey-parse` | data | `@szhmi/survey-parse-spru` | 990 ₽ |
-| `top-n-report` | data | `@szhmi/top-n-report-spru` | 990 ₽ |
-| `brand-system` | design | `brand-system-spru` | 990 ₽ |
-| `design-audit` | design | `design-audit-spru` | 990 ₽ |
-| `frontend-ui` | design | `@szhmi/frontend-ui-spru` | 990 ₽ |
-| `motion-rules` | design | `motion-rules-spru` | 990 ₽ |
-| `palette-from-image` | design | `@szhmi/palette-from-image-spru` | 990 ₽ |
-| `svg-icon-gen` | design | `@szhmi/svg-icon-gen-spru` | 990 ₽ |
-| `api-client-gen` | dev | `@szhmi/api-client-gen-spru` | 1490 ₽ |
-| `browser-check` | dev | `@szhmi/browser-check-spru` | 990 ₽ |
-| `deliverability` | dev | `@szhmi/deliverability-spru` | 990 ₽ |
-| `json-schema-gen` | dev | `@szhmi/json-schema-gen-spru` | 990 ₽ |
-| `minimal-code` | dev | `@szhmi/minimal-code-spru` | 990 ₽ |
-| `model-router` | dev | `@szhmi/model-router-spru` | 990 ₽ |
-| `pii-redactor` | dev | `@szhmi/pii-redactor-spru` | 990 ₽ |
-| `plan-verify` | dev | `@szhmi/plan-verify-spru` | 990 ₽ |
-| `pr-description` | dev | `@szhmi/pr-description-spru` | 990 ₽ |
-| `project-map` | dev | `@szhmi/project-map-spru` | 990 ₽ |
-| `secrets-scan` | dev | `@szhmi/secrets-scan-spru` | 990 ₽ |
-| `semver-check` | dev | `@szhmi/semver-check-spru` | 990 ₽ |
-| `skill-mcp-builder` | dev | `@szhmi/skill-mcp-builder-spru` | 990 ₽ |
-| `sql-assistant` | dev | `sql-assistant-spru` | 990 ₽ |
-| `trust-check` | dev | `@szhmi/trust-check-spru` | 990 ₽ |
-| `decision-log` | docs | `@szhmi/decision-log-spru` | 990 ₽ |
-| `doc-extract` | docs | `@szhmi/doc-extract-spru` | 990 ₽ |
-| `docx-writer` | docs | `@szhmi/docx-writer-spru` | 1490 ₽ |
-| `invoice-gen` | docs | `@szhmi/invoice-gen-spru` | 990 ₽ |
-| `meeting-agenda` | docs | `@szhmi/meeting-agenda-spru` | 990 ₽ |
-| `office-docs` | docs | `@szhmi/office-docs-spru` | 990 ₽ |
-| `pdf-report` | docs | `@szhmi/pdf-report-spru` | 990 ₽ |
-| `quote-calc` | docs | `@szhmi/quote-calc-spru` | 1490 ₽ |
-| `unit-economics` | docs | `@szhmi/unit-economics-spru` | 1490 ₽ |
-| `xlsx-formulas` | docs | `@szhmi/xlsx-formulas-spru` | 990 ₽ |
-| `ad-copy` | lead | `@szhmi/ad-copy-spru` | 990 ₽ |
-| `cold-call-script` | lead | `@szhmi/cold-call-script-spru` | 990 ₽ |
-| `lead-qualifier` | lead | `@szhmi/lead-qualifier-spru` | 990 ₽ |
-| `lead-score` | lead | `@szhmi/lead-score-spru` | 990 ₽ |
-| `pricing-copy` | lead | `@szhmi/pricing-copy-spru` | 990 ₽ |
-| `markdown-toc` | ops | `@szhmi/markdown-toc-spru` | 990 ₽ |
-| `okr-draft` | ops | `@szhmi/okr-draft-spru` | 990 ₽ |
-| `prompt-template` | ops | `@szhmi/prompt-template-spru` | 990 ₽ |
-| `ffmpeg-recipe` | video | `@szhmi/ffmpeg-recipe-spru` | 1490 ₽ |
-| `storyboard-cards` | video | `@szhmi/storyboard-cards-spru` | 990 ₽ |
-| `subtitle-srt` | video | `@szhmi/subtitle-srt-spru` | 1490 ₽ |
-| `thumbnail-plan` | video | `@szhmi/thumbnail-plan-spru` | 1490 ₽ |
-| `video-studio` | video | `video-studio-spru` | 990 ₽ |
-| `keyword-density` | web | `@szhmi/keyword-density-spru` | 990 ₽ |
-| `landing-composer` | web | `landing-composer-spru` | 990 ₽ |
-| `page-anatomy` | web | `@szhmi/page-anatomy-spru` | 990 ₽ |
-| `page-speed-checklist` | web | `@szhmi/page-speed-checklist-spru` | 990 ₽ |
-| `redirect-map` | web | `@szhmi/redirect-map-spru` | 990 ₽ |
-| `robots-gen` | web | `@szhmi/robots-gen-spru` | 990 ₽ |
-| `sitemap-gen` | web | `@szhmi/sitemap-gen-spru` | 990 ₽ |
+| `blog-outline` | Контент и текст | `@szhmi/blog-outline-spru` | 990 ₽ |
+| `cold-email` | Контент и текст | `cold-email-spru` | 990 ₽ |
+| `fact-check-lite` | Контент и текст | `@szhmi/fact-check-lite-spru` | 990 ₽ |
+| `glossary` | Контент и текст | `@szhmi/glossary-spru` | 0 ₽ |
+| `interview-notes` | Контент и текст | `@szhmi/interview-notes-spru` | 990 ₽ |
+| `meeting-notes` | Контент и текст | `meeting-notes-spru` | 990 ₽ |
+| `newsletter-draft` | Контент и текст | `@szhmi/newsletter-draft-spru` | 990 ₽ |
+| `plain-translate` | Контент и текст | `@szhmi/plain-translate-spru` | 990 ₽ |
+| `quote-card` | Контент и текст | `@szhmi/quote-card-spru` | 990 ₽ |
+| `readability` | Контент и текст | `@szhmi/readability-spru` | 990 ₽ |
+| `research-brief` | Контент и текст | `@szhmi/research-brief-spru` | 990 ₽ |
+| `style-guide` | Контент и текст | `@szhmi/style-guide-spru` | 990 ₽ |
+| `summarize` | Контент и текст | `@szhmi/summarize-spru` | 0 ₽ |
+| `text-humanizer` | Контент и текст | `@szhmi/text-humanizer-spru` | 990 ₽ |
+| `tone-editor` | Контент и текст | `@szhmi/tone-editor-spru` | 990 ₽ |
+| `anomaly-scan` | Данные и аналитика | `@szhmi/anomaly-scan-spru` | 990 ₽ |
+| `budget-check` | Данные и аналитика | `@szhmi/budget-check-spru` | 990 ₽ |
+| `cohort-lite` | Данные и аналитика | `@szhmi/cohort-lite-spru` | 990 ₽ |
+| `correlation-scan` | Данные и аналитика | `@szhmi/correlation-scan-spru` | 990 ₽ |
+| `data-dictionary` | Данные и аналитика | `@szhmi/data-dictionary-spru` | 990 ₽ |
+| `expense-categorize` | Данные и аналитика | `@szhmi/expense-categorize-spru` | 990 ₽ |
+| `forecast-simple` | Данные и аналитика | `@szhmi/forecast-simple-spru` | 1490 ₽ |
+| `log-parser` | Данные и аналитика | `@szhmi/log-parser-spru` | 1490 ₽ |
+| `metric-defs` | Данные и аналитика | `@szhmi/metric-defs-spru` | 0 ₽ |
+| `pivot-lite` | Данные и аналитика | `@szhmi/pivot-lite-spru` | 990 ₽ |
+| `price-tracker` | Данные и аналитика | `@szhmi/price-tracker-spru` | 990 ₽ |
+| `spreadsheet-insights` | Данные и аналитика | `@szhmi/spreadsheet-insights-spru` | 990 ₽ |
+| `survey-parse` | Данные и аналитика | `@szhmi/survey-parse-spru` | 990 ₽ |
+| `top-n-report` | Данные и аналитика | `@szhmi/top-n-report-spru` | 990 ₽ |
+| `brand-system` | Дизайн и бренд | `brand-system-spru` | 990 ₽ |
+| `design-audit` | Дизайн и бренд | `design-audit-spru` | 990 ₽ |
+| `frontend-ui` | Дизайн и бренд | `@szhmi/frontend-ui-spru` | 990 ₽ |
+| `motion-rules` | Дизайн и бренд | `motion-rules-spru` | 990 ₽ |
+| `palette-from-image` | Дизайн и бренд | `@szhmi/palette-from-image-spru` | 990 ₽ |
+| `svg-icon-gen` | Дизайн и бренд | `@szhmi/svg-icon-gen-spru` | 990 ₽ |
+| `api-client-gen` | Разработка и код | `@szhmi/api-client-gen-spru` | 1490 ₽ |
+| `browser-check` | Разработка и код | `@szhmi/browser-check-spru` | 990 ₽ |
+| `deliverability` | Разработка и код | `@szhmi/deliverability-spru` | 990 ₽ |
+| `json-schema-gen` | Разработка и код | `@szhmi/json-schema-gen-spru` | 990 ₽ |
+| `minimal-code` | Разработка и код | `@szhmi/minimal-code-spru` | 990 ₽ |
+| `model-router` | Разработка и код | `@szhmi/model-router-spru` | 990 ₽ |
+| `pii-redactor` | Разработка и код | `@szhmi/pii-redactor-spru` | 990 ₽ |
+| `plan-verify` | Разработка и код | `@szhmi/plan-verify-spru` | 990 ₽ |
+| `pr-description` | Разработка и код | `@szhmi/pr-description-spru` | 990 ₽ |
+| `project-map` | Разработка и код | `@szhmi/project-map-spru` | 990 ₽ |
+| `secrets-scan` | Разработка и код | `@szhmi/secrets-scan-spru` | 990 ₽ |
+| `semver-check` | Разработка и код | `@szhmi/semver-check-spru` | 990 ₽ |
+| `skill-mcp-builder` | Разработка и код | `@szhmi/skill-mcp-builder-spru` | 990 ₽ |
+| `sql-assistant` | Разработка и код | `sql-assistant-spru` | 990 ₽ |
+| `trust-check` | Разработка и код | `@szhmi/trust-check-spru` | 990 ₽ |
+| `decision-log` | Документы и отчёты | `@szhmi/decision-log-spru` | 990 ₽ |
+| `doc-extract` | Документы и отчёты | `@szhmi/doc-extract-spru` | 990 ₽ |
+| `docx-writer` | Документы и отчёты | `@szhmi/docx-writer-spru` | 1490 ₽ |
+| `invoice-gen` | Документы и отчёты | `@szhmi/invoice-gen-spru` | 990 ₽ |
+| `meeting-agenda` | Документы и отчёты | `@szhmi/meeting-agenda-spru` | 990 ₽ |
+| `office-docs` | Документы и отчёты | `@szhmi/office-docs-spru` | 990 ₽ |
+| `pdf-report` | Документы и отчёты | `@szhmi/pdf-report-spru` | 990 ₽ |
+| `quote-calc` | Документы и отчёты | `@szhmi/quote-calc-spru` | 1490 ₽ |
+| `unit-economics` | Документы и отчёты | `@szhmi/unit-economics-spru` | 1490 ₽ |
+| `xlsx-formulas` | Документы и отчёты | `@szhmi/xlsx-formulas-spru` | 990 ₽ |
+| `ad-copy` | Лиды и продажи | `@szhmi/ad-copy-spru` | 990 ₽ |
+| `cold-call-script` | Лиды и продажи | `@szhmi/cold-call-script-spru` | 990 ₽ |
+| `lead-qualifier` | Лиды и продажи | `@szhmi/lead-qualifier-spru` | 990 ₽ |
+| `lead-score` | Лиды и продажи | `@szhmi/lead-score-spru` | 990 ₽ |
+| `pricing-copy` | Лиды и продажи | `@szhmi/pricing-copy-spru` | 990 ₽ |
+| `competitor-deep-dive` | Анализ рынка и быстрый рост | `@szhmi/competitor-deep-dive-spru` | 990 ₽ |
+| `demand-trends` | Анализ рынка и быстрый рост | `@szhmi/demand-trends-spru` | 990 ₽ |
+| `growth-plan-fast` | Анализ рынка и быстрый рост | `@szhmi/growth-plan-fast-spru` | 990 ₽ |
+| `market-report` | Анализ рынка и быстрый рост | `@szhmi/market-report-spru` | 990 ₽ |
+| `market-sizing` | Анализ рынка и быстрый рост | `@szhmi/market-sizing-spru` | 990 ₽ |
+| `price-positioning` | Анализ рынка и быстрый рост | `@szhmi/price-positioning-spru` | 990 ₽ |
+| `markdown-toc` | Операционка и процессы | `@szhmi/markdown-toc-spru` | 990 ₽ |
+| `okr-draft` | Операционка и процессы | `@szhmi/okr-draft-spru` | 990 ₽ |
+| `prompt-template` | Операционка и процессы | `@szhmi/prompt-template-spru` | 990 ₽ |
+| `ffmpeg-recipe` | Видео и визуал | `@szhmi/ffmpeg-recipe-spru` | 1490 ₽ |
+| `storyboard-cards` | Видео и визуал | `@szhmi/storyboard-cards-spru` | 990 ₽ |
+| `subtitle-srt` | Видео и визуал | `@szhmi/subtitle-srt-spru` | 1490 ₽ |
+| `thumbnail-plan` | Видео и визуал | `@szhmi/thumbnail-plan-spru` | 1490 ₽ |
+| `video-studio` | Видео и визуал | `video-studio-spru` | 990 ₽ |
+| `keyword-density` | Сайт и SEO | `@szhmi/keyword-density-spru` | 990 ₽ |
+| `landing-composer` | Сайт и SEO | `landing-composer-spru` | 990 ₽ |
+| `page-anatomy` | Сайт и SEO | `@szhmi/page-anatomy-spru` | 990 ₽ |
+| `page-speed-checklist` | Сайт и SEO | `@szhmi/page-speed-checklist-spru` | 990 ₽ |
+| `redirect-map` | Сайт и SEO | `@szhmi/redirect-map-spru` | 990 ₽ |
+| `robots-gen` | Сайт и SEO | `@szhmi/robots-gen-spru` | 990 ₽ |
+| `sitemap-gen` | Сайт и SEO | `@szhmi/sitemap-gen-spru` | 990 ₽ |
 
 ## License
 
