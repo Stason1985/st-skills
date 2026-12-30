@@ -50,6 +50,17 @@ python3 scripts/lead_score.py --demo
 
 0 — успех; 2 — есть горячие лиды; 1 — ошибка ввода
 
+
+## Permissions
+
+- **Read:** only the input passed by the caller and files named in explicit arguments;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## License
 
 MIT. See `LICENSE`.

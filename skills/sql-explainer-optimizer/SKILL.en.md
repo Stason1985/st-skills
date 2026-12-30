@@ -34,3 +34,13 @@ npx sql-explainer-optimizer-spru --demo
 - Read-only: only `SELECT` is generated, mutations are rejected.
 - An ambiguous question returns `needs_clarification` instead of a guess.
 - No network access; execution happens on a temporary local database.
+
+## Permissions
+
+- **Read:** only the input passed by the caller and files named in explicit arguments;
+- **Write:** none — the skill writes nothing to disk;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.

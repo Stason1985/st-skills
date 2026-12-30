@@ -38,6 +38,17 @@ python3 scripts/a11y_audit.py --self-test
 | checks visible focus and the :focus style | implemented |
 | checks touch target size from 44 px | implemented |
 
+
+## Permissions
+
+- **Read:** only the file passed by the caller (`--file`), read-only;
+- **Write:** none — the skill writes nothing to disk;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 | Code | Meaning |

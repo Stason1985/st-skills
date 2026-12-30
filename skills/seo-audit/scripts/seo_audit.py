@@ -108,7 +108,7 @@ def audit(html: str) -> dict:
     lang = meta_content(html_attrs.group(1), "lang") if html_attrs else ""
     if not lang:
         add("info", "no_lang", "Не указан lang у <html>",
-            "Добавить lang=\"ru\" на корневой элемент")
+            "Указать lang на корневой элемент — значение по фактическому языку страницы")
 
     headings = [(int(m.group(1)), strip_tags(m.group(2))) for m in H_RE.finditer(html)]
     h1s = [t for lvl, t in headings if lvl == 1]

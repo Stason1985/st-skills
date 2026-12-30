@@ -69,6 +69,17 @@ report.md (summary, findings, recommendations, risks, data note), summary.tsv, f
 With `--out` a folder is created with TSV tables (tab separated, numbers in columns —
 they open in Excel directly) and a Markdown report.
 
+
+## Permissions
+
+- **Read:** only the input passed by the caller and files named in explicit arguments;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Limitations
 - The report does not recompute figures: it consolidates and interprets what the other skills computed. If a block is missing, the related conclusion line is skipped. No network access.
 - Offline: standard library of Python 3.12 only, no network and no API keys.

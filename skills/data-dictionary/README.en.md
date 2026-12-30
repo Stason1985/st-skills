@@ -59,6 +59,17 @@ Runs fully offline, Python 3.12 standard library only, no API keys, no network.
 
 0 — success; 1 — input error; 2 — problems found.
 
+
+## Permissions
+
+- **Read:** only the text passed by the caller (`--text`) and files named in explicit arguments;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## License
 
 MIT, see `LICENSE`.

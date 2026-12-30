@@ -9,6 +9,13 @@ modes:
 read_only: true
 network: false
 dry_run: true
+permissions:
+  read: "только текст, переданный вызывающим"
+  write: "нет — навык ничего не пишет на диск"
+  network: "сетевых вызовов нет"
+  delete: false
+  exec: false
+  secrets: false
 npm_package: "pivot-spru"
 script: "pivot_lite.py"
 input_schema:
@@ -20,6 +27,10 @@ input_schema:
       type: boolean
     text:
       type: string
+    args:
+      type: array
+      items:
+        type: string
 output_schema:
   type: object
   required: []

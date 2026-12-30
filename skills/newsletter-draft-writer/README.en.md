@@ -39,6 +39,17 @@ python3 scripts/newsletter_draft.py --input issue.json --out letter.md
 python3 scripts/newsletter_draft.py --input issue.json --html letter.html --check
 ```
 
+
+## Permissions
+
+- **Read:** only the text passed by the caller (`--text`) and files named in explicit arguments;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## License
 
 MIT

@@ -33,6 +33,17 @@ python3 scripts/sql_migrate.py --spec migration.md --json
 - `scripts/sql-migration-planner.py` — working script (Python 3.12, standard library only)
 - `examples/demo.md` — input and output example
 
+
+## Permissions
+
+- **Read:** only the input passed by the caller and files named in explicit arguments;
+- **Write:** none — the skill writes nothing to disk;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## License
 
 MIT

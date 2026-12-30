@@ -36,6 +36,17 @@ python3 scripts/style_guide.py --self-test
 | отчёт с указанием мест нарушений | implemented |
 | режимы --check и --build | implemented |
 
+
+## Permissions
+
+- **Read:** only the input passed by the caller and files named in explicit arguments;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 | Code | Meaning |

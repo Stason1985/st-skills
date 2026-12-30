@@ -35,6 +35,17 @@ python3 scripts/seo_audit.py --demo
 
 Checks title presence and length, description, canonical, robots, viewport, Open Graph, lang attribute, a single H1, heading order, alt on every image and non-empty anchor text. Returns findings with priority P0 (breaks indexing), P1 (hurts ranking) and P2 (minor), plus an overall score.
 
+
+## Permissions
+
+- **Read:** only the file passed by the caller (`--file`), read-only;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 0 — success; 1 — input error; 2 — critical (P0) findings.

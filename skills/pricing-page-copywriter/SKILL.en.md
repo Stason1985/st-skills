@@ -36,6 +36,17 @@ python3 scripts/pricing_copy.py --self-test
 | подстановка цены и пересчёт цены за единицу | implemented |
 | выгрузка всех вариантов в Markdown или JSON | implemented |
 
+
+## Permissions
+
+- **Read:** only the input passed by the caller and files named in explicit arguments;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 | Code | Meaning |

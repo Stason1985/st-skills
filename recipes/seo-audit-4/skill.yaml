@@ -6,9 +6,16 @@ description: "Рецепт из пяти навыков S.T.: техническ
 category: marketing
 subgroup: recipes
 modes: [cli, npm, mcp]
-read_only: true
+read_only: false
 network: false
 dry_run: true
+permissions:
+  read: "только файл, указанный вызывающим (--file), только на чтение"
+  write: "только файл отчёта по пути из --out (путь задаёт вызывающий); иные файлы не создаются и не изменяются"
+  network: "сетевых вызовов нет"
+  delete: false
+  exec: false
+  secrets: false
 components:
   - seo-audit
   - landing-page-anatomy
@@ -36,6 +43,10 @@ input_schema:
     file:
       type: string
     keywords:
+      type: array
+      items:
+        type: string
+    args:
       type: array
       items:
         type: string

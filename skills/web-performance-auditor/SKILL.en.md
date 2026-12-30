@@ -32,6 +32,17 @@ python3 scripts/page_speed_checklist.py --demo
 - Считает скрипты, CSS-файлы, веб-шрифты и инлайн-стили
 - Разделяет критичные замечания и предупреждения, код выхода 2 при критичных
 
+
+## Permissions
+
+- **Read:** only the file passed by the caller (`--file`), read-only;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 0 — критичных замечаний нет; 2 — есть критичные замечания; 1 — ошибка ввода

@@ -29,3 +29,13 @@ Full report is written to `report.md` and `report.json`.
 - Every number is compared with the source, not with memory.
 - Unverified values are flagged, never corrected by guesswork.
 - A report lists what mismatches and what is missing.
+
+## Permissions
+
+- **Read:** only the text passed by the caller (`--text`) and files named in explicit arguments;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.

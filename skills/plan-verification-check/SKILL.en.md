@@ -53,6 +53,17 @@ Exit codes: `0` — plan built, `2` — file not found or missing arguments,
 - **Priority follows risk, not volume**: payments and security rank above convenience.
 - **Gaps are shown, not hidden**: an empty plan signals that the brief was not parsed.
 
+
+## Permissions
+
+- **Read:** only the input passed by the caller and files named in explicit arguments;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Limitations
 
 - The brief is parsed as text: requirements are worded, not tagged.

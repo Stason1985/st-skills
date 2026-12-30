@@ -38,6 +38,17 @@ python3 scripts/sql_migrate.py --self-test
 | marks irreversible steps that need a backup | implemented |
 | produces a plan with a maintenance window flag | implemented |
 
+
+## Permissions
+
+- **Read:** only the input passed by the caller and files named in explicit arguments;
+- **Write:** none — the skill writes nothing to disk;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 | Code | Meaning |

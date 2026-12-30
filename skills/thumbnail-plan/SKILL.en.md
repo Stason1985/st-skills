@@ -32,6 +32,17 @@ python3 scripts/thumbnail_plan.py --demo
 - Проверки: длина текста, пересечение кадров, выход за длительность
 - Проверяет наличие хука в первом кадре и призыва в последнем
 
+
+## Permissions
+
+- **Read:** only the file passed by the caller (`--file`), read-only;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 0 — план без замечаний; 2 — есть замечания к плану; 1 — ошибка ввода

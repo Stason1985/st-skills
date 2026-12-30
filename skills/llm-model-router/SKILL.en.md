@@ -48,6 +48,17 @@ Exit codes: `0` — a primary provider exists, `2` — bad arguments or broken c
   makes the call, not a hidden formula.
 - **Task type beats price**: a provider without the needed task type gets a penalty, not a silent drop.
 
+
+## Permissions
+
+- **Read:** only the input passed by the caller and files named in explicit arguments;
+- **Write:** none — the skill writes nothing to disk;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Limitations
 
 - Limits and counters come from the config: the script never queries provider APIs and does not know

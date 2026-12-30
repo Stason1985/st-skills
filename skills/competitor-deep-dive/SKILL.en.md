@@ -73,6 +73,17 @@ report.md (summary and conclusions), competitors.tsv, dynamics.tsv, medians.tsv,
 With `--out` a folder is created with TSV tables (tab separated, numbers in columns —
 they open in Excel directly) and a Markdown report.
 
+
+## Permissions
+
+- **Read:** only the text passed by the caller (`--text`) and files named in explicit arguments;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Limitations
 - Data comes only from the supplied file: no network, nothing is fetched. With fewer than two competitors the median is computed from available values. Shares without an explicit share field are computed from revenue.
 - Offline: standard library of Python 3.12 only, no network and no API keys.

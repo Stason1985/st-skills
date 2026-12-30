@@ -26,19 +26,19 @@
 Все навыки сразу:
 
 ```bash
-npx -y @szhmi/st-skills
+npx -y @szhmi/st-skills@0.9.1
 ```
 
 Один блок (например, документы):
 
 ```bash
-npx -y @szhmi/st-skills pack docs
+npx -y @szhmi/st-skills@0.9.1 pack docs
 ```
 
 Один навык:
 
 ```bash
-npx -y @szhmi/st-skills add docx-writer
+npx -y @szhmi/st-skills@0.9.1 add docx-writer
 ```
 
 Через репозиторий (для Claude Code / Codex / Cursor):
@@ -56,7 +56,7 @@ npx -y skills add Stason1985/st-skills
 | Codex CLI / Gemini CLI / OpenCode | `npx -y skills add Stason1985/st-skills` |
 | MCP-агенты | `https://st-skills-mcp.spru.run/mcp/<навык>/mcp` — 83 сервера, HTTP streamable |
 | skills.sh | `npx -y skills add Stason1985/st-skills` — индекс читает тот же формат |
-| npm | `npx -y @szhmi/st-skills` |
+| npm | `npx -y @szhmi/st-skills@0.9.1` |
 | ClawHub / OpenClaw | `clawhub install @Stason1985/st-<навык>` — все навыки опубликованы как `st-<slug>` |
 | Любой агент по протоколу Agent Skills | `https://st-skills.ru/.well-known/agent-skills/index.json` |
 
@@ -66,15 +66,15 @@ npx -y skills add Stason1985/st-skills
 
 | Команда | Что делает |
 |---|---|
-| `npx -y @szhmi/st-skills` | установить все 83 навыков |
-| `npx -y @szhmi/st-skills list` | каталог навыков с блоками и ценами |
-| `npx -y @szhmi/st-skills packs` | девять блоков с составом и ценами |
-| `npx -y @szhmi/st-skills pack <id>` | установить блок (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
-| `npx -y @szhmi/st-skills add <name>` | установить один навык |
-| `npx -y @szhmi/st-skills verify` | проверить, что навыки установлены |
+| `npx -y @szhmi/st-skills@0.9.1` | установить все 83 навыков |
+| `npx -y @szhmi/st-skills@0.9.1 list` | каталог навыков с блоками и ценами |
+| `npx -y @szhmi/st-skills@0.9.1 packs` | девять блоков с составом и ценами |
+| `npx -y @szhmi/st-skills@0.9.1 pack <id>` | установить блок (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
+| `npx -y @szhmi/st-skills@0.9.1 add <name>` | установить один навык |
+| `npx -y @szhmi/st-skills@0.9.1 verify` | проверить, что навыки установлены |
 
 Куда ставится: `~/.agents/skills/` и `~/.claude/skills/` (если каталог `~/.claude` есть).
-Другой путь: `npx -y @szhmi/st-skills --dir ./skills`.
+Другой путь: `npx -y @szhmi/st-skills@0.9.1 --dir ./skills`.
 
 ## Структура репозитория
 
@@ -94,7 +94,7 @@ bin/st-skills.mjs           — установщик (тот же, что в npm
 npx -y skills add Stason1985/st-skills
 ```
 
-Или весь набор одной командой через npm: `npx -y @szhmi/st-skills`.
+Или весь набор одной командой через npm: `npx -y @szhmi/st-skills@0.9.1`.
 
 ## Цены
 
@@ -203,8 +203,8 @@ npx -y skills add Stason1985/st-skills
 Отключить:
 
 ```bash
-npx -y @szhmi/st-skills --no-telemetry
-ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills
+npx -y @szhmi/st-skills@0.9.1 --no-telemetry
+ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.9.1
 ```
 
 Также принимаются значения `off` и `false`. Флаг `--telemetry` оставлен для

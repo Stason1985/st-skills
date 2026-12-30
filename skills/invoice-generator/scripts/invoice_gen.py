@@ -98,14 +98,14 @@ def render_markdown(data: dict, calc: dict) -> str:
     return "\n".join(out)
 
 
-def render_html(data: dict, calc: dict) -> str:
+def render_html(data: dict, calc: dict, lang: str = "ru") -> str:
     esc = html.escape
     rows = "".join(
         f"<tr><td>{l['n']}</td><td>{esc(str(l['name']))}</td><td>{l['qty']:g}</td>"
         f"<td>{money(l['price'])}</td><td>{l['discount']:g}%</td><td>{money(l['net'])}</td>"
         f"<td>{money(l['vat'])}</td><td>{money(l['total'])}</td></tr>" for l in calc["lines"])
     return "\n".join([
-        "<!doctype html><html lang=\"ru\"><head><meta charset=\"utf-8\">",
+        f"<!doctype html><html lang=\"{html.escape(lang)}\"><head><meta charset=\"utf-8\">",
         f"<title>Счёт № {esc(str(data.get('number', '')))}</title></head>",
         "<body style=\"font-family:sans-serif\">",
         f"<h1>Счёт № {esc(str(data.get('number', '')))}</h1>",
@@ -180,6 +180,7 @@ def main(argv=None) -> int:
     ap.add_argument("--out", help="файл для markdown-версии")
     ap.add_argument("--html", help="файл для html-версии")
     ap.add_argument("--json", help="файл для json-версии")
+    ap.add_argument("--lang", default="ru", help="язык HTML-версии счёта (lang-атрибут)")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--demo", action="store_true")
     ap.add_argument("--self-test", action="store_true")
@@ -199,7 +200,7 @@ def main(argv=None) -> int:
     if args.out:
         Path(args.out).expanduser().write_text(md, encoding="utf-8")
     if args.html:
-        Path(args.html).expanduser().write_text(render_html(data, calc), encoding="utf-8")
+        Path(args.html).expanduser().write_text(render_html(data, calc, args.lang), encoding="utf-8")
     if args.json:
         Path(args.json).expanduser().write_text(
             json.dumps({"invoice": data, "calc": calc}, ensure_ascii=False, indent=2), encoding="utf-8")

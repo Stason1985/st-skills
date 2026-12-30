@@ -46,3 +46,13 @@ python3 skills/design-audit/scripts/design_audit.py --demo
 - Запустили без `--demo` на несуществующем файле — будет код `2`, так и задумано.
 - Windows: команда `python3` может называться `python`.
 - JSON печатается в stdout, его удобно перенаправлять в файл.
+
+## Permissions
+
+- **Read:** only the input passed by the caller and files named in explicit arguments;
+- **Write:** none — the skill writes nothing to disk;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.

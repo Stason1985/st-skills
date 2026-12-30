@@ -36,6 +36,17 @@ python3 scripts/cold_call_script.py --self-test
 | тайминг этапов разговора | implemented |
 | шаблоны follow-up: письмо, сообщение, звонок через N дней | implemented |
 
+
+## Permissions
+
+- **Read:** only the input passed by the caller and files named in explicit arguments;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 | Code | Meaning |

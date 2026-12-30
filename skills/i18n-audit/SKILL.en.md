@@ -38,6 +38,17 @@ python3 scripts/i18n_audit.py --self-test
 | checks date order (DMY or MDY) per locale | implemented |
 | gives a localisation score and a list of findings | implemented |
 
+
+## Permissions
+
+- **Read:** only the file passed by the caller (`--file`), read-only;
+- **Write:** none — the skill writes nothing to disk;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 | Code | Meaning |

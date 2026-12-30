@@ -1,12 +1,12 @@
 {
-  "generated": "auto",
+  "generated": "eval_runner",
   "skills": 84,
-  "perfect": 83,
-  "avg_score": 99.9,
+  "perfect": 71,
+  "avg_score": 98.7,
   "results": [
     {
       "skill": "price-monitoring-tracker",
-      "score": 92,
+      "score": 86,
       "checks": {
         "golden_output": true,
         "exit_code": true,
@@ -17,19 +17,367 @@
         "network_flagged": true,
         "network_path_verified": false,
         "read_only": true,
+        "no_invented_fields": false,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.065,
+        "seconds": 0.052,
         "sha_mismatch": false,
         "stderr": "",
-        "network": "разрешена по флагу",
-        "network_note": "сетевой режим не проверен офлайн-прогоном",
-        "demo_chars": 270,
+        "network_note": "сетевой режим офлайн-прогоном не проверяется",
+        "invented_fields": [
+          "CSV"
+        ],
         "selftest_checks": 18
+      }
+    },
+    {
+      "skill": "deliverability",
+      "score": 92,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "no_temp_leak": true,
+        "deterministic": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true,
+        "no_invented_fields": false,
+        "output_substantive": true,
+        "docs_mention_script": true,
+        "no_side_effect_files": true,
+        "selftest_min_10": true
+      },
+      "detail": {
+        "seconds": 0.045,
+        "sha_mismatch": false,
+        "stderr": "",
+        "invented_fields": [
+          "SPF",
+          "запись",
+          "all",
+          "DKIM",
+          "селектор"
+        ],
+        "selftest_checks": 18
+      }
+    },
+    {
+      "skill": "design-audit",
+      "score": 92,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "no_temp_leak": true,
+        "deterministic": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true,
+        "no_invented_fields": false,
+        "output_substantive": true,
+        "docs_mention_script": true,
+        "no_side_effect_files": true,
+        "selftest_min_10": true
+      },
+      "detail": {
+        "seconds": 0.04,
+        "sha_mismatch": false,
+        "stderr": "",
+        "invented_fields": [
+          "почему"
+        ],
+        "selftest_checks": 18
+      }
+    },
+    {
+      "skill": "docx-writer",
+      "score": 92,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "no_temp_leak": true,
+        "deterministic": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true,
+        "no_invented_fields": false,
+        "output_substantive": true,
+        "docs_mention_script": true,
+        "no_side_effect_files": true,
+        "selftest_min_10": true
+      },
+      "detail": {
+        "seconds": 0.042,
+        "sha_mismatch": false,
+        "stderr": "",
+        "invented_fields": [
+          "DOCX записан"
+        ],
+        "selftest_checks": 23
+      }
+    },
+    {
+      "skill": "frontend-ui-review",
+      "score": 92,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "no_temp_leak": true,
+        "deterministic": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true,
+        "no_invented_fields": false,
+        "output_substantive": true,
+        "docs_mention_script": true,
+        "no_side_effect_files": true,
+        "selftest_min_10": true
+      },
+      "detail": {
+        "seconds": 0.037,
+        "sha_mismatch": false,
+        "stderr": "",
+        "invented_fields": [
+          "critical"
+        ],
+        "selftest_checks": 18
+      }
+    },
+    {
+      "skill": "keyword-research",
+      "score": 92,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "no_temp_leak": true,
+        "deterministic": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true,
+        "no_invented_fields": false,
+        "output_substantive": true,
+        "docs_mention_script": true,
+        "no_side_effect_files": true,
+        "selftest_min_10": true
+      },
+      "detail": {
+        "seconds": 0.033,
+        "sha_mismatch": false,
+        "stderr": "",
+        "invented_fields": [
+          "Title",
+          "H1"
+        ],
+        "selftest_checks": 13
+      }
+    },
+    {
+      "skill": "landing-page-anatomy",
+      "score": 92,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "no_temp_leak": true,
+        "deterministic": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true,
+        "no_invented_fields": false,
+        "output_substantive": true,
+        "docs_mention_script": true,
+        "no_side_effect_files": true,
+        "selftest_min_10": true
+      },
+      "detail": {
+        "seconds": 0.028,
+        "sha_mismatch": false,
+        "stderr": "",
+        "invented_fields": [
+          "title",
+          "description",
+          "canonical",
+          "og_image"
+        ],
+        "selftest_checks": 18
+      }
+    },
+    {
+      "skill": "newsletter-draft-writer",
+      "score": 92,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "no_temp_leak": true,
+        "deterministic": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true,
+        "no_invented_fields": false,
+        "output_substantive": true,
+        "docs_mention_script": true,
+        "no_side_effect_files": true,
+        "selftest_min_10": true
+      },
+      "detail": {
+        "seconds": 0.035,
+        "sha_mismatch": false,
+        "stderr": "",
+        "invented_fields": [
+          "https"
+        ],
+        "selftest_checks": 14
+      }
+    },
+    {
+      "skill": "office-doc-generator",
+      "score": 92,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "no_temp_leak": true,
+        "deterministic": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true,
+        "no_invented_fields": false,
+        "output_substantive": true,
+        "docs_mention_script": true,
+        "no_side_effect_files": true,
+        "selftest_min_10": true
+      },
+      "detail": {
+        "seconds": 0.047,
+        "sha_mismatch": false,
+        "stderr": "",
+        "invented_fields": [
+          "docx",
+          "pptx"
+        ],
+        "selftest_checks": 18
+      }
+    },
+    {
+      "skill": "robots-txt-generator",
+      "score": 92,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "no_temp_leak": true,
+        "deterministic": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true,
+        "no_invented_fields": false,
+        "output_substantive": true,
+        "docs_mention_script": true,
+        "no_side_effect_files": true,
+        "selftest_min_10": true
+      },
+      "detail": {
+        "seconds": 0.031,
+        "sha_mismatch": false,
+        "stderr": "",
+        "invented_fields": [
+          "Disallow",
+          "Sitemap"
+        ],
+        "selftest_checks": 13
+      }
+    },
+    {
+      "skill": "seo-audit",
+      "score": 92,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "no_temp_leak": true,
+        "deterministic": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true,
+        "no_invented_fields": false,
+        "output_substantive": true,
+        "docs_mention_script": true,
+        "no_side_effect_files": true,
+        "selftest_min_10": true
+      },
+      "detail": {
+        "seconds": 0.034,
+        "sha_mismatch": false,
+        "stderr": "",
+        "invented_fields": [
+          "Description"
+        ],
+        "selftest_checks": 13
+      }
+    },
+    {
+      "skill": "video-studio",
+      "score": 92,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "no_temp_leak": true,
+        "deterministic": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true,
+        "no_invented_fields": false,
+        "output_substantive": true,
+        "docs_mention_script": true,
+        "no_side_effect_files": true,
+        "selftest_min_10": true
+      },
+      "detail": {
+        "seconds": 0.317,
+        "sha_mismatch": false,
+        "stderr": "",
+        "invented_fields": [
+          "CTA"
+        ],
+        "selftest_checks": 18
+      }
+    },
+    {
+      "skill": "web-performance-auditor",
+      "score": 92,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "no_temp_leak": true,
+        "deterministic": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true,
+        "no_invented_fields": false,
+        "output_substantive": true,
+        "docs_mention_script": true,
+        "no_side_effect_files": true,
+        "selftest_min_10": true
+      },
+      "detail": {
+        "seconds": 0.031,
+        "sha_mismatch": false,
+        "stderr": "",
+        "invented_fields": [
+          "HTML"
+        ],
+        "selftest_checks": 21
       }
     },
     {
@@ -44,6 +392,7 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
@@ -53,7 +402,7 @@
         "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 269,
+        "invented_fields": [],
         "selftest_checks": 26
       }
     },
@@ -69,16 +418,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.033,
+        "seconds": 0.031,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 1092,
+        "invented_fields": [],
         "selftest_checks": 23
       }
     },
@@ -94,16 +444,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.051,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 690,
+        "invented_fields": [],
         "selftest_checks": 15
       }
     },
@@ -119,17 +470,18 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.032,
         "sha_mismatch": false,
         "stderr": "",
-        "network": "генерирует сетевой код, сам не ходит в сеть",
-        "demo_chars": 207,
+        "network": "генерирует сетевой код, сам в сеть не ходит",
+        "invented_fields": [],
         "selftest_checks": 20
       }
     },
@@ -145,16 +497,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.033,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 879,
+        "invented_fields": [],
         "selftest_checks": 13
       }
     },
@@ -170,16 +523,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.03,
+        "seconds": 0.039,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 256,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -195,16 +549,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.04,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 560,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -220,16 +575,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 822,
+        "invented_fields": [],
         "selftest_checks": 19
       }
     },
@@ -245,16 +601,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.033,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 622,
+        "invented_fields": [],
         "selftest_checks": 17
       }
     },
@@ -270,16 +627,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 661,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -295,16 +653,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.05,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 455,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -320,16 +679,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 211,
+        "invented_fields": [],
         "selftest_checks": 15
       }
     },
@@ -345,16 +705,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.03,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 1592,
+        "invented_fields": [],
         "selftest_checks": 12
       }
     },
@@ -370,16 +731,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.032,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 2136,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -395,6 +757,7 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
@@ -404,7 +767,7 @@
         "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 1079,
+        "invented_fields": [],
         "selftest_checks": 21
       }
     },
@@ -420,16 +783,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 466,
+        "invented_fields": [],
         "selftest_checks": 11
       }
     },
@@ -445,16 +809,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.04,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 593,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -470,16 +835,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 827,
+        "invented_fields": [],
         "selftest_checks": 20
       }
     },
@@ -495,42 +861,18 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.032,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 186,
+        "invented_fields": [],
         "selftest_checks": 17
-      }
-    },
-    {
-      "skill": "deliverability",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "no_temp_leak": true,
-        "deterministic": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true,
-        "output_substantive": true,
-        "docs_mention_script": true,
-        "no_side_effect_files": true,
-        "selftest_min_10": true
-      },
-      "detail": {
-        "seconds": 0.045,
-        "sha_mismatch": false,
-        "stderr": "",
-        "demo_chars": 1595,
-        "selftest_checks": 18
       }
     },
     {
@@ -545,42 +887,18 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.031,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 1711,
+        "invented_fields": [],
         "selftest_checks": 17
-      }
-    },
-    {
-      "skill": "design-audit",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "no_temp_leak": true,
-        "deterministic": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true,
-        "output_substantive": true,
-        "docs_mention_script": true,
-        "no_side_effect_files": true,
-        "selftest_min_10": true
-      },
-      "detail": {
-        "seconds": 0.034,
-        "sha_mismatch": false,
-        "stderr": "",
-        "demo_chars": 1179,
-        "selftest_checks": 18
       }
     },
     {
@@ -595,42 +913,18 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.046,
+        "seconds": 0.039,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 261,
+        "invented_fields": [],
         "selftest_checks": 18
-      }
-    },
-    {
-      "skill": "docx-writer",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "no_temp_leak": true,
-        "deterministic": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true,
-        "output_substantive": true,
-        "docs_mention_script": true,
-        "no_side_effect_files": true,
-        "selftest_min_10": true
-      },
-      "detail": {
-        "seconds": 0.042,
-        "sha_mismatch": false,
-        "stderr": "",
-        "demo_chars": 316,
-        "selftest_checks": 23
       }
     },
     {
@@ -645,16 +939,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.046,
+        "seconds": 0.033,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 403,
+        "invented_fields": [],
         "selftest_checks": 14
       }
     },
@@ -670,16 +965,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.038,
+        "seconds": 0.033,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 624,
+        "invented_fields": [],
         "selftest_checks": 25
       }
     },
@@ -695,42 +991,18 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 448,
+        "invented_fields": [],
         "selftest_checks": 17
-      }
-    },
-    {
-      "skill": "frontend-ui-review",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "no_temp_leak": true,
-        "deterministic": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true,
-        "output_substantive": true,
-        "docs_mention_script": true,
-        "no_side_effect_files": true,
-        "selftest_min_10": true
-      },
-      "detail": {
-        "seconds": 0.04,
-        "sha_mismatch": false,
-        "stderr": "",
-        "demo_chars": 1224,
-        "selftest_checks": 18
       }
     },
     {
@@ -745,6 +1017,7 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
@@ -754,7 +1027,7 @@
         "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 2193,
+        "invented_fields": [],
         "selftest_checks": 14
       }
     },
@@ -770,16 +1043,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.047,
+        "seconds": 0.04,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 325,
+        "invented_fields": [],
         "selftest_checks": 21
       }
     },
@@ -795,16 +1069,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.033,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 608,
+        "invented_fields": [],
         "selftest_checks": 13
       }
     },
@@ -820,42 +1095,18 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.032,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 663,
+        "invented_fields": [],
         "selftest_checks": 14
-      }
-    },
-    {
-      "skill": "keyword-research",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "no_temp_leak": true,
-        "deterministic": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true,
-        "output_substantive": true,
-        "docs_mention_script": true,
-        "no_side_effect_files": true,
-        "selftest_min_10": true
-      },
-      "detail": {
-        "seconds": 0.045,
-        "sha_mismatch": false,
-        "stderr": "",
-        "demo_chars": 1151,
-        "selftest_checks": 13
       }
     },
     {
@@ -870,41 +1121,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.032,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 1724,
-        "selftest_checks": 18
-      }
-    },
-    {
-      "skill": "landing-page-anatomy",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "no_temp_leak": true,
-        "deterministic": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true,
-        "output_substantive": true,
-        "docs_mention_script": true,
-        "no_side_effect_files": true,
-        "selftest_min_10": true
-      },
-      "detail": {
-        "seconds": 0.03,
-        "sha_mismatch": false,
-        "stderr": "",
-        "demo_chars": 970,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -920,16 +1147,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.03,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 724,
+        "invented_fields": [],
         "selftest_checks": 24
       }
     },
@@ -945,16 +1173,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.033,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 510,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -970,16 +1199,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.033,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 600,
+        "invented_fields": [],
         "selftest_checks": 17
       }
     },
@@ -995,16 +1225,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.039,
+        "seconds": 0.031,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 275,
+        "invented_fields": [],
         "selftest_checks": 15
       }
     },
@@ -1020,16 +1251,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 3195,
+        "invented_fields": [],
         "selftest_checks": 14
       }
     },
@@ -1045,16 +1277,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.039,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 364,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -1070,16 +1303,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 784,
+        "invented_fields": [],
         "selftest_checks": 11
       }
     },
@@ -1095,16 +1329,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 574,
+        "invented_fields": [],
         "selftest_checks": 20
       }
     },
@@ -1120,66 +1355,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.027,
+        "seconds": 0.029,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 992,
-        "selftest_checks": 18
-      }
-    },
-    {
-      "skill": "newsletter-draft-writer",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "no_temp_leak": true,
-        "deterministic": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true,
-        "output_substantive": true,
-        "docs_mention_script": true,
-        "no_side_effect_files": true,
-        "selftest_min_10": true
-      },
-      "detail": {
-        "seconds": 0.036,
-        "sha_mismatch": false,
-        "stderr": "",
-        "demo_chars": 439,
-        "selftest_checks": 14
-      }
-    },
-    {
-      "skill": "office-doc-generator",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "no_temp_leak": true,
-        "deterministic": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true,
-        "output_substantive": true,
-        "docs_mention_script": true,
-        "no_side_effect_files": true,
-        "selftest_min_10": true
-      },
-      "detail": {
-        "seconds": 0.049,
-        "sha_mismatch": false,
-        "stderr": "",
-        "demo_chars": 682,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -1195,16 +1381,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.03,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 608,
+        "invented_fields": [],
         "selftest_checks": 12
       }
     },
@@ -1220,16 +1407,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 179,
+        "invented_fields": [],
         "selftest_checks": 16
       }
     },
@@ -1245,16 +1433,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.359,
+        "seconds": 0.436,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 192,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -1270,16 +1459,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.04,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 321,
+        "invented_fields": [],
         "selftest_checks": 15
       }
     },
@@ -1295,16 +1485,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.038,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 470,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -1320,16 +1511,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 566,
+        "invented_fields": [],
         "selftest_checks": 13
       }
     },
@@ -1345,16 +1537,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.039,
+        "seconds": 0.033,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 1377,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -1370,16 +1563,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 315,
+        "invented_fields": [],
         "selftest_checks": 13
       }
     },
@@ -1395,16 +1589,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.04,
+        "seconds": 0.03,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 325,
+        "invented_fields": [],
         "selftest_checks": 13
       }
     },
@@ -1420,16 +1615,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 538,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -1445,16 +1641,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.032,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 482,
+        "invented_fields": [],
         "selftest_checks": 20
       }
     },
@@ -1470,42 +1667,18 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.03,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 221,
+        "invented_fields": [],
         "selftest_checks": 15
-      }
-    },
-    {
-      "skill": "robots-txt-generator",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "no_temp_leak": true,
-        "deterministic": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true,
-        "output_substantive": true,
-        "docs_mention_script": true,
-        "no_side_effect_files": true,
-        "selftest_min_10": true
-      },
-      "detail": {
-        "seconds": 0.035,
-        "sha_mismatch": false,
-        "stderr": "",
-        "demo_chars": 237,
-        "selftest_checks": 13
       }
     },
     {
@@ -1520,16 +1693,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.031,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 304,
+        "invented_fields": [],
         "selftest_checks": 15
       }
     },
@@ -1545,42 +1719,18 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.038,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 189,
+        "invented_fields": [],
         "selftest_checks": 31
-      }
-    },
-    {
-      "skill": "seo-audit",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "no_temp_leak": true,
-        "deterministic": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true,
-        "output_substantive": true,
-        "docs_mention_script": true,
-        "no_side_effect_files": true,
-        "selftest_min_10": true
-      },
-      "detail": {
-        "seconds": 0.033,
-        "sha_mismatch": false,
-        "stderr": "",
-        "demo_chars": 930,
-        "selftest_checks": 13
       }
     },
     {
@@ -1595,16 +1745,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.038,
+        "seconds": 0.052,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 1350,
+        "invented_fields": [],
         "selftest_checks": 10
       }
     },
@@ -1620,16 +1771,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.068,
+        "seconds": 0.058,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 356,
+        "invented_fields": [],
         "selftest_checks": 16
       }
     },
@@ -1645,16 +1797,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.355,
+        "seconds": 0.289,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 909,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -1670,16 +1823,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.067,
+        "seconds": 0.054,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 1263,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -1695,16 +1849,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.044,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 1898,
+        "invented_fields": [],
         "selftest_checks": 20
       }
     },
@@ -1720,16 +1875,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.038,
+        "seconds": 0.03,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 753,
+        "invented_fields": [],
         "selftest_checks": 12
       }
     },
@@ -1745,16 +1901,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.041,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 780,
+        "invented_fields": [],
         "selftest_checks": 13
       }
     },
@@ -1770,16 +1927,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.032,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 588,
+        "invented_fields": [],
         "selftest_checks": 20
       }
     },
@@ -1795,16 +1953,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 492,
+        "invented_fields": [],
         "selftest_checks": 14
       }
     },
@@ -1820,16 +1979,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.038,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 399,
+        "invented_fields": [],
         "selftest_checks": 19
       }
     },
@@ -1845,16 +2005,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.031,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 1943,
+        "invented_fields": [],
         "selftest_checks": 17
       }
     },
@@ -1870,16 +2031,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.038,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 1517,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -1895,16 +2057,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 461,
+        "invented_fields": [],
         "selftest_checks": 15
       }
     },
@@ -1920,16 +2083,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 823,
+        "invented_fields": [],
         "selftest_checks": 17
       }
     },
@@ -1945,16 +2109,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.04,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 2359,
+        "invented_fields": [],
         "selftest_checks": 14
       }
     },
@@ -1970,16 +2135,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.04,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 520,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -1995,16 +2161,17 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.044,
+        "seconds": 0.039,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 890,
+        "invented_fields": [],
         "selftest_checks": 18
       }
     },
@@ -2020,67 +2187,18 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.042,
+        "seconds": 0.032,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 505,
+        "invented_fields": [],
         "selftest_checks": 19
-      }
-    },
-    {
-      "skill": "video-studio",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "no_temp_leak": true,
-        "deterministic": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true,
-        "output_substantive": true,
-        "docs_mention_script": true,
-        "no_side_effect_files": true,
-        "selftest_min_10": true
-      },
-      "detail": {
-        "seconds": 0.314,
-        "sha_mismatch": false,
-        "stderr": "",
-        "demo_chars": 1266,
-        "selftest_checks": 18
-      }
-    },
-    {
-      "skill": "web-performance-auditor",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "no_temp_leak": true,
-        "deterministic": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true,
-        "output_substantive": true,
-        "docs_mention_script": true,
-        "no_side_effect_files": true,
-        "selftest_min_10": true
-      },
-      "detail": {
-        "seconds": 0.043,
-        "sha_mismatch": false,
-        "stderr": "",
-        "demo_chars": 596,
-        "selftest_checks": 21
       }
     },
     {
@@ -2095,6 +2213,7 @@
         "fast": true,
         "no_network_code": true,
         "read_only": true,
+        "no_invented_fields": true,
         "output_substantive": true,
         "docs_mention_script": true,
         "no_side_effect_files": true,
@@ -2104,7 +2223,7 @@
         "seconds": 0.068,
         "sha_mismatch": false,
         "stderr": "",
-        "demo_chars": 183,
+        "invented_fields": [],
         "selftest_checks": 15
       }
     }

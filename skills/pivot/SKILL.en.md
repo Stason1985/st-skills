@@ -40,6 +40,17 @@ python3 scripts/pivot_lite.py --self-test
 - top-N строк по итогу
 - вывод в JSON
 
+
+## Permissions
+
+- **Read:** only the text passed by the caller (`--text`) and files named in explicit arguments;
+- **Write:** none — the skill writes nothing to disk;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 - `0` — success, output produced;

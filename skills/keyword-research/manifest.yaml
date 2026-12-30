@@ -12,7 +12,7 @@ inputs:
 outputs:
   - data
 tools: [cli, npm, mcp]
-permissions: [read_only, no_secrets]
+permissions: [read_input_file, write_report_file, no_network, no_secrets]
 examples:
   - examples/demo.md
 evals:

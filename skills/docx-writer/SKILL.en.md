@@ -32,6 +32,17 @@ python3 scripts/docx_writer.py --demo
 - Задаёт заголовок документа отдельным параметром
 - Проверяет, что результат открывается как zip-архив с нужными частями
 
+
+## Permissions
+
+- **Read:** only the text passed by the caller (`--text`) and files named in explicit arguments;
+- **Write:** only the report file at the path given in `--output` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 0 — успех; 2 — документ собран, но есть замечания к структуре; 1 — ошибка ввода

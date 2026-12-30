@@ -39,6 +39,17 @@ Four steps, five skills:
 
 Returns an overall 0-100 score, the count of critical findings, four steps of findings, a Markdown report and, with `--out`, a finished PDF.
 
+
+## Permissions
+
+- **Read:** only the file passed by the caller (`--file`), read-only;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 0 — no critical findings; 1 — input error; 2 — critical (P0) findings present.

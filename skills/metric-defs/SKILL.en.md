@@ -32,6 +32,17 @@ python3 scripts/metric_defs.py --demo
 - Отмечает колонки, где тип данных стоит проверить
 - Выводит Markdown-словарь или JSON
 
+
+## Permissions
+
+- **Read:** only the file passed by the caller (`--file`), read-only;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 0 — успех; 2 — в файле нет колонок; 1 — ошибка ввода

@@ -1,0 +1,153 @@
+{
+  "categories": {
+    "marketing": [
+      "ad-copy-generator",
+      "blog-outline-builder",
+      "newsletter-draft-writer",
+      "pr-description",
+      "robots-txt-generator",
+      "sitemap-xml-generator",
+      "redirect-map",
+      "brand-system",
+      "style-guide",
+      "palette-from-image",
+      "svg-icon-gen",
+      "motion-rules",
+      "thumbnail-plan"
+    ],
+    "sales": [
+      "cold-email-writer",
+      "cold-call-script-writer",
+      "lead-scoring-rubric",
+      "pricing-page-copywriter",
+      "price-monitoring-tracker",
+      "quote-calc"
+    ],
+    "web-quality": [
+      "browser-qa-check",
+      "frontend-ui-review",
+      "web-performance-auditor",
+      "a11y-audit",
+      "design-audit",
+      "content-audit",
+      "landing-page-anatomy",
+      "landing-composer",
+      "seo-audit",
+      "keyword-research"
+    ],
+    "data": [
+      "anomaly-scan",
+      "cohort",
+      "correlation-scan",
+      "data-dictionary",
+      "metric-defs",
+      "pivot",
+      "spreadsheet-insight-analyzer",
+      "sql-explainer-optimizer",
+      "sql-migration-planner",
+      "xlsx-formulas",
+      "top-n-report",
+      "log-parser"
+    ],
+    "finance": [
+      "budget-check",
+      "expense-categorizer",
+      "invoice-generator",
+      "forecast-simple",
+      "unit-economics-calculator"
+    ],
+    "ops": [
+      "okr-drafting-assistant",
+      "decision-log",
+      "project-map",
+      "plan-verification-check",
+      "calendar-plan",
+      "market-research-report"
+    ],
+    "agent-infra": [
+      "mcp-skill-builder",
+      "llm-model-router",
+      "api-client-generator",
+      "json-schema-generator",
+      "code-redundancy-auditor",
+      "test-case-generator",
+      "semver-check",
+      "video-studio",
+      "ffmpeg-recipe",
+      "subtitle-srt"
+    ],
+    "content": [
+      "text-summarizer",
+      "meeting-notes-summarizer",
+      "competitor-deep-dive",
+      "tam-sam-som-calculator",
+      "demand-trends",
+      "growth-plan-90d",
+      "office-doc-generator",
+      "pdf-report-builder",
+      "document-extractor",
+      "docx-writer",
+      "markdown-toc",
+      "plain-translate",
+      "storyboard-card-writer",
+      "tone-of-voice-editor"
+    ],
+    "risk": [
+      "secrets-scan",
+      "pii-redactor",
+      "trust-signal-auditor",
+      "deliverability",
+      "i18n-audit",
+      "survey-parse",
+      "citation-fact-checker"
+    ]
+  },
+  "subgroups": {
+    "sales-outreach": [
+      "cold-email-writer",
+      "cold-call-script-writer",
+      "email-sequence-planner",
+      "sales-playbook-builder"
+    ],
+    "audits": [
+      "a11y-audit",
+      "design-audit",
+      "content-audit",
+      "seo-audit"
+    ]
+  },
+  "risky": {
+    "secrets-scan": {
+      "note": "Ищет секреты в коде и маскирует совпадения в отчёте.",
+      "privacy": "в лог уходят только маскированные совпадения; исходный файл не меняется."
+    },
+    "cold-email-writer": {
+      "note": "Готовит письма по входным данным клиента.",
+      "privacy": "не отправляет письма сам; персональные данные клиента не логируются."
+    },
+    "lead-scoring-rubric": {
+      "note": "Оценивает лид по входным признакам.",
+      "privacy": "не связывается с CRM и не передаёт данные наружу."
+    },
+    "invoice-generator": {
+      "note": "Формирует счёт по входным позициям.",
+      "privacy": "не выставляет счёт в системе учёта; реквизиты берутся только из входа."
+    },
+    "pii-redactor": {
+      "note": "Маскирует персональные данные в тексте.",
+      "privacy": "работает локально: маскирование обратимо только по исходному тексту."
+    },
+    "deliverability": {
+      "note": "Проверяет текст на спам-признаки и доставляемость.",
+      "privacy": "не отправляет письма и не проверяет реальные почтовые ящики."
+    },
+    "cold-call-script-writer": {
+      "note": "Готовит сценарий звонка по входным данным.",
+      "privacy": "не звонит и не обещает результаты, которых нет во входе."
+    },
+    "email-sequence-planner": {
+      "note": "Планирует цепочку писем.",
+      "privacy": "не отправляет письма и не проверяет доставляемость."
+    }
+  }
+}

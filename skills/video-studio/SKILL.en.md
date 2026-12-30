@@ -43,3 +43,13 @@ npx video-studio-spru demo
 - Never start a render from a vague request: build the brief first.
 - At most three clarifying questions; otherwise use defaults (1080×1920, 17 s, 6 shots).
 - No external paid APIs, no invented facts in on-screen text.
+
+## Permissions
+
+- **Read:** only the input passed by the caller and files named in explicit arguments;
+- **Write:** none — the skill writes nothing to disk;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** only tools shipped with the skill (e.g. ffmpeg), no network and no package installs.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.

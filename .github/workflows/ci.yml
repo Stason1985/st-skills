@@ -32,9 +32,38 @@ jobs:
           sys.exit(1 if bad else 0)
           PY
 
+      - name: Линтер навыков (блокирует публикацию)
+        run: |
+          python tools/lint_skills.py
+
+      - name: Самопроверка служебных инструментов
+        run: |
+          set -e
+          for tool in tools/*.py; do
+            case "$tool" in
+              tools/_*.py) continue ;;
+            esac
+            echo "--- $tool"
+            python "$tool" --self-test
+          done
+
+      - name: Манифесты, лицензии и метаданные маркетплейса
+        run: |
+          python tools/license_check.py
+          python tools/skill_manifest.py --check || echo "::warning::manifest.yaml расходится с skill.yaml — пересоберите манифесты"
+
       - name: Золотые фикстуры и eval-баллы
         run: |
-          python platform/run_tests.py
+          if [ -f platform/run_tests.py ]; then
+            python platform/run_tests.py
+          else
+            echo "::warning::platform/run_tests.py нет в репозитории — используется tools/eval_runner.py"
+          fi
+
+      - name: Eval-баллы через tools/eval_runner.py
+        run: |
+          python tools/eval_runner.py --all
+          python tools/eval_runner.py --all --strict || echo "::warning::не все навыки получили 100 баллов"
 
       - name: Единый контракт: адаптеры отвечают {ok,data,warnings,errors}
         run: |

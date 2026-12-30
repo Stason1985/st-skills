@@ -32,6 +32,17 @@ python3 scripts/unit_economics.py --demo
 - Считает срок окупаемости постоянных расходов и LTV/CAC
 - Проверяет вводные и отказывается считать при отрицательных значениях
 
+
+## Permissions
+
+- **Read:** only the file passed by the caller (`--file`), read-only;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 0 — успех; 2 — расчёт посчитан, но есть предупреждения по вводным; 1 — ошибка ввода

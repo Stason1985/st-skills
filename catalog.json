@@ -46,6 +46,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -89,7 +95,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -110,6 +116,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -147,7 +159,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -168,6 +180,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -211,7 +229,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -232,6 +250,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -274,7 +298,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -295,6 +319,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -328,7 +358,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -349,6 +379,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -382,7 +418,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -403,6 +439,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -445,7 +487,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -466,6 +508,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -525,6 +573,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -568,7 +622,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -589,6 +643,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -627,7 +687,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -648,6 +708,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -685,7 +751,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -706,6 +772,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -743,7 +815,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -764,6 +836,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -823,6 +901,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -868,7 +952,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -889,6 +973,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -954,6 +1044,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -997,7 +1093,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1018,6 +1114,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1061,7 +1163,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1082,6 +1184,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1145,6 +1253,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1173,7 +1287,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -1199,6 +1313,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1244,7 +1364,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1265,6 +1385,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1293,7 +1419,7 @@
       "subgroup": "audits",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -1319,6 +1445,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1352,7 +1484,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1373,6 +1505,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1411,12 +1549,12 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "free": false,
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1437,6 +1575,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1479,7 +1623,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1500,6 +1644,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1542,7 +1692,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1563,6 +1713,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1605,7 +1761,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1626,6 +1782,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1658,12 +1820,12 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "free": false,
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1684,6 +1846,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1729,7 +1897,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1750,6 +1918,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1809,6 +1983,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1846,7 +2026,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1867,6 +2047,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1904,7 +2090,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1925,6 +2111,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -1964,12 +2156,12 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "free": true,
       "access": "free",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -1990,6 +2182,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2023,7 +2221,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2044,6 +2242,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2072,12 +2276,12 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "free": true,
       "access": "free",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2098,6 +2302,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2141,7 +2351,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2162,6 +2372,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2221,6 +2437,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2264,7 +2486,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2285,6 +2507,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2322,7 +2550,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2343,6 +2571,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2388,7 +2622,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2409,6 +2643,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2442,7 +2682,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2463,6 +2703,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2501,7 +2747,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2522,6 +2768,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2565,7 +2817,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2586,6 +2838,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2640,6 +2898,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2672,12 +2936,12 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "free": false,
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2698,6 +2962,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2731,7 +3001,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -2757,6 +3027,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2794,7 +3070,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2815,6 +3091,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2857,7 +3139,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2878,6 +3160,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2911,7 +3199,7 @@
       "access": "free",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2932,6 +3220,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -2969,7 +3263,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -2990,6 +3284,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3054,6 +3354,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3096,7 +3402,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3117,6 +3423,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3155,7 +3467,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3176,6 +3488,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3213,7 +3531,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3234,6 +3552,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3262,12 +3586,12 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 86,
       "free": false,
       "access": "pro",
       "permissions": {
         "network": true,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3288,6 +3612,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3325,7 +3655,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3346,6 +3676,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3384,7 +3720,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3405,6 +3741,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3448,7 +3790,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3469,6 +3811,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3512,7 +3860,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3533,6 +3881,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3565,12 +3919,12 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "free": false,
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3591,6 +3945,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3634,7 +3994,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3655,6 +4015,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3719,6 +4085,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3758,12 +4130,12 @@
       "subgroup": "audits",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "free": true,
       "access": "free",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3784,6 +4156,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3827,7 +4205,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3848,6 +4226,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3881,7 +4265,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -3902,6 +4286,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -3960,6 +4350,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4019,6 +4415,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4056,7 +4458,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4077,6 +4479,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4114,7 +4522,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4135,6 +4543,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4178,7 +4592,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4199,6 +4613,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4236,7 +4656,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4257,6 +4677,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4300,7 +4726,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4321,6 +4747,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4366,7 +4798,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4387,6 +4819,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4446,6 +4884,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4489,7 +4933,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4510,6 +4954,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4553,7 +5003,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4574,6 +5024,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4611,7 +5067,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4632,6 +5088,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4675,7 +5137,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4696,6 +5158,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4734,7 +5202,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4755,6 +5223,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4798,7 +5272,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4819,6 +5293,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4847,7 +5327,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -4873,6 +5353,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4911,12 +5397,12 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "free": false,
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4937,6 +5423,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -4974,7 +5466,7 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
@@ -4995,6 +5487,12 @@
           },
           "text": {
             "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       },
@@ -5057,6 +5555,6 @@
       }
     }
   ],
-  "eval_avg": 99.9,
-  "eval_perfect": 83
+  "eval_avg": 98.7,
+  "eval_perfect": 71
 }

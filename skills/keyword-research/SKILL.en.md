@@ -35,6 +35,17 @@ python3 scripts/keyword_research.py --demo
 
 Extracts visible text, counts unigrams and bigrams, weights occurrences in title, H1, H2-H3 and description, computes density per term, flags stuffing and recommends what to add to the title.
 
+
+## Permissions
+
+- **Read:** only the file passed by the caller (`--file`), read-only;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 0 — success; 1 — input error; 2 — critical findings.

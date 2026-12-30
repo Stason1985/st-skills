@@ -35,6 +35,17 @@ python3 scripts/markdown_toc.py --self-test
 | построение оглавления по папке с относительными ссылками | implemented |
 | проверка существующих якорей и битых ссылок внутри документа | implemented |
 
+
+## Permissions
+
+- **Read:** only the file passed by the caller (`--file`), read-only;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Exit codes
 
 | Code | Meaning |

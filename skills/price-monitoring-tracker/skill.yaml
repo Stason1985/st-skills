@@ -6,10 +6,17 @@ modes:
   - cli
   - npm
   - mcp
-read_only: true
+read_only: false
 network: true
-network_flag: "сеть только при явном --check; --demo полностью офлайн"
 dry_run: true
+network_flag: "сеть только при явном --check; --demo полностью офлайн"
+permissions:
+  read: "только текст, переданный вызывающим, и файлы из явных аргументов"
+  write: "только файл отчёта по пути из --out (путь задаёт вызывающий); иные файлы не создаются и не изменяются"
+  network: "только при явном флаге; --demo и --self-test полностью офлайн"
+  delete: false
+  exec: false
+  secrets: false
 npm_package: "price-monitoring-tracker-spru"
 script: "price-tracker.py"
 input_schema:
@@ -21,6 +28,10 @@ input_schema:
       type: boolean
     text:
       type: string
+    args:
+      type: array
+      items:
+        type: string
 output_schema:
   type: object
   required: []

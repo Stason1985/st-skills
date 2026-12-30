@@ -68,6 +68,17 @@ report.md (weekly forecast, channels, economics, risks, conclusions), weekly.tsv
 With `--out` a folder is created with TSV tables (tab separated, numbers in columns —
 they open in Excel directly) and a Markdown report.
 
+
+## Permissions
+
+- **Read:** only the text passed by the caller (`--text`) and files named in explicit arguments;
+- **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
+- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Delete:** none — nothing is deleted;
+- **External programs:** none.
+- **Secrets:** never read and never logged;
+- **Outside the given file:** nothing is changed, system directories are never read.
+
 ## Limitations
 - The model is linear per week and does not account for real seasonality, channel overheating or deal delays. If the target is not reached in time the exit code is 2 — a signal to revisit assumptions, not an error. No network access.
 - Offline: standard library of Python 3.12 only, no network and no API keys.
