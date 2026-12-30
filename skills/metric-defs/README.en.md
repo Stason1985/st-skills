@@ -2,6 +2,20 @@
 
 Parses a CSV table and proposes a metric dictionary: detects each column type (dates, money, percentages, numbers, flags, identifiers, text), counts missing, unique, min, max and average values, and suggests a metric name, aggregation and formula. Use before building reports. Works offline.
 
+## Free, forever
+
+The Free tier is open to everyone, forever — no key, no card. A star and a review are
+not a paywall, they are a bonus on top:
+
+| Action | What you get | How it is verified |
+|---|---|---|
+| ⭐ GitHub star | +1 month of Pro (all skills and recipes) | automatically, in 2 seconds |
+| 📝 Catalogue review or a case post | Lifetime at 50 % off — a 9 950 ₽ promo code | manually: link or screenshot |
+| 🐛 Case study or bug report | Pro forever | manually: an issue or a public case |
+
+Claim a bonus: https://st-skills.ru/reward/
+Repository: https://github.com/Stason1985/st-skills
+
 ## Features
 
 - Классифицирует колонки: даты, деньги, проценты, числа, флаги, идентификаторы, текст

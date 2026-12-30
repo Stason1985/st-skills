@@ -2,6 +2,11 @@
 name: metric-defs
 description: "Считает пропуски, уникальные значения, минимум, максимум. Применяй, когда описать метрики таблицы перед отчётом. Keywords: метрики, определения, kpi, справочник."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Metric Defs — словарь метрик

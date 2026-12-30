@@ -2,6 +2,11 @@
 name: cold-call-script
 description: "Генерирует скрипт холодного звонка под сегмент: структура разговора, вопросы, ветки от возражений и follow-up-касания. Используй, когда нужно выполнить задачу из блока «Лиды и продажи». Keywords: скрипт звонка, холодные звонки, продажи. Keywords:…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Скрипт холодного звонка (cold-call-script)

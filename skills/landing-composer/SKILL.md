@@ -2,6 +2,11 @@
 name: landing-composer
 description: "Собирает одностраничный лендинг из брифа (ключ: значение): hero → обещание → доказательства → как работает → что входит → тарифы → FAQ → форма с одним полем. Keywords: landing page generator, лендинг, посадочная страница, бриф, html. Keywords:…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Landing Composer — сборка лендинга из брифа

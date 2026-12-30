@@ -2,6 +2,11 @@
 name: market-sizing
 description: "TAM по числу клиентов, среднему чеку и частоте покупок. Применяй, когда оценить объём рынка: TAM, SAM, SOM в деньгах и штуках. Keywords: объём рынка, tam, sam, som."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Market Sizing — оценка объёма рынка

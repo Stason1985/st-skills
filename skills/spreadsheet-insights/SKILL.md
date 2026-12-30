@@ -2,6 +2,11 @@
 name: spreadsheet-insights
 description: "Читает CSV и XLSX (zip+xml, без openpyxl), нормализует значения, считает сводку по колонкам, находит дубли и выбросы по IQR, пишет report.md, report.json и. Keywords: csv analysis, xlsx analysis, data cleaning, excel, таблица."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Spreadsheet Insights — анализ CSV/XLSX без pandas

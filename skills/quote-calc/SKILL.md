@@ -2,6 +2,11 @@
 name: quote-calc
 description: "Читает прайс и заказ из JSON, заказ принимается и текстом «код: количество». Применяй, когда посчитать КП по прайсу за минуту. Keywords: расчёт цены, смета, калькулятор цены."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Quote Calc — смета по прайсу

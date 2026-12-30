@@ -2,6 +2,11 @@
 name: decision-log
 description: "Ведёт журнал решений в JSONL: контекст, варианты, решение, владелец, дата. Keywords: журнал решений, jsonl, история."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Decision Log — журнал решений

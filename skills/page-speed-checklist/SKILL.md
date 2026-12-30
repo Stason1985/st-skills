@@ -2,6 +2,11 @@
 name: page-speed-checklist
 description: "Проверяет размер HTML и количество ресурсов на странице. Применяй, когда проверить лендинг перед публикацией. Keywords: скорость сайта, lighthouse, чек-лист оптимизации."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Page Speed Checklist — чек-лист скорости

@@ -2,6 +2,20 @@
 
 Finds related numeric columns in a CSV: detects numeric columns, computes the Pearson coefficient for every pair, ranks pairs by strength and drops weak ones by threshold. Prints a link table and writes a report. Use to spot dependencies in a data export. Works offline.
 
+## Free, forever
+
+The Free tier is open to everyone, forever — no key, no card. A star and a review are
+not a paywall, they are a bonus on top:
+
+| Action | What you get | How it is verified |
+|---|---|---|
+| ⭐ GitHub star | +1 month of Pro (all skills and recipes) | automatically, in 2 seconds |
+| 📝 Catalogue review or a case post | Lifetime at 50 % off — a 9 950 ₽ promo code | manually: link or screenshot |
+| 🐛 Case study or bug report | Pro forever | manually: an issue or a public case |
+
+Claim a bonus: https://st-skills.ru/reward/
+Repository: https://github.com/Stason1985/st-skills
+
 ## Features
 
 - Определяет числовые колонки и отбрасывает текстовые

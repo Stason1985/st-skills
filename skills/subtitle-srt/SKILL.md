@@ -2,6 +2,11 @@
 name: subtitle-srt
 description: "разбор SRT: номера, таймкоды, текст реплики. Применяй, когда задача из блока «Видео и монтаж»: субтитры srt. Keywords: субтитры, srt, vtt, субтит."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Субтитры SRT

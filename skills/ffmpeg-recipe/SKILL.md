@@ -2,6 +2,11 @@
 name: ffmpeg-recipe
 description: "задачи: scale, crop, concat, audio, thumbnail, watermark, subtitles, web, gif, reels, trim. Применяй, когда задача из блока «Видео и монтаж»: команды ffmpeg. Keywords: ffmpeg, монтаж, склейка, конвертация видео."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Команды ffmpeg

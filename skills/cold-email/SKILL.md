@@ -1,6 +1,11 @@
 ---
 name: cold-email
 description: "Cold email outreach copy in Russian: three variants of one email. Применяй, когда просят написать холодное письмо, письмо незнакомому клиенту, аутрич или follow-up. Keywords: cold email, cold outreach, prospecting, lead email, first contact."
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Холодная рассылка RU

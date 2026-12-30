@@ -2,6 +2,11 @@
 name: office-docs
 description: "build-docx — абзацы и заголовки из CLI или JSON-файла. Keywords: docx, pptx, ooxml, office, документы."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Office Docs — DOCX и PPTX без библиотек

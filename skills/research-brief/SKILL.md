@@ -2,6 +2,11 @@
 name: research-brief
 description: "Собирает досье по теме, компании или объекту: структура, таблица источников, ключевые факты, расчёты, риски. Keywords: research brief, due diligence, fact check, досье, проверка фактов. Keywords: research brief, due diligence, fact check."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Research Brief — досье с перекрёстной проверкой

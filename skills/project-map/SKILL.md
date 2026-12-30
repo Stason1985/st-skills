@@ -2,6 +2,11 @@
 name: project-map
 description: "Строит карту проекта по папке: языки и строки, модули, связи импортов, циклы импортов, веса каталогов. Используй, когда разбираешься в чужом репозитории перед правками. Keywords: project map, structure, import cycles, карта проекта, архитектура.…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Project Map — карта проекта

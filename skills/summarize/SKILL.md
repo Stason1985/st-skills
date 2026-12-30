@@ -2,6 +2,11 @@
 name: summarize
 description: "Считает частотность значимых слов и ранжирует предложения. Применяй, когда сжать длинный документ до тезисов. Keywords: суммаризация, краткое содержание, конспект."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Summarize — выжимка текста

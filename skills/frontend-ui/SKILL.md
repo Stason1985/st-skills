@@ -2,6 +2,11 @@
 name: frontend-ui
 description: "--strict — ненулевой код возврата при критичных находках. Keywords: frontend, accessibility, a11y, html, css."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Frontend UI — разбор интерфейса и доступность

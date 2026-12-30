@@ -2,6 +2,11 @@
 name: plain-translate
 description: "Переписывает текст простым языком: сложные слова, длинные предложения, обороты. Keywords: простой язык, читаемость, текст."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Plain Translate — простым языком

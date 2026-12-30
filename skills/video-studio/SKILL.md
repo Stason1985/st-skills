@@ -2,6 +2,11 @@
 name: video-studio
 description: "Vertical video studio. Keywords: reels, shorts, vertical video, storyboard, shot list."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Видео-студия

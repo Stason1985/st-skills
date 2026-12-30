@@ -2,6 +2,11 @@
 name: fact-check-lite
 description: "Извлекает факты с числами и единицами измерения, распознаёт сокращения млн, тыс, %. Применяй, когда проверить текст перед публикацией. Keywords: проверка фактов, фактчекинг, цифры в тексте."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Fact Check Lite — проверка фактов

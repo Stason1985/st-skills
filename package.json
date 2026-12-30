@@ -1,0 +1,38 @@
+{
+  "name": "st-skills",
+  "version": "0.1.5",
+  "description": "86 deterministic offline skills for AI agents (SKILL.md + stdlib scripts). Install one or all: npx -y @szhmi/st-skills add <slug>.",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "claude-skill",
+    "claude-skills",
+    "agent-tool",
+    "ai-skill",
+    "mcp",
+    "mcp-server",
+    "offline",
+    "llm-tools",
+    "skills-cli",
+    "st-skills"
+  ],
+  "homepage": "https://st-skills.ru",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/st-skills.git"
+  },
+  "files": [
+    "skills/",
+    "catalog.json",
+    "packs.json",
+    "bundles.json",
+    "skills.json",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

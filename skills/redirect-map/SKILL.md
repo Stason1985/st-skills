@@ -2,6 +2,11 @@
 name: redirect-map
 description: "Проверяет дубли источников и пустые адреса. Применяй, когда настроить редиректы при переезде страниц. Keywords: редиректы, карта редиректов, 301, 302."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Redirect Map — карта редиректов

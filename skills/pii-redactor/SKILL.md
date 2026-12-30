@@ -2,6 +2,11 @@
 name: pii-redactor
 description: "Находит и маскирует персональные данные в тексте и выгрузках: телефоны, e-mail, паспортные данные, карты, СНИЛС, ИНН и адреса. Используй, когда нужно выполнить задачу из блока «Разработка». Keywords: персональные данные, пдн, маскирование.…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Маскировка персональных данных (pii-redactor)

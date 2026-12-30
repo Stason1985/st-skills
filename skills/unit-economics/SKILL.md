@@ -2,6 +2,11 @@
 name: unit-economics
 description: "Считает валовую прибыль, валовую и чистую маржу. Применяй, когда посчитать маржу и окупаемость по объекту. Keywords: юнит-экономика, маржа, ltv, cac, окупаемость."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Unit Economics — юнит-экономика

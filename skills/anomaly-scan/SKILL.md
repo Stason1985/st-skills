@@ -2,6 +2,11 @@
 name: anomaly-scan
 description: "Ищет аномалии в CSV: выбросы в числовых колонках, редкие значения, пропуски, дубликаты строк и несогласованные форматы. Используй, когда выгрузка из CRM или кабинета содержит мусор и выбросы. Keywords: аномалии, выбросы, csv, дубликаты, пропуски.…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Сканер аномалий (anomaly-scan)

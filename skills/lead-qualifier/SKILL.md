@@ -2,6 +2,11 @@
 name: lead-qualifier
 description: "Считает скоринг лида по бюджету, сроку и потребности, раскладывает по приоритету, даёт причины и шаблоны первого ответа. Телефоны выводятся только маской. Keywords: lead scoring, qualification, заявки, скоринг, лиды, воронка. Keywords: lead…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Lead Qualifier — скоринг и квалификация лидов

@@ -2,6 +2,11 @@
 name: style-guide
 description: "Собирает гайд по стилю бренда из правил в JSON/YAML-подобном виде и проверяет тексты на соответствие этому гайду. Используй, когда нужно выполнить задачу из блока «Контент и текст». Keywords: стильгайд, tone of voice, стиль текста. Keywords:…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Гайд по стилю (style-guide)

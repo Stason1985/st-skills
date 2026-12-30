@@ -2,6 +2,11 @@
 name: page-anatomy
 description: "Даёт структуру страницы под задачу с лимитами слов, набор мета-тегов и чек-лист из 14 пунктов перед публикацией: SEO, доступность, производительность, форма. Keywords: page structure, seo checklist, content outline, структура страницы, чек-лист."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Page Anatomy — карта страницы и чек-лист

@@ -2,6 +2,11 @@
 name: secrets-scan
 description: "Показывает совпадения в замаскированном виде, секрет не печатается целиком. Применяй, когда проверить репозиторий перед коммитом. Keywords: секреты, api ключи, утечка, сканирование кода."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Secrets Scan — поиск секретов

@@ -2,6 +2,11 @@
 name: storyboard-cards
 description: "Разбирает сценарий на карточки раскадровки: тайминг, текст на экране, тип кадра, длительность и общий хронометраж ролика. Используй, когда нужно выполнить задачу из блока «Видео и виал». Keywords: раскадровка, сцены, сториборд, видео. Keywords:…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Карточки раскадровки (storyboard-cards)

@@ -2,6 +2,11 @@
 name: api-client-gen
 description: "Читает OpenAPI 3 в JSON и собирает операции с параметрами. Применяй, когда получить клиент по готовой спецификации. Keywords: openapi, клиент api, python, эндпоинты."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # API Client Gen — генератор клиента

@@ -2,6 +2,11 @@
 name: newsletter-draft
 description: "Собирает черновик email-рассылки или дайджеста из структурированного JSON: тема, преамбула, блоки новостей, финальный призыв. Используй, когда нужно выполнить задачу из блока «Контент и текст». Keywords: рассылка, письмо, дайджест, email.…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Черновик рассылки (newsletter-draft)

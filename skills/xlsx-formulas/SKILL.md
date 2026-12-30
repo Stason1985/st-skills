@@ -2,6 +2,11 @@
 name: xlsx-formulas
 description: "Создаёт XLSX-файл с таблицей, итоговыми строками и формулами без внешних библиотек и проверяет, что формулы в книге. Применяй, когда нужно отдать клиенту файл с живыми формулами, а не готовыми числами. Keywords: excel, xlsx, формулы, таблица."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Формулы в XLSX (xlsx-formulas)

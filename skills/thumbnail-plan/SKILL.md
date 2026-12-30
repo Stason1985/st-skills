@@ -2,6 +2,11 @@
 name: thumbnail-plan
 description: "Проверяет наличие хука в первом кадре и призыва в последнем. Применяй, когда подготовить обложку перед рендером. Keywords: превью, thumbnail, обложка, ютуб."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Thumbnail Plan — план обложек

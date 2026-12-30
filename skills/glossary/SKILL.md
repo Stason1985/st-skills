@@ -2,6 +2,11 @@
 name: glossary
 description: "Находит аббревиатуры вида «ДДУ» и термины из списка пользователя. Применяй, когда расшифровать сокращения в документе. Keywords: глоссарий, термины, определения, словарь."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Glossary — глоссарий терминов

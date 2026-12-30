@@ -2,6 +2,11 @@
 name: pr-description
 description: "Собирает описание проекта по шаблону: назначение, ключевые возможности, установка, использование, ограничения. Применяй, когда нужно написать описание своего проекта или пакета. Keywords: press release, пресс-релиз, описание релиза."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Описание проекта (pr-description)

@@ -2,6 +2,11 @@
 name: expense-categorize
 description: "Разносит расходы из CSV по категориям, суммирует, отмечает нераспознанные. Keywords: расходы, csv, категории, отчёт."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Expense Categorize — разбор расходов

@@ -2,6 +2,11 @@
 name: okr-draft
 description: "Собирает черновик OKR из целей и ключевых результатов, оценивает измеримость формулировок, считает средний уровень уверенности и делает сводку. Используй, когда нужно выполнить задачу из блока «Операционка». Keywords: okr, цели, ключевые…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Черновик OKR (okr-draft)

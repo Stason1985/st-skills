@@ -2,6 +2,11 @@
 name: top-n-report
 description: "суммирование метрики по группам. Применяй, когда задача из блока «Данные и аналитика»: отчёт топ-n. Keywords: топ, рейтинг, отчёт, выборка лучших."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Отчёт топ-N

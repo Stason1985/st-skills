@@ -2,6 +2,11 @@
 name: semver-check
 description: "Разбирает версию на major, minor, patch и пре-релизную часть. Применяй, когда проверить версии перед релизом. Keywords: semver, версия, версионирование."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # SemVer Check — проверка версий

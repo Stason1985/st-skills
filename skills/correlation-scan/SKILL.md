@@ -2,6 +2,11 @@
 name: correlation-scan
 description: "Определяет числовые колонки и отбрасывает текстовые. Применяй, когда найти взаимосвязанные показатели в выгрузке. Keywords: корреляция, csv, статистика, признаки."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Correlation Scan — корреляции в CSV

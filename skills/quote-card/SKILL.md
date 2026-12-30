@@ -2,6 +2,11 @@
 name: quote-card
 description: "Готовит разметку карточки с цитатой: переносы, кегль, контраст, JSON. Keywords: цитата, карточка, разметка, json."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Quote Card — карточка цитаты

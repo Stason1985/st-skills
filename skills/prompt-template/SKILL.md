@@ -2,6 +2,11 @@
 name: prompt-template
 description: "Читает блоки: роль, задача, контекст, формат ответа, шаги, примеры, ограничения. Применяй, когда оформить повторяемый промпт. Keywords: шаблон промпта, prompt template, промпт."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Prompt Template — шаблоны промптов

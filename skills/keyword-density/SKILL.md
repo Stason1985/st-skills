@@ -2,6 +2,11 @@
 name: keyword-density
 description: "Считает плотность ключевых слов и фраз в тексте: частотность, число употреблений, переспам и разброс по тексту. Используй, когда нужно выполнить задачу из блока «Сайт и SEO». Keywords: плотность ключевых слов, seo, семантика. Keywords: плотность…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Плотность ключевых слов (keyword-density)

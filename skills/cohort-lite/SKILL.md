@@ -2,6 +2,11 @@
 name: cohort-lite
 description: "Считает когорты по дате регистрации и удержание по периодам: таблица «месяц когорты × период» с долями активных. Используй, когда есть выгрузка с датой регистрации и датой активности. Keywords: когорты, удержание, retention, когортный анализ.…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Когорты (лайт) (cohort-lite)

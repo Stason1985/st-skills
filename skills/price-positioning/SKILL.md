@@ -2,6 +2,11 @@
 name: price-positioning
 description: "Квартили рынка и четыре ценовые ниши: бюджетная, средняя, верхняя средняя, премиум. Применяй, когда нужно понять, где sits цена относительно конкурентов и какой коридор рынка. Keywords: цены, ценовое позиционирование, конкуренты, скидка."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Price Positioning — позиционирование по цене

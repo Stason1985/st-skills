@@ -2,6 +2,11 @@
 name: minimal-code
 description: "Ищет лишний код: дублирующиеся блоки, повторяющиеся литералы, возможно неиспользуемые файлы, TODO/FIXME. Используй, когда код разросся, а задачи всё те же — пора ужать. Keywords: minimal code, dead code, duplicates, рефакторинг, чистка кода.…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Minimal Code — ревью лишнего кода

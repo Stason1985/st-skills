@@ -2,6 +2,11 @@
 name: invoice-gen
 description: "Формирует счёт и КП по позициям: нумерация строк, суммы, НДС, итог, реквизиты — в Markdown, HTML и JSON. Используй, когда нужен счёт или коммерческое предложение по списку услуг. Keywords: счёт, invoice, акт, шаблон документа. Keywords: счёт,…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Генератор счёта (invoice-gen)

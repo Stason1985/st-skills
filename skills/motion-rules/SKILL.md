@@ -2,6 +2,11 @@
 name: motion-rules
 description: "Выдаёт CSS-переменные длительностей и easing-кривых плюс правила движения для hover, карточек, списков, модалок и счётчиков, с учётом. Keywords: animation tokens, motion design, css variables, easing, анимация."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Motion Rules — токены и правила анимации

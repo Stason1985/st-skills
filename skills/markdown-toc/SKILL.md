@@ -2,6 +2,11 @@
 name: markdown-toc
 description: "Строит оглавление для Markdown-файла или папки документов: заголовки, якоря, уровни вложенности, вставка между маркерами. Используй, когда нужно выполнить задачу из блока «Операционка». Keywords: markdown, оглавление, toc, структура документа.…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Оглавление Markdown (markdown-toc)

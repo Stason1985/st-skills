@@ -2,6 +2,11 @@
 name: robots-gen
 description: "Генерирует robots.txt с правилами Allow/Disallow, запретом служебных путей и ссылкой на sitemap, а также проверяет существующий файл. Используй, когда нужно выполнить задачу из блока «Сайт и SEO». Keywords: robots.txt, индексация, краулеры.…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Генератор robots.txt (robots-gen)

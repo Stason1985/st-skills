@@ -2,6 +2,11 @@
 name: blog-outline
 description: "Собирает каркас статьи: заголовки, подпункты и распределение слов по блокам. Keywords: структура статьи, оглавление, seo, план текста."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Blog Outline — каркас статьи

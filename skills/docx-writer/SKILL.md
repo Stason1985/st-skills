@@ -2,6 +2,11 @@
 name: docx-writer
 description: "Распознаёт заголовки, абзацы, маркированные списки, цитаты и блоки кода. Применяй, когда собрать DOCX из готового текста. Keywords: docx, word, документ, отчёт docx."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # DOCX Writer — сборка документа

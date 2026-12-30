@@ -2,6 +2,11 @@
 name: json-schema-gen
 description: "Строит JSON Schema из примера JSON или из шапки CSV и проверяет данные по этой схеме, подсвечивая несовпадения типов и обязательность полей. Используй, когда нужно выполнить задачу из блока «Разработка». Keywords: json schema, схема json,…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Генератор JSON Schema (json-schema-gen)

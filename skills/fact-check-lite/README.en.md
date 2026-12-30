@@ -2,6 +2,20 @@
 
 Checks a text for unsupported claims: numbers without units, absolute wording, facts that do not match a local source. Returns a list of findings with type and fragment. Use before publishing a text, post or commercial proposal. Works offline.
 
+## Free, forever
+
+The Free tier is open to everyone, forever — no key, no card. A star and a review are
+not a paywall, they are a bonus on top:
+
+| Action | What you get | How it is verified |
+|---|---|---|
+| ⭐ GitHub star | +1 month of Pro (all skills and recipes) | automatically, in 2 seconds |
+| 📝 Catalogue review or a case post | Lifetime at 50 % off — a 9 950 ₽ promo code | manually: link or screenshot |
+| 🐛 Case study or bug report | Pro forever | manually: an issue or a public case |
+
+Claim a bonus: https://st-skills.ru/reward/
+Repository: https://github.com/Stason1985/st-skills
+
 ## Features
 
 - Извлекает факты с числами и единицами измерения, распознаёт сокращения млн, тыс, %

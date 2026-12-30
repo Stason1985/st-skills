@@ -2,6 +2,11 @@
 name: model-router
 description: "Выбирает модель и резерв по лимитам, цене и качеству, когда годовая подписка исчерпана: считает запас. Применяй, когда годовая подписка упёрлась в лимит, а задачу надо продолжать. Keywords: model router, fallback, rate limit, маршрутизация моделей."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Model Router — выбор модели и резервная маршрутизация

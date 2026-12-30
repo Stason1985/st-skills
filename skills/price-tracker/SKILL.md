@@ -2,6 +2,11 @@
 name: price-tracker
 description: "Ведёт историю цен по ссылкам, считает изменение в процентах, минимум и максимум, флагирует скачки, умеет выгружать CSV. Сеть используется только по флагу --check. Keywords: price tracking, price history, мониторинг цен, изменение цены. Keywords:…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Price Tracker — мониторинг цен

@@ -2,6 +2,11 @@
 name: demand-trends
 description: "Тренд по методу наименьших квадратов с наклоном за период. Применяй, когда нужно понять, как меняется спрос: тренд, сезонность, отклонения и прогноз. Keywords: спрос, тренды, сезонность, прогноз спроса."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Demand Trends — спрос, тренд, прогноз

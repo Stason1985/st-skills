@@ -2,6 +2,11 @@
 name: forecast-simple
 description: "методы: linear (МНК), moving (скользящее среднее), exp (сглаживание). Применяй, когда задача из блока «Данные и аналитика»: простой прогноз ряда. Keywords: прогноз, forecast, сценарии, выручка."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Простой прогноз ряда

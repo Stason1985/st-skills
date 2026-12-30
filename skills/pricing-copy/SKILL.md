@@ -2,6 +2,11 @@
 name: pricing-copy
 description: "Готовит варианты текстов о стоимости под канал (пост, лендинг, скрипт, КП) с оговорками, якорем цены и призывом к действию. Используй, когда нужно выполнить задачу из блока «Лиды и продажи». Keywords: текст для прайса, цены, описание тарифа.…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Тексты о цене (pricing-copy)

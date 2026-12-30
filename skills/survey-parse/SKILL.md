@@ -2,6 +2,11 @@
 name: survey-parse
 description: "Разбирает анкеты из CSV или JSONL: нормализует ответы (да/нет, 1/0, свободный текст), считает доли ответов и собирает сводку по. Применяй, когда после сбора заявок или опроса есть сырой файл ответов. Keywords: опрос, анкета, разбор ответов, csv."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Разбор анкет (survey-parse)

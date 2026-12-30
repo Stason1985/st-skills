@@ -2,6 +2,11 @@
 name: competitor-deep-dive
 description: "Единая нормализация входа: CSV (длинный формат). Применяй, когда нужно разобрать конкурентов в цифрах, а не в общих словах. Keywords: конкуренты, сравнение, excel, цены, доля рынка."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Competitor Deep Dive — углублённый разбор конкурентов

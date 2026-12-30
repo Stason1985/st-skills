@@ -2,6 +2,11 @@
 name: tone-editor
 description: "Проверяет и правит тон текста: убирает канцелярит, штампы и эвфемизмы, подсвечивает пассивные формулировки и слишком сложные. Keywords: тон, tone, стиль подачи."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Редактор тона (tone-editor)

@@ -2,6 +2,20 @@
 
 Builds a cover and shot plan for a vertical reel: three cover options with headline, subline and rationale, 1080x1920 canvas and safe-area requirements, and a shot table with timing. Checks text length, overlapping shots, a hook in the first shot and a call to action in the last one. Use before rendering. Works offline.
 
+## Free, forever
+
+The Free tier is open to everyone, forever — no key, no card. A star and a review are
+not a paywall, they are a bonus on top:
+
+| Action | What you get | How it is verified |
+|---|---|---|
+| ⭐ GitHub star | +1 month of Pro (all skills and recipes) | automatically, in 2 seconds |
+| 📝 Catalogue review or a case post | Lifetime at 50 % off — a 9 950 ₽ promo code | manually: link or screenshot |
+| 🐛 Case study or bug report | Pro forever | manually: an issue or a public case |
+
+Claim a bonus: https://st-skills.ru/reward/
+Repository: https://github.com/Stason1985/st-skills
+
 ## Features
 
 - Три варианта обложки: цена или площадь, название объекта, заголовок ролика

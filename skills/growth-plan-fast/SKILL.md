@@ -2,6 +2,11 @@
 name: growth-plan-fast
 description: "Разрыв с целью и текущая недельная выручка. Применяй, когда нужен план достижения целевых цифр за минимальный срок. Keywords: план роста, продвижение, romi, ltv, цель."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Growth Plan Fast — план достижения цели за минимальный срок

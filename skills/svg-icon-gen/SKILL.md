@@ -2,6 +2,11 @@
 name: svg-icon-gen
 description: "размер иконки, viewBox, заливка, обводка и её толщина. Применяй, когда задача из блока «Дизайн и креативы»: генератор svg-иконок. Keywords: иконки, svg, иконка, генерация."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Генератор SVG-иконок

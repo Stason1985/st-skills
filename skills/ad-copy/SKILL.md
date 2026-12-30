@@ -2,6 +2,11 @@
 name: ad-copy
 description: "Собирает текст из данных объекта: цена, площадь, адрес, особенности, телефон, домен. Применяй, когда написать объявление под конкретную площадку. Keywords: объявление, рекламный текст, avito, telegram, пост."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Ad Copy — тексты объявлений

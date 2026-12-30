@@ -2,6 +2,11 @@
 name: log-parser
 description: "извлечение времени и уровня из строки лога. Применяй, когда задача из блока «Данные и аналитика»: разбор логов. Keywords: логи, парсер логов, анализ логов."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Разбор логов

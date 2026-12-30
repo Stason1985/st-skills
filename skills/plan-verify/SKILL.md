@@ -2,6 +2,11 @@
 name: plan-verify
 description: "Разбирает бриф на требования, строит план задач и критерии приёмки, показывает расхождения между требованиями и проверками. Keywords: plan, requirements, acceptance criteria, план, требования, критерии приёмки. Keywords: plan, requirements,…"
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Plan Verify — планирование с проверкой

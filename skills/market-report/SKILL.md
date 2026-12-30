@@ -2,6 +2,11 @@
 name: market-report
 description: "Сводная таблица показателей с указанием источника по каждой строке. Применяй, когда нужен сводный отчёт по рынку из готовых выгрузок: таблицы, выводы, рекомендации. Keywords: рынок, отчёт по рынку, сводка, выводы."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Market Report — итоговый отчёт по рынку

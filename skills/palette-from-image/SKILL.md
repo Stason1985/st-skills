@@ -2,6 +2,11 @@
 name: palette-from-image
 description: "собственный декодер PNG (чанки IHDR/IDAT, zlib, фильтры) без внешних библиотек. Применяй, когда задача из блока «Дизайн и креативы»: палитра из картинки. Keywords: палитра, цвета с картинки, дизайн."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Палитра из картинки

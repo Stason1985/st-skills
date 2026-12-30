@@ -2,6 +2,11 @@
 name: readability
 description: "Считает метрики читаемости русского текста: сложные слова, индекс в трудности. Keywords: читаемость, сложность, текст."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Readability — читаемость

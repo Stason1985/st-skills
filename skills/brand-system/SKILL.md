@@ -2,6 +2,11 @@
 name: brand-system
 description: "Собирает из референсов набор дизайн-токенов: палитра с выбором основного цвета по контрасту, типографическая шкала, шаг отступов, радиусы, тени. Keywords: design tokens, brand system, палитра, типографика, css variables."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Brand System — дизайн-токены бренда

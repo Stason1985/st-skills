@@ -2,6 +2,11 @@
 name: lead-score
 description: "Определяет уровень лида: горячий от 70, тёплый от 40. Применяй, когда понять, кого звать первым. Keywords: лиды, скоринг лидов, приоритет заявок, горячие лиды."
 license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
 ---
 
 # Lead Score — оценка лидов
