@@ -1,6 +1,6 @@
 ---
 name: pdf-report
-description: "Верстает PDF-отчёт из Markdown, CSV или JSON: A4, встроенный шрифт с кириллицей, заголовки, списки, таблицы, многостраничная вёрстка. Только стандартная библиотека. Нужен PDF для клиента или в мессенджер без офисных пакетов. Keywords: pdf report, markdown to pdf, отчёт pdf, вёрстка pdf."
+description: "Верстает PDF-отчёт из Markdown, CSV или JSON: A4, встроенный шрифт с кириллицей, заголовки, списки, таблицы, многостраничная вёрстка. Только стандартная библиотека. Keywords: pdf report, markdown to pdf, отчёт pdf, вёрстка pdf."
 license: MIT
 ---
 

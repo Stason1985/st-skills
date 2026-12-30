@@ -64,6 +64,12 @@ def cmd_build(args) -> int:
     if not frames:
         raise SystemExit(f"В папке {args.frames} нет кадров")
     from video_core import parse_format
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))
     w, h = parse_format(tz.get("format", "1080x1920"))
     fps = int(tz.get("fps", 30))
     clips = make_reel.build_clips(tz, frames, work, w, h, fps)

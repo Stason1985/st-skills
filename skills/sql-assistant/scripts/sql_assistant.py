@@ -13,6 +13,12 @@ import sqlite3
 import tempfile
 import os
 from typing import Any
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))
 
 # ---------------------------------------------------------------- утилиты
 

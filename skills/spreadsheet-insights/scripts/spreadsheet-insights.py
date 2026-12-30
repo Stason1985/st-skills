@@ -26,6 +26,12 @@ import zipfile
 import xml.etree.ElementTree as ET
 from datetime import date, datetime
 from pathlib import Path
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))
 
 NS_MAIN = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 NS_REL = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"

@@ -1,6 +1,6 @@
 ---
 name: spreadsheet-insights
-description: "Читает CSV и XLSX (zip+xml, без openpyxl), нормализует значения, считает сводку по колонкам, находит дубли и выбросы по IQR, пишет report.md, report.json и normalized.csv. Пришла выгрузка лидов, цен или объявлений и надо быстро её понять. Keywords: csv analysis, xlsx analysis, data cleaning, excel, таблица, выгрузка."
+description: "Читает CSV и XLSX (zip+xml, без openpyxl), нормализует значения, считает сводку по колонкам, находит дубли и выбросы по IQR, пишет report.md, report.json и…. Keywords: csv analysis, xlsx analysis, data cleaning, excel, таблица, выгрузка."
 license: MIT
 ---
 

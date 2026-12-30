@@ -1,6 +1,6 @@
 ---
 name: meeting-notes
-description: 'Meeting notes, transcript and action items from a Russian meeting (text or audio): decisions, tasks with owners and deadlines, risks, open questions; output Markdown + JSON. Keywords: meeting notes, minutes, transcript, transcription, action items, decisions, summary, notes, notas, протокол, конспект, планёрка, совещание, созвон, расшифровка, задачи, сроки, ответственные. Use when someone sends a recording or transcript of a meeting, call, planning session, standup or interview, or asks «сделай конспект», «что решили», «кто что должен», «задачи и сроки», «кратко о встрече», or asks to parse an audio/ogg/mp3 recording of a meeting. Nothing is invented: unknown details stay empty. Русский и английский.'
+description: "Meeting notes, transcript and action items from a Russian meeting… Keywords: meeting notes, minutes, transcript, action items, decisions, summary, протокол, конспект, планёрка, совещание, созвон, расшифровка, задачи, сроки, ответственные."
 ---
 
 # Конспекты встреч RU

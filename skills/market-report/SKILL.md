@@ -1,0 +1,77 @@
+---
+name: market-report
+description: "Сборка итогового отчёта по рынку из результатов других навыков анализа: сводная таблица показателей…. Используй, когда нужен сводный отчёт по рынку из готовых выгрузок: таблицы, выводы, рекомендации. Keywords: рынок, отчёт по рынку, сводка, выводы."
+license: MIT
+---
+
+# Market Report — итоговый отчёт по рынку
+
+## Когда применять
+- нужен сводный отчёт по рынку из готовых выгрузок: таблицы, выводы, рекомендации;
+- выгрузки конкурентов, спроса и цен уже собраны, а нужен один документ;
+- готовится материал для партнёра, инвестора или внутреннего решения;
+- нужно видеть источник каждой строки, чтобы цифры можно было проверить.
+
+## Как использовать
+
+```bash
+python3 scripts/market_report.py --competitors comp.json --sizing sizing.json --trends trends.json --pricing pricing.json --plan plan.json --out report/
+```
+```bash
+python3 scripts/market_report.py --competitors comp.json --json
+```
+```bash
+python3 scripts/market_report.py --demo
+```
+
+Полный список ключей: `python3 scripts/market_report.py --help`.
+Демо (данные генерируются внутри, файлы не нужны): `python3 scripts/market_report.py --demo`.
+Самопроверка: `python3 scripts/market_report.py --self-test`.
+
+## Что делает
+
+- Сводная таблица показателей с указанием источника по каждой строке
+- Сквозные выводы: доля рынка против медианы игрока, тренд, ценовая позиция, срок достижения цели
+- Рекомендации с приоритетом и объяснением «почему»
+- Блок рисков: из плана плюс собственные проверки (разброс цен, волатильность, отсутствие расчёта объёма)
+- Любой блок можно не передавать — отчёт соберётся по тому, что есть
+- Markdown-отчёт, готовый к конвертации в PDF, плюс TSV-сводки
+- Код выхода 3, если нечего собирать
+
+## Вход
+
+На вход — JSON-выгрузки (те же структуры, что отдаёт ключ `--json`) навыков:
+
+- `competitor-deep-dive` → `--competitors`
+- `market-sizing` → `--sizing`
+- `demand-trends` → `--trends`
+- `price-positioning` → `--pricing`
+- `growth-plan-fast` → `--plan`
+
+Типичный прогон:
+
+```
+python3 scripts/competitor_deep_dive.py --input competitors.json --json > comp.json
+python3 scripts/market_sizing.py --input market.json --json > sizing.json
+python3 scripts/demand_trends.py --input demand.csv --json > trends.json
+python3 scripts/price_positioning.py --input prices.json --json > pricing.json
+python3 scripts/growth_plan_fast.py --input plan.json --json > plan.json
+python3 scripts/market_report.py --competitors comp.json --sizing sizing.json \
+    --trends trends.json --pricing pricing.json --plan plan.json --out report/
+```
+
+Все блоки необязательны: отсутствующие просто не попадут в отчёт, а пропуск будет отмечен в stderr.
+
+## Выход
+
+report.md (сводка, выводы, рекомендации, риски, примечание о данных), summary.tsv, findings.tsv, recommendations.tsv, risks.tsv
+
+При `--out` создаётся папка с TSV-таблицами (разделитель табуляция, числа в колонках —
+открываются в Excel напрямую) и Markdown-отчётом.
+
+## Ограничения
+- Отчёт не пересчитывает цифры: он сводит и интерпретирует то, что посчитали другие навыки. Если блок отсутствует, соответствующая строка в выводах будет пропущена. Сеть не используется.
+- Офлайн: только стандартная библиотека Python 3.12, без сети и API-ключей.
+
+## Код выхода
+`0` — успех, `1` — ошибка ввода, `2` — цель не достигнута (для плана роста), `3` — нечего собирать (для отчёта).

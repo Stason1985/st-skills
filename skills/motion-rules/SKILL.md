@@ -1,6 +1,6 @@
 ---
 name: motion-rules
-description: "Выдаёт CSS-переменные длительностей и easing-кривых плюс правила движения для hover, карточек, списков, модалок и счётчиков, с учётом prefers-reduced-motion. Интерфейс выглядит «статичным» или «дёрганым». Keywords: animation tokens, motion design, css variables, easing, анимация, микровзаимодействия."
+description: "Выдаёт CSS-переменные длительностей и easing-кривых плюс правила движения для hover, карточек, списков, модалок и счётчиков, с учётом…. Keywords: animation tokens, motion design, css variables, easing, анимация, микровзаимодействия."
 license: MIT
 ---
 

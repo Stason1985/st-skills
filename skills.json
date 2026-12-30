@@ -1,6 +1,6 @@
 {
-  "version": "0.1.3",
-  "count": 80,
+  "version": "0.1.4",
+  "count": 86,
   "skills": [
     {
       "name": "meeting-notes",
@@ -949,6 +949,78 @@
       "agentPriceRub": 3,
       "bundled": true,
       "published": false
+    },
+    {
+      "name": "competitor-deep-dive",
+      "npm": "@szhmi/competitor-deep-dive-spru",
+      "repo": "Stason1985/competitor-deep-dive",
+      "skillsAdd": "npx -y skills add Stason1985/competitor-deep-dive",
+      "mcp": "https://spru-skills-mcp.spru.run/mcp/competitor-deep-dive/mcp",
+      "block": "market",
+      "priceRub": 990,
+      "agentPriceRub": 3,
+      "bundled": false,
+      "published": true
+    },
+    {
+      "name": "market-sizing",
+      "npm": "@szhmi/market-sizing-spru",
+      "repo": "Stason1985/market-sizing",
+      "skillsAdd": "npx -y skills add Stason1985/market-sizing",
+      "mcp": "https://spru-skills-mcp.spru.run/mcp/market-sizing/mcp",
+      "block": "market",
+      "priceRub": 990,
+      "agentPriceRub": 3,
+      "bundled": false,
+      "published": true
+    },
+    {
+      "name": "demand-trends",
+      "npm": "@szhmi/demand-trends-spru",
+      "repo": "Stason1985/demand-trends",
+      "skillsAdd": "npx -y skills add Stason1985/demand-trends",
+      "mcp": "https://spru-skills-mcp.spru.run/mcp/demand-trends/mcp",
+      "block": "market",
+      "priceRub": 990,
+      "agentPriceRub": 3,
+      "bundled": false,
+      "published": true
+    },
+    {
+      "name": "price-positioning",
+      "npm": "@szhmi/price-positioning-spru",
+      "repo": "Stason1985/price-positioning",
+      "skillsAdd": "npx -y skills add Stason1985/price-positioning",
+      "mcp": "https://spru-skills-mcp.spru.run/mcp/price-positioning/mcp",
+      "block": "market",
+      "priceRub": 990,
+      "agentPriceRub": 3,
+      "bundled": false,
+      "published": true
+    },
+    {
+      "name": "growth-plan-fast",
+      "npm": "@szhmi/growth-plan-fast-spru",
+      "repo": "Stason1985/growth-plan-fast",
+      "skillsAdd": "npx -y skills add Stason1985/growth-plan-fast",
+      "mcp": "https://spru-skills-mcp.spru.run/mcp/growth-plan-fast/mcp",
+      "block": "market",
+      "priceRub": 990,
+      "agentPriceRub": 3,
+      "bundled": false,
+      "published": true
+    },
+    {
+      "name": "market-report",
+      "npm": "@szhmi/market-report-spru",
+      "repo": "Stason1985/market-report",
+      "skillsAdd": "npx -y skills add Stason1985/market-report",
+      "mcp": "https://spru-skills-mcp.spru.run/mcp/market-report/mcp",
+      "block": "market",
+      "priceRub": 990,
+      "agentPriceRub": 3,
+      "bundled": false,
+      "published": true
     }
   ]
 }

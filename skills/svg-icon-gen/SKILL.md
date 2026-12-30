@@ -1,6 +1,6 @@
 ---
 name: svg-icon-gen
-description: Генерирует простые SVG-иконки: circle, square, triangle, star, arrow, diamond, line, bolt — с заливкой, обводкой, скруглением и фоном. Используй в блоке «Дизайн и креативы», когда нужно выполнить задачу «генератор svg-иконок» на локальных файлах.
+description: "Генерирует простые SVG-иконки: circle, square, triangle, star, arrow, diamond, line, bolt — с заливкой, обводкой, скруглением и…. Используй, когда задача из блока «Дизайн и креативы»: генератор svg-иконок. Keywords: иконки, svg, иконка, генерация."
 license: MIT
 ---
 

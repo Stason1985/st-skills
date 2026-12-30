@@ -2,6 +2,12 @@
 """landing-composer: собирает одностраничный лендинг из брифа."""
 import argparse, json, re, sys
 from pathlib import Path
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))
 
 SECTIONS=[("hero","Заголовок, подзаголовок, один CTA, один визуал"),
  ("promise","Обещание результата в одну строку + 3–4 пункта выгоды"),

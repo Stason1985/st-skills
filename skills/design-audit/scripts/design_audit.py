@@ -2,6 +2,12 @@
 """design-audit: ищет типичные «AI-паттерны» дизайна в HTML/CSS."""
 import argparse, json, re, sys
 from pathlib import Path
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))
 
 RULES = {
  "gradient-text":("high","Градиентный текст (background-clip:text)"),

@@ -28,6 +28,12 @@ import json
 import re
 import sys
 from pathlib import Path
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))
 
 UNITS = {
     "₽": "price", "руб": "price", "р.": "price", "рублей": "price",

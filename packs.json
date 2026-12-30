@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "packs": [
     {
       "id": "docs",
@@ -433,6 +433,38 @@
       "planned": [],
       "perSkillRubSingle": 990,
       "saveRub": 9390
+    },
+    {
+      "id": "market",
+      "title": "Анализ рынка и быстрый рост",
+      "what": "Конкуренты, объём рынка, спрос, цены, план роста",
+      "who": "Аналитик, маркетолог, собственник бизнеса",
+      "packNpm": "@szhmi/pack-market",
+      "count": 6,
+      "priceRub": 3490,
+      "perSkillRub": 582,
+      "perSkillRubSingle": 990,
+      "saveRub": 2450,
+      "skills": [
+        {
+          "name": "competitor-deep-dive"
+        },
+        {
+          "name": "market-sizing"
+        },
+        {
+          "name": "demand-trends"
+        },
+        {
+          "name": "price-positioning"
+        },
+        {
+          "name": "growth-plan-fast"
+        },
+        {
+          "name": "market-report"
+        }
+      ]
     }
   ],
   "pricing": {
