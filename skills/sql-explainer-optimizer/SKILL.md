@@ -1,7 +1,7 @@
 ---
 allowed-tools: Read, Write, Bash
 name: sql-explainer-optimizer
-description: "SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite."
+description: "SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table list) and a question, then runs it locally in a temporary SQLite database (CREATE TABLE/INDEX/VIEW only, temporary file is deleted). Keywords: sql, query, select, schema, sqlite."
 reward:
   star: "+1 month of Pro"
   review: "lifetime -50% (promo code 19950 RUB)"

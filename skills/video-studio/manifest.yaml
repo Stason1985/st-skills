@@ -3,7 +3,7 @@ slug: video-studio
 version: 0.1.0
 category: agent-infra
 subgroup: -
-description: "Vertical video studio. Keywords: reels, shorts, vertical video, storyboard, shot list."
+description: "Vertical video studio: builds a storyboard, shot list and a vertical MP4 from a brief plus asset files, locally with ffmpeg. Remote text compression is opt-in only (SPRU_SQUEEZE_URL). Keywords: reels, shorts, vertical video, storyboard, shot list."
 summary: "Видео-студия"
 inputs:
   - input

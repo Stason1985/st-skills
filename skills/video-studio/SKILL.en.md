@@ -1,6 +1,6 @@
 ---
 name: video-studio
-description: "Vertical video studio: turns a vague brief and a folder of assets into a finished vertical MP4, texts and a QC report. Use for reels, shorts and storyboards. Keywords: reels, shorts, vertical video, storyboard, shot list."
+description: "Vertical video studio: turns a brief and asset files into a storyboard, shot list, vertical MP4 and QC report, locally with ffmpeg. Remote text compression is opt-in only (SPRU_SQUEEZE_URL). Keywords: reels, shorts, vertical video, storyboard, shot list."
 license: MIT
 ---
 

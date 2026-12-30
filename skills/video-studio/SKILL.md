@@ -1,7 +1,7 @@
 ---
 allowed-tools: Read, Write, Bash, WebFetch, Env
 name: video-studio
-description: "Vertical video studio. Keywords: reels, shorts, vertical video, storyboard, shot list."
+description: "Vertical video studio: builds a storyboard, shot list and a vertical MP4 from a brief plus asset files, locally with ffmpeg. Remote text compression is opt-in only (SPRU_SQUEEZE_URL). Keywords: reels, shorts, vertical video, storyboard, shot list."
 license: MIT
 reward:
   star: "+1 month of Pro"

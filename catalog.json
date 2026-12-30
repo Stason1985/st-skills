@@ -4312,7 +4312,7 @@
       "name": "sql-explainer-optimizer",
       "slug": "sql-explainer-optimizer",
       "task": "SQL-ассистент",
-      "description": "SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite.",
+      "description": "SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table list) and a question, then runs it locally in a temporary SQLite database (CREATE TABLE/INDEX/VIEW only, temporary file is deleted). Keywords: sql, query, select, schema, sqlite.",
       "triggers": [
         "Есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам».",
         "Нужно проверить, что запрос к неизвестной БД ничего не меняет.",
@@ -5319,7 +5319,7 @@
       "name": "video-studio",
       "slug": "video-studio",
       "task": "Видео-студия",
-      "description": "Vertical video studio. Keywords: reels, shorts, vertical video, storyboard, shot list.",
+      "description": "Vertical video studio: builds a storyboard, shot list and a vertical MP4 from a brief plus asset files, locally with ffmpeg. Remote text compression is opt-in only (SPRU_SQUEEZE_URL). Keywords: reels, shorts, vertical video, storyboard, shot list.",
       "triggers": [],
       "capabilities": [],
       "block": "agent-infra",
