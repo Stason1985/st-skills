@@ -1,6 +1,6 @@
 {
   "name": "st-skills",
-  "version": "0.6.0",
+  "version": "0.7.1",
   "description": "83 deterministic offline S.T. skills + 1 recipe (SEO-аудит за 4 шага): golden eval 83/84, no network, no API keys, Python 3.12 stdlib only",
   "license": "MIT",
   "keywords": [
@@ -38,9 +38,13 @@
     "bin/",
     "README.md",
     "README.en.md",
-    "LICENSE"
+    "LICENSE",
+    "skills.sh.json",
+    "server.json",
+    "glama.json"
   ],
   "engines": {
     "node": ">=18"
-  }
+  },
+  "mcpName": "io.github.Stason1985/st-skills"
 }
