@@ -57,6 +57,7 @@ npx -y skills add Stason1985/st-skills
 | MCP agents | `https://st-skills-mcp.spru.run/mcp/<skill>/mcp` — 83 servers, HTTP streamable |
 | skills.sh | `npx -y skills add Stason1985/st-skills` — the index reads the same format |
 | npm | `npx -y @szhmi/st-skills` |
+| ClawHub / OpenClaw | `clawhub install @Stason1985/st-<skill>` — every skill is published as `st-<slug>` |
 | Any Agent Skills protocol client | `https://st-skills.ru/.well-known/agent-skills/index.json` |
 
 [![skills.sh](https://skills.sh/b/Stason1985/st-skills)](https://skills.sh/Stason1985/st-skills)
