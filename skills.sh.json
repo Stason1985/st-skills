@@ -1,0 +1,154 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Веб-качество",
+      "description": "Навыки категории web-quality.",
+      "skills": [
+        "a11y-audit",
+        "browser-qa-check",
+        "content-audit",
+        "design-audit",
+        "frontend-ui-review",
+        "keyword-research",
+        "landing-composer",
+        "landing-page-anatomy",
+        "seo-audit",
+        "web-performance-auditor"
+      ]
+    },
+    {
+      "title": "Маркетинг",
+      "description": "Навыки категории marketing.",
+      "skills": [
+        "ad-copy-generator",
+        "blog-outline-builder",
+        "brand-system",
+        "motion-rules",
+        "newsletter-draft-writer",
+        "palette-from-image",
+        "pr-description",
+        "redirect-map",
+        "robots-txt-generator",
+        "sitemap-xml-generator",
+        "style-guide",
+        "svg-icon-gen",
+        "thumbnail-plan"
+      ]
+    },
+    {
+      "title": "Данные",
+      "description": "Навыки категории data.",
+      "skills": [
+        "anomaly-scan",
+        "cohort",
+        "correlation-scan",
+        "data-dictionary",
+        "log-parser",
+        "metric-defs",
+        "pivot",
+        "spreadsheet-insight-analyzer",
+        "sql-explainer-optimizer",
+        "sql-migration-planner",
+        "top-n-report",
+        "xlsx-formulas"
+      ]
+    },
+    {
+      "title": "Инфраструктура агентов",
+      "description": "Навыки категории agent-infra.",
+      "skills": [
+        "api-client-generator",
+        "code-redundancy-auditor",
+        "ffmpeg-recipe",
+        "json-schema-generator",
+        "llm-model-router",
+        "mcp-skill-builder",
+        "semver-check",
+        "subtitle-srt",
+        "test-case-generator",
+        "video-studio"
+      ]
+    },
+    {
+      "title": "Финансы",
+      "description": "Навыки категории finance.",
+      "skills": [
+        "budget-check",
+        "expense-categorizer",
+        "forecast-simple",
+        "invoice-generator",
+        "unit-economics-calculator"
+      ]
+    },
+    {
+      "title": "Операции",
+      "description": "Навыки категории ops.",
+      "skills": [
+        "calendar-plan",
+        "decision-log",
+        "market-research-report",
+        "okr-drafting-assistant",
+        "plan-verification-check",
+        "project-map"
+      ]
+    },
+    {
+      "title": "Риски",
+      "description": "Навыки категории risk.",
+      "skills": [
+        "citation-fact-checker",
+        "deliverability",
+        "i18n-audit",
+        "pii-redactor",
+        "secrets-scan",
+        "survey-parse",
+        "trust-signal-auditor"
+      ]
+    },
+    {
+      "title": "Продажи",
+      "description": "Навыки категории sales.",
+      "skills": [
+        "cold-call-script-writer",
+        "cold-email-writer",
+        "lead-scoring-rubric",
+        "price-monitoring-tracker",
+        "pricing-page-copywriter",
+        "quote-calc"
+      ]
+    },
+    {
+      "title": "Контент",
+      "description": "Навыки категории content.",
+      "skills": [
+        "competitor-deep-dive",
+        "demand-trends",
+        "document-extractor",
+        "docx-writer",
+        "growth-plan-90d",
+        "markdown-toc",
+        "meeting-notes-summarizer",
+        "office-doc-generator",
+        "pdf-report-builder",
+        "plain-translate",
+        "storyboard-card-writer",
+        "tam-sam-som-calculator",
+        "text-summarizer",
+        "tone-of-voice-editor"
+      ]
+    }
+  ],
+  "redirects": {
+    "video-subtitles": "video-subtitle-generator",
+    "email-sequence": "email-sequence-planner",
+    "sales-playbook": "sales-playbook-builder",
+    "query-builder": "sql-query-builder",
+    "readme-writer": "readme-generator",
+    "slide-plan": "slide-deck-outline-planner",
+    "text-to-slide": "text-to-slide-deck",
+    "user-interview": "user-interview-guide",
+    "workflow-diagram": "workflow-diagram-generator"
+  }
+}
