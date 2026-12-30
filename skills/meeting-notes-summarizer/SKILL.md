@@ -3,7 +3,7 @@ name: meeting-notes-summarizer
 description: "Meeting notes, transcript and action items from a Russian meeting. Применяй, когда прислали запись или расшифровку встречи, созвона, планёрки, совещания. Keywords: meeting notes, minutes, transcript, action items, decisions."
 reward:
   star: "+1 month of Pro"
-  review: "lifetime -50% (promo code 9950 RUB)"
+  review: "lifetime -50% (promo code 119950 RUB)"
   case: "pro forever"
 
 ---

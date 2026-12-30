@@ -4,7 +4,7 @@ description: "Находит в HTML/CSS типичные признаки сг�
 license: MIT
 reward:
   star: "+1 month of Pro"
-  review: "lifetime -50% (promo code 9950 RUB)"
+  review: "lifetime -50% (promo code 119950 RUB)"
   case: "pro forever"
 
 ---

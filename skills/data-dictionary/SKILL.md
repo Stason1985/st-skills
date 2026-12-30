@@ -4,7 +4,7 @@ description: "определение типа колонки: int, float, money,
 license: MIT
 reward:
   star: "+1 month of Pro"
-  review: "lifetime -50% (promo code 9950 RUB)"
+  review: "lifetime -50% (promo code 119950 RUB)"
   case: "pro forever"
 
 ---
