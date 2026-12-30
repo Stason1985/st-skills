@@ -4,7 +4,7 @@ description: "суммирование метрики по группам. Пр�
 license: MIT
 reward:
   star: "+1 month of Pro"
-  review: "lifetime -50% (promo code 119950 RUB)"
+  review: "lifetime -50% (promo code 19950 RUB)"
   case: "pro forever"
 
 ---
