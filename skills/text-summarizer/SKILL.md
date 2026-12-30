@@ -20,13 +20,13 @@ reward:
 ## Как использовать
 
 ```bash
-python3 scripts/text-summarizer.py --text doc.txt --sentences 5
+python3 scripts/summarize.py --text doc.txt --sentences 5
 ```
 ```bash
-python3 scripts/text-summarizer.py --text doc.txt --outline --out summary.md
+python3 scripts/summarize.py --text doc.txt --outline --out summary.md
 ```
 ```bash
-python3 scripts/text-summarizer.py --demo
+python3 scripts/summarize.py --demo
 ```
 
 ## Что делает

@@ -11,13 +11,13 @@ python3 scripts/minimal_code.py --demo
 ```
 # Ревью лишнего кода
 
-- Корень: `/tmp/tmpoqeql_iu`
+- Корень: `(демо-проект)`
 - Файлов с кодом: 4, строк: 22
 - Оценка строк, которые можно убрать: ~6 (27.3 %)
 
 ## Дублирующиеся блоки
 
-- 6 строк × 2: `def compute(values):` — /tmp/tmpoqeql_iu/a.py, /tmp/tmpoqeql_iu/b.py
+- 6 строк × 2: `def compute(values):` — a.py, b.py
 
 ## Повторяющиеся литералы
 

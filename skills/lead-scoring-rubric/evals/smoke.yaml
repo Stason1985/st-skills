@@ -1,6 +1,6 @@
 skill: lead-scoring-rubric
 version: 0.1.0
-command: python3 scripts/lead-qualifier.py --demo
+command: python3 scripts/lead_score.py --demo
 expect_exit_code: 0
 expect_stdout_sha256: ""
 expect_no_stderr: true

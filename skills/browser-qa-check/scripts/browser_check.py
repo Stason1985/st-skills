@@ -243,7 +243,8 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
 
     if args.demo:
-        tmp = Path(".browser-qa-check-demo")
+        import tempfile as _tf
+        tmp = Path(_tf.mkdtemp(prefix="browser-qa-check-demo-"))
         tmp.mkdir(parents=True, exist_ok=True)
         (tmp / "index.html").write_text(DEMO_INDEX, encoding="utf-8")
         (tmp / "thanks.html").write_text(DEMO_THANKS, encoding="utf-8")

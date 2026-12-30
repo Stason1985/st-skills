@@ -5,8 +5,8 @@
     "demo": true
   },
   "expect_exit_code": 0,
-  "expect_stdout_sha256": "5745fa059ab465b07f5184508d87c5c60c6bbb4c6b749064f90d23d738af5c30",
+  "expect_stdout_sha256": "2ed6bb66830d4ebd14c2ce884558ee1386b7cc808d56e52ac87777f56724c8ea",
   "expect_stdout_lines": 32,
   "expect_stderr_empty": true,
-  "snapshot": "# Карта проекта\n\n- Корень: `<TMPDIR>`\n- Файлов: 6, модулей: 6, строк: 13\n\n## Языки\n\n| Язык | Файлов | Строк |\n| --- | ---: | ---: |\n| JavaScript | 3 | 7 |\n| Python | 2 | 4 |\n| Markdown | 1 | 2 |\n\n## Верхний уровень\n\n- `pkg` — 2 файлов\n\n## Модули\n\n| Модуль | Язык | Строк |\n| --- | --- | ---: |\n| `README` | Markdown | 2 |\n| `app` | JavaScript | 3 |\n| `lib` | JavaScript | 2 |\n| `pkg.a` | Python | 2 |\n| `pkg.b` | Python | 2 |\n| `util` | JavaScript | 2 |\n\n## Циклы импортов\n\n- `pkg.a` → `pkg.b` → `pkg.a`\n- `pkg.b` → `pkg.a` → `pkg.b`"
+  "snapshot": "# Карта проекта\n\n- Корень: `(демо-проект)`\n- Файлов: 6, модулей: 6, строк: 13\n\n## Языки\n\n| Язык | Файлов | Строк |\n| --- | ---: | ---: |\n| JavaScript | 3 | 7 |\n| Python | 2 | 4 |\n| Markdown | 1 | 2 |\n\n## Верхний уровень\n\n- `pkg` — 2 файлов\n\n## Модули\n\n| Модуль | Язык | Строк |\n| --- | --- | ---: |\n| `README` | Markdown | 2 |\n| `app` | JavaScript | 3 |\n| `lib` | JavaScript | 2 |\n| `pkg.a` | Python | 2 |\n| `pkg.b` | Python | 2 |\n| `util` | JavaScript | 2 |\n\n## Циклы импортов\n\n- `pkg.a` → `pkg.b` → `pkg.a`\n- `pkg.b` → `pkg.a` → `pkg.b`"
 }

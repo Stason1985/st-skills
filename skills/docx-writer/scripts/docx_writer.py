@@ -383,6 +383,9 @@ def main(argv=None) -> int:
     out = build_docx(text, Path(args.output).expanduser(), args.title)
     print(f"DOCX записан: {out}")
     print(f"Размер: {out.stat().st_size} байт, блоков: {len(parse_blocks(text))}")
+    print("[демо] Собран настоящий DOCX (Office Open XML) средствами стандартной библиотеки.")
+    print("[демо] Файл открывается в Word, LibreOffice и Google Docs.")
+    print("[демо] Структура: " + ", ".join(sorted({b["type"] for b in parse_blocks(text)})))
     return 0
 
 

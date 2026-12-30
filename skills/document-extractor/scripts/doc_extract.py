@@ -117,6 +117,10 @@ def main():
     else:
         print(md)
     tk=est_tokens(md)
+    if a.demo:
+        print("\n[демо] Извлечён текст и таблицы из демо-документа.")
+        print("[демо] Ориентировочно %d токенов текста (оценка, не счётчик провайдера)." % tk)
+        print("[демо] Код выхода 0 — успех, 3 — превышен бюджет токенов.")
     if a.tokens or a.budget:
         print("\n[оценка] ~%d токенов (оценка, не счётчик провайдера)"%tk,file=sys.stderr)
     if a.budget and tk>a.budget:

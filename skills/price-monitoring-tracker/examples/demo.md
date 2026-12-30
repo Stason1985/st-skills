@@ -17,7 +17,7 @@ python3 scripts/price-tracker.py --demo
 | Объект Б | 5400000 ₽ | 5400000 ₽ | — | 2026-12-29 |
 | Объект В | 3150000 ₽ | 2650000 ₽ | -15% | 2026-12-29 |
 
-CSV: /tmp/price-monitoring-tracker-demo-2jcfxx_q/prices.csv
+CSV: prices.csv
 ```
 
 ## Что этот навык НЕ делает

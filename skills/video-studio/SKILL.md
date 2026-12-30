@@ -34,8 +34,10 @@ reward:
 3. **Собери ТЗ** по фиксированной структуре (см. ниже). (`build_video_tz.py` / `build_tz`)
 4. **Если не хватает** формата, хронометража, главной цифры или CTA — задай **не более 3 уточняющих вопросов** (`needs_questions`). Если ответов нет — собери ТЗ по умолчанию: **1080×1920, 17 с, 6 планов, хук = главная цифра, CTA в конце**.
 
+Скрипт: `scripts/video_studio.py` (Python 3.12). CLI-обёртка `video-studio` вызывает его же.
+
 ```bash
-video-studio tz --request "сделай хорошее видео про наш ЖК" --out tz.json --markdown
+python3 scripts/video_studio.py tz --request "сделай хорошее видео про наш ЖК" --out tz.json --markdown
 ```
 
 ## Структура ТЗ (JSON)

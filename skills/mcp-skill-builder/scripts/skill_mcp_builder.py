@@ -502,7 +502,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.demo:
         name = "lead-form-check"
         desc = "Проверка формы заявки: обязательные поля, подписи, отправка"
-        out = Path(".skill-mcp-demo")
+        import tempfile as _tf
+        out = Path(_tf.mkdtemp(prefix="skill-mcp-demo-"))
         demo_text = "Имя: Стас; Телефон: +7 900 000-00-00"
     elif args.name and args.desc:
         name = slugify(args.name)

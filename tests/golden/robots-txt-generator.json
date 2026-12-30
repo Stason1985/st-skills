@@ -5,8 +5,8 @@
     "demo": true
   },
   "expect_exit_code": 0,
-  "expect_stdout_sha256": "8229d9b6af4edce13552c845e669b7f56715c5fff20009f56ab8bac3e19418c6",
-  "expect_stdout_lines": 6,
+  "expect_stdout_sha256": "8c68c41c7d9f0a2474ecdfcd83b0dd94d276897b23753c811b2800a2e2d61657",
+  "expect_stdout_lines": 9,
   "expect_stderr_empty": true,
-  "snapshot": "User-agent: *\nDisallow: /admin/\nDisallow: /private/\nDisallow: /api/\n\nSitemap: https://example.ru/sitemap.xml"
+  "snapshot": "User-agent: *\nDisallow: /admin/\nDisallow: /private/\nDisallow: /api/\n\nSitemap: https://example.ru/sitemap.xml\n\n[демо] Собран robots.txt для https://example.ru: 0 закрытых разделов.\n[демо] Код выхода 0 — успех, 2 — файл не прошёл проверку."
 }

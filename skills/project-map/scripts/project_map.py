@@ -194,6 +194,7 @@ def main(argv: list[str] | None = None) -> int:
             (root / "util.js").write_text("export const b = 2\n", encoding="utf-8")
             (root / "README.md").write_text("# demo\n", encoding="utf-8")
             data = analyze(root)
+            data["root"] = "(демо-проект)"
     else:
         root = Path(args.path).expanduser()
         if not root.is_dir():

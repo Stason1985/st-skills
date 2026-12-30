@@ -280,7 +280,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--demo", action="store_true", help="офлайн-пример на встроенном брифе")
     args = ap.parse_args(argv)
 
-    tmp = Path(".office-doc-generator-demo")
+    import tempfile as _tf
+    tmp = Path(_tf.mkdtemp(prefix="office-doc-generator-demo-"))
     if args.cmd is None and not args.demo:
         ap.error("нужен --demo или подкоманда (build-docx/build-pptx/read/inspect)")
         return 2

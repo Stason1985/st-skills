@@ -5,8 +5,8 @@
     "demo": true
   },
   "expect_exit_code": 0,
-  "expect_stdout_sha256": "faed43c8e75b6f70f5d825e92d1179c3bd20e7fd9fd2f69004a6a7e47aa41507",
-  "expect_stdout_lines": 3,
+  "expect_stdout_sha256": "e0d7fb270ab18c51ad2ed75a54811cd1a4042fcbb9a23a06076d050165f1e56c",
+  "expect_stdout_lines": 6,
   "expect_stderr_empty": true,
-  "snapshot": "Демо-файл: <TMPDIR>\nDOCX записан: <TMPDIR>\nРазмер: 3093 байт, блоков: 8"
+  "snapshot": "Демо-файл: <TMPDIR>\nDOCX записан: <TMPDIR>\nРазмер: 3093 байт, блоков: 8\n[демо] Собран настоящий DOCX (Office Open XML) средствами стандартной библиотеки.\n[демо] Файл открывается в Word, LibreOffice и Google Docs.\n[демо] Структура: bullets, code, heading, numbers, paragraph, quote"
 }

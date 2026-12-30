@@ -20,6 +20,17 @@ No paid APIs.
 
 ## How to use
 
+Script: `scripts/video_studio.py` (Python 3.12). The `video-studio` CLI wraps the same file.
+
+```bash
+python3 scripts/video_studio.py tz --request "make a reel about our complex" --out tz.json
+python3 scripts/video_studio.py build --tz tz.json --frames ./frames --out reel.mp4
+python3 scripts/video_studio.py qc --file reel.mp4
+python3 scripts/video_studio.py demo
+```
+
+The same through npm:
+
 ```bash
 npx video-studio-spru tz --request "make a reel about our complex" --out tz.json
 npx video-studio-spru build --tz tz.json --frames ./frames --out reel.mp4

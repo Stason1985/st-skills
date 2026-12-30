@@ -158,7 +158,11 @@ def main(argv=None) -> int:
         src = str(p)
 
     summary = _summary(text, tables)
-    outdir = Path(args.out).expanduser() if args.out else Path.cwd()
+    if args.out:
+        outdir = Path(args.out).expanduser()
+    else:
+        import tempfile as _tf
+        outdir = Path(_tf.mkdtemp(prefix="document-extractor-demo-"))
     outdir.mkdir(parents=True, exist_ok=True)
     stem = Path(src).stem if src != "demo" else "demo"
 

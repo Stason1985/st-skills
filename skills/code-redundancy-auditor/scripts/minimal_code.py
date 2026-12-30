@@ -39,7 +39,14 @@ def norm_line(line: str) -> str:
     return re.sub(r"\s+", " ", line.strip())
 
 
-def find_duplicates(files: list[Path]) -> list[dict]:
+def find_duplicates(files: list[Path], root: Path | None = None) -> list[dict]:
+    def rel(p: Path) -> str:
+        if root is not None:
+            try:
+                return p.relative_to(root).as_posix()
+            except ValueError:
+                pass
+        return p.name
     blocks: dict[tuple[str, ...], list[tuple[Path, int]]] = {}
     for f in files:
         lines = [norm_line(l) for l in f.read_text(encoding="utf-8", errors="ignore").split("\n")]
@@ -52,12 +59,12 @@ def find_duplicates(files: list[Path]) -> list[dict]:
             blocks.setdefault(key, []).append((f, chunk[0][0] + 1))
     dups = []
     for key, places in blocks.items():
-        files_set = {str(p) for p, _ in places}
+        files_set = {rel(p) for p, _ in places}
         if len(files_set) >= 2:
             dups.append({
                 "lines": len(key),
                 "occurrences": len(places),
-                "files": sorted({str(p) for p, _ in places}),
+                "files": sorted({rel(p) for p, _ in places}),
                 "sample": key[0][:120],
             })
     dups.sort(key=lambda d: (-d["lines"] * d["occurrences"], d["sample"]))
@@ -104,7 +111,7 @@ def find_todos(files: list[Path], root: Path) -> list[dict]:
 
 def analyze(root: Path) -> dict:
     files = code_files(root)
-    dups = find_duplicates(files)
+    dups = find_duplicates(files, root)
     literals = find_literals(files)
     unused = find_unused(files, root)
     todos = find_todos(files, root)
@@ -187,6 +194,7 @@ def main(argv: list[str] | None = None) -> int:
             (root / "orphan.py").write_text("# никем не импортируется\nX = 1\n", encoding="utf-8")
             (root / "main.py").write_text("import a\nimport b\nLIMIT = 'timeout-30-seconds'\n# TODO: вынести в utils\n", encoding="utf-8")
             data = analyze(root)
+            data["root"] = "(демо-проект)"
     else:
         root = Path(args.path).expanduser()
         if not root.is_dir():

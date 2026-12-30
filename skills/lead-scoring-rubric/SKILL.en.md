@@ -48,4 +48,4 @@ python3 scripts/lead_score.py --demo
 
 Что делает: Считает скоринг лида по бюджету, сроку и потребности, раскладывает по приоритету, даёт причины и шаблоны первого ответа. Телефоны выводятся только маской. Keywords: lead scoring, qualification, заявки, скоринг, лиды, воронка. Keywords: lead…
 
-Запуск: `python3 scripts/lead-qualifier.py --demo` (файл лежит в этом же навыке).
+Запуск: `python3 scripts/lead_score.py --demo` (файл лежит в этом же навыке).

@@ -279,9 +279,19 @@ def main(argv=None) -> int:
         print(f"ошибка чтения: {e}", file=sys.stderr)
         return 1
     formulas = make_formulas(header, body)
-    out = args.out or "book.xlsx"
+    if args.out:
+        out = args.out
+    else:
+        import tempfile as _tf
+        out = str(Path(_tf.mkdtemp(prefix="xlsx-formulas-demo-")) / "book.xlsx")
     write_xlsx(out, header, body, formulas)
     print(f"Книга записана: {out}")
+    print(f"Столбцов: {len(header)} ({', '.join(header)}); строк данных: {len(body)}")
+    for col in header:
+        f = formulas.get(col, "")
+        if f:
+            print(f"  {col}: {f}")
+    print(f"Формул создано: {len(formulas)}; пример: {list(formulas.items())[:2]}")
     if args.check:
         res = check_xlsx(out)
         print(render_check(res))

@@ -23,6 +23,16 @@ reward:
 
 CLI (Node.js 18+, без зависимостей):
 
+Скрипт: `scripts/cold_email.py` (Python 3.12, стандартная библиотека).
+
+```bash
+python3 scripts/cold_email.py --check --input письмо.json
+python3 scripts/cold_email.py --generate --input письмо.json
+python3 scripts/cold_email.py --demo
+```
+
+То же через npm:
+
 ```bash
 npx cold-email-writer-spru --check --input письмо.json
 npx cold-email-writer-spru --generate --input письмо.json

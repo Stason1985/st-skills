@@ -9,15 +9,15 @@
 
 | Блок | Навыков | Цена | Для кого |
 |---|---|---|---|
-| **Маркетинг и контент-продвижение** (`marketing`) | 13 | 1490 ₽ | 13 навыков |
-| **Продажи и outreach** (`sales`) | 6 | 1490 ₽ | 6 навыков |
-| **Качество веба** (`web-quality`) | 10 | 1490 ₽ | 10 навыков |
-| **Данные и аналитика** (`data`) | 12 | 1490 ₽ | 12 навыков |
-| **Финансы и расчёты** (`finance`) | 5 | 990 ₽ | 5 навыков |
-| **Операции и планирование** (`ops`) | 6 | 990 ₽ | 6 навыков |
-| **Инфраструктура агента** (`agent-infra`) | 10 | 1490 ₽ | 10 навыков |
-| **Контент и документы** (`content`) | 14 | 990 ₽ | 14 навыков |
-| **Безопасность и риск** (`risk`) | 7 | 1490 ₽ | 7 навыков |
+| **Маркетинг и контент-продвижение** (`marketing`) | 13 | 0 ₽ | 13 навыков |
+| **Продажи и outreach** (`sales`) | 6 | 0 ₽ | 6 навыков |
+| **Качество веба** (`web-quality`) | 10 | 0 ₽ | 10 навыков |
+| **Данные и аналитика** (`data`) | 12 | 0 ₽ | 12 навыков |
+| **Финансы и расчёты** (`finance`) | 5 | 0 ₽ | 5 навыков |
+| **Операции и планирование** (`ops`) | 6 | 0 ₽ | 6 навыков |
+| **Инфраструктура агента** (`agent-infra`) | 10 | 0 ₽ | 10 навыков |
+| **Контент и документы** (`content`) | 14 | 0 ₽ | 14 навыков |
+| **Безопасность и риск** (`risk`) | 7 | 0 ₽ | 7 навыков |
 
 Полный состав — таблица ниже и в `skills.json`.
 
@@ -123,14 +123,14 @@ npx -y skills add Stason1985/st-skills
 | `document-extractor` | Контент и документы | `document-extractor-spru` | 990 ₽ |
 | `docx-writer` | Контент и документы | `docx-writer-spru` | 990 ₽ |
 | `growth-plan-90d` | Контент и документы | `growth-plan-90d-spru` | 990 ₽ |
-| `markdown-toc` | Контент и документы | `markdown-toc-spru` | 0 ₽ |
+| `markdown-toc` | Контент и документы | `markdown-toc-spru` | 990 ₽ |
 | `meeting-notes-summarizer` | Контент и документы | `meeting-notes-summarizer-spru` | 990 ₽ |
 | `office-doc-generator` | Контент и документы | `office-doc-generator-spru` | 990 ₽ |
 | `pdf-report-builder` | Контент и документы | `pdf-report-builder-spru` | 0 ₽ |
 | `plain-translate` | Контент и документы | `plain-translate-spru` | 990 ₽ |
 | `storyboard-card-writer` | Контент и документы | `storyboard-card-writer-spru` | 990 ₽ |
 | `tam-sam-som-calculator` | Контент и документы | `tam-sam-som-calculator-spru` | 990 ₽ |
-| `text-summarizer` | Контент и документы | `text-summarizer-spru` | 0 ₽ |
+| `text-summarizer` | Контент и документы | `text-summarizer-spru` | 990 ₽ |
 | `tone-of-voice-editor` | Контент и документы | `tone-of-voice-editor-spru` | 990 ₽ |
 | `anomaly-scan` | Данные и аналитика | `anomaly-scan-spru` | 1490 ₽ |
 | `cohort` | Данные и аналитика | `cohort-spru` | 1490 ₽ |
@@ -163,7 +163,7 @@ npx -y skills add Stason1985/st-skills
 | `svg-icon-gen` | Маркетинг и контент-продвижение | `svg-icon-gen-spru` | 1490 ₽ |
 | `thumbnail-plan` | Маркетинг и контент-продвижение | `thumbnail-plan-spru` | 1490 ₽ |
 | `calendar-plan` | Операции и планирование | `calendar-plan-spru` | 990 ₽ |
-| `decision-log` | Операции и планирование | `decision-log-spru` | 0 ₽ |
+| `decision-log` | Операции и планирование | `decision-log-spru` | 990 ₽ |
 | `market-research-report` | Операции и планирование | `market-research-report-spru` | 990 ₽ |
 | `okr-drafting-assistant` | Операции и планирование | `okr-drafting-assistant-spru` | 990 ₽ |
 | `plan-verification-check` | Операции и планирование | `plan-verification-check-spru` | 990 ₽ |
@@ -172,11 +172,11 @@ npx -y skills add Stason1985/st-skills
 | `deliverability` | Безопасность и риск | `deliverability-spru` | 1490 ₽ |
 | `i18n-audit` | Безопасность и риск | `i18n-audit-spru` | 1490 ₽ |
 | `pii-redactor` | Безопасность и риск | `pii-redactor-spru` | 1490 ₽ |
-| `secrets-scan` | Безопасность и риск | `secrets-scan-spru` | 0 ₽ |
+| `secrets-scan` | Безопасность и риск | `secrets-scan-spru` | 1490 ₽ |
 | `survey-parse` | Безопасность и риск | `survey-parse-spru` | 1490 ₽ |
 | `trust-signal-auditor` | Безопасность и риск | `trust-signal-auditor-spru` | 1490 ₽ |
 | `cold-call-script-writer` | Продажи и outreach | `cold-call-script-writer-spru` | 1490 ₽ |
-| `cold-email-writer` | Продажи и outreach | `cold-email-writer-spru` | 0 ₽ |
+| `cold-email-writer` | Продажи и outreach | `cold-email-writer-spru` | 1490 ₽ |
 | `lead-scoring-rubric` | Продажи и outreach | `lead-scoring-rubric-spru` | 1490 ₽ |
 | `price-monitoring-tracker` | Продажи и outreach | `price-monitoring-tracker-spru` | 1490 ₽ |
 | `pricing-page-copywriter` | Продажи и outreach | `pricing-page-copywriter-spru` | 1490 ₽ |

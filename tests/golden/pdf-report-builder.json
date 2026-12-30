@@ -5,8 +5,8 @@
     "demo": true
   },
   "expect_exit_code": 0,
-  "expect_stdout_sha256": "a605a8fb6e3794e62ffb293a95cc94090bf737c44ea7f309dce1752c8ac2a740",
+  "expect_stdout_sha256": "90721a2472e54c83b449894fb160ba58067fbfd1afeb86d4836016eb29cca37d",
   "expect_stdout_lines": 2,
   "expect_stderr_empty": true,
-  "snapshot": "Сохранено: /workspace/product/optimizator/platform/demo.md\nОбъём: 36 слов, строк: 4. Таблиц: 1. Первый заголовок: «Отчёт по продажам за 2026 год.». Ключевые числа: 2026, 300, 000, 316, 133, 860."
+  "snapshot": "Сохранено: <TMPDIR>/demo.md\nОбъём: 36 слов, строк: 4. Таблиц: 1. Первый заголовок: «Отчёт по продажам за 2026 год.». Ключевые числа: 2026, 300, 000, 316, 133, 860."
 }

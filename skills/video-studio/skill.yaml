@@ -7,8 +7,7 @@ modes:
   - npm
   - mcp
 read_only: true
-network: true
-network_flag: "--render"
+network: false
 dry_run: true
 npm_package: "video-studio-spru"
 script: "video_studio.py"

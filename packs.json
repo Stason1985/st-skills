@@ -8,8 +8,8 @@
       "who": "13 навыков",
       "packNpm": "@szhmi/pack-marketing",
       "count": 13,
-      "priceRub": 1490,
-      "perSkillRub": 115,
+      "priceRub": 0,
+      "priceNote": "входит в Pro Pack",
       "skills": [
         {
           "name": "ad-copy-generator"
@@ -50,9 +50,7 @@
         {
           "name": "thumbnail-plan"
         }
-      ],
-      "perSkillRubSingle": 990,
-      "saveRub": 11380
+      ]
     },
     {
       "id": "sales",
@@ -61,8 +59,8 @@
       "who": "6 навыков",
       "packNpm": "@szhmi/pack-sales",
       "count": 6,
-      "priceRub": 1490,
-      "perSkillRub": 248,
+      "priceRub": 0,
+      "priceNote": "входит в Pro Pack",
       "skills": [
         {
           "name": "cold-call-script-writer"
@@ -82,9 +80,7 @@
         {
           "name": "quote-calc"
         }
-      ],
-      "perSkillRubSingle": 990,
-      "saveRub": 4450
+      ]
     },
     {
       "id": "web-quality",
@@ -93,8 +89,8 @@
       "who": "10 навыков",
       "packNpm": "@szhmi/pack-web-quality",
       "count": 10,
-      "priceRub": 1490,
-      "perSkillRub": 149,
+      "priceRub": 0,
+      "priceNote": "входит в Pro Pack",
       "skills": [
         {
           "name": "a11y-audit"
@@ -126,9 +122,7 @@
         {
           "name": "web-performance-auditor"
         }
-      ],
-      "perSkillRubSingle": 990,
-      "saveRub": 8410
+      ]
     },
     {
       "id": "data",
@@ -137,8 +131,8 @@
       "who": "12 навыков",
       "packNpm": "@szhmi/pack-data",
       "count": 12,
-      "priceRub": 1490,
-      "perSkillRub": 124,
+      "priceRub": 0,
+      "priceNote": "входит в Pro Pack",
       "skills": [
         {
           "name": "anomaly-scan"
@@ -176,9 +170,7 @@
         {
           "name": "xlsx-formulas"
         }
-      ],
-      "perSkillRubSingle": 990,
-      "saveRub": 10390
+      ]
     },
     {
       "id": "finance",
@@ -187,8 +179,8 @@
       "who": "5 навыков",
       "packNpm": "@szhmi/pack-finance",
       "count": 5,
-      "priceRub": 990,
-      "perSkillRub": 198,
+      "priceRub": 0,
+      "priceNote": "входит в Pro Pack",
       "skills": [
         {
           "name": "budget-check"
@@ -205,9 +197,7 @@
         {
           "name": "unit-economics-calculator"
         }
-      ],
-      "perSkillRubSingle": 990,
-      "saveRub": 3960
+      ]
     },
     {
       "id": "ops",
@@ -216,8 +206,8 @@
       "who": "6 навыков",
       "packNpm": "@szhmi/pack-ops",
       "count": 6,
-      "priceRub": 990,
-      "perSkillRub": 165,
+      "priceRub": 0,
+      "priceNote": "входит в Pro Pack",
       "skills": [
         {
           "name": "calendar-plan"
@@ -237,9 +227,7 @@
         {
           "name": "project-map"
         }
-      ],
-      "perSkillRubSingle": 990,
-      "saveRub": 4950
+      ]
     },
     {
       "id": "agent-infra",
@@ -248,8 +236,8 @@
       "who": "10 навыков",
       "packNpm": "@szhmi/pack-agent-infra",
       "count": 10,
-      "priceRub": 1490,
-      "perSkillRub": 149,
+      "priceRub": 0,
+      "priceNote": "входит в Pro Pack",
       "skills": [
         {
           "name": "api-client-generator"
@@ -281,9 +269,7 @@
         {
           "name": "video-studio"
         }
-      ],
-      "perSkillRubSingle": 990,
-      "saveRub": 8410
+      ]
     },
     {
       "id": "content",
@@ -292,8 +278,8 @@
       "who": "14 навыков",
       "packNpm": "@szhmi/pack-content",
       "count": 14,
-      "priceRub": 990,
-      "perSkillRub": 71,
+      "priceRub": 0,
+      "priceNote": "входит в Pro Pack",
       "skills": [
         {
           "name": "competitor-deep-dive"
@@ -337,9 +323,7 @@
         {
           "name": "tone-of-voice-editor"
         }
-      ],
-      "perSkillRubSingle": 990,
-      "saveRub": 12870
+      ]
     },
     {
       "id": "risk",
@@ -348,8 +332,8 @@
       "who": "7 навыков",
       "packNpm": "@szhmi/pack-risk",
       "count": 7,
-      "priceRub": 1490,
-      "perSkillRub": 213,
+      "priceRub": 0,
+      "priceNote": "входит в Pro Pack",
       "skills": [
         {
           "name": "citation-fact-checker"
@@ -372,13 +356,11 @@
         {
           "name": "trust-signal-auditor"
         }
-      ],
-      "perSkillRubSingle": 990,
-      "saveRub": 5440
+      ]
     }
   ],
   "pricing": {
-    "note": "Тариф вместо 81 отдельной покупки: один платёж — один ключ.",
+    "note": "Тариф вместо отдельных покупок навыков: один платёж — один ключ. Категории не продаются по отдельности.",
     "fullCollectionNote": "Полная коллекция: 83 навыков и 1 рецептов одним установщиком",
     "tiers": [
       {
@@ -392,32 +374,22 @@
           "landing-page-anatomy",
           "keyword-research",
           "content-audit",
-          "pdf-report-builder",
-          "cold-email-writer",
-          "text-summarizer",
-          "markdown-toc",
-          "secrets-scan",
-          "decision-log"
+          "pdf-report-builder"
         ],
         "skills": [
           "seo-audit",
           "landing-page-anatomy",
           "keyword-research",
           "content-audit",
-          "pdf-report-builder",
-          "cold-email-writer",
-          "text-summarizer",
-          "markdown-toc",
-          "secrets-scan",
-          "decision-log"
+          "pdf-report-builder"
         ]
       },
       {
         "id": "pro",
         "title": "Pro Pack",
         "priceRub": 19900,
-        "period": "разово",
-        "what": "Все навыки, рецепты, обновления и приватный реестр установок",
+        "period": "один платёж",
+        "what": "Все навыки и рецепты сейчас + 12 месяцев обновлений",
         "includes": [
           "a11y-audit",
           "ad-copy-generator",
@@ -603,9 +575,9 @@
       {
         "id": "lifetime",
         "title": "Lifetime",
-        "priceRub": 19900,
+        "priceRub": 39900,
         "period": "один раз",
-        "what": "Всё, что в Pro, но навсегда: и текущие версии, и все будущие обновления",
+        "what": "Всё, что в Pro, но навсегда: текущие версии и все будущие обновления",
         "includes": [
           "a11y-audit",
           "ad-copy-generator",
@@ -702,12 +674,7 @@
       "landing-page-anatomy",
       "keyword-research",
       "content-audit",
-      "pdf-report-builder",
-      "cold-email-writer",
-      "text-summarizer",
-      "markdown-toc",
-      "secrets-scan",
-      "decision-log"
+      "pdf-report-builder"
     ],
     "recipes": [
       "seo-audit-4"

@@ -140,7 +140,11 @@ def main(argv=None) -> int:
         src = str(p)
 
     report = analyze(df, args.top)
-    outdir = Path(args.out).expanduser() if args.out else Path.cwd()
+    if args.out:
+        outdir = Path(args.out).expanduser()
+    else:
+        import tempfile as _tf
+        outdir = Path(_tf.mkdtemp(prefix="spreadsheet-insights-demo-"))
     outdir.mkdir(parents=True, exist_ok=True)
     stem = Path(src).stem if src != "demo" else "demo"
     (outdir / ("%s-report.md" % stem)).write_text(to_markdown(report, df), encoding="utf-8")

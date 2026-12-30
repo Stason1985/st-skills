@@ -10,7 +10,7 @@ read_only: true
 network: false
 dry_run: true
 npm_package: "lead-scoring-rubric-spru"
-script: "lead-qualifier.py"
+script: "lead_score.py"
 input_schema:
   type: object
   properties:

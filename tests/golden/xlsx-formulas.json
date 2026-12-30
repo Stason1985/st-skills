@@ -5,8 +5,8 @@
     "demo": true
   },
   "expect_exit_code": 0,
-  "expect_stdout_sha256": "e6328c0344b4b84fcd747209c0da2f421ec0ac6fdc0d1f5fd866c5372348311e",
-  "expect_stdout_lines": 1,
+  "expect_stdout_sha256": "ea61e1ee7bf8025e53c71792f5edbf50e6f1dea9056a4cb53ad5d72c2d4e02ff",
+  "expect_stdout_lines": 3,
   "expect_stderr_empty": true,
-  "snapshot": "Книга записана: book.xlsx"
+  "snapshot": "Книга записана: <TMPDIR>/book.xlsx\nСтолбцов: 3 (name, qty, price); строк данных: 3\nФормул создано: 11; пример: [('B5', 'SUM(B2:B4)'), ('B6', 'AVERAGE(B2:B4)')]"
 }

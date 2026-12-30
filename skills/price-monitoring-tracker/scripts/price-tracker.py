@@ -164,7 +164,7 @@ def main(argv=None) -> int:
             w.writerow(r)
 
     print(to_markdown(rows))
-    print("\nCSV: %s" % csv_path)
+    print("\nCSV: %s" % (csv_path.name if args.demo else csv_path))
     return 0
 
 

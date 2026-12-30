@@ -15,14 +15,14 @@ license: MIT
 ## How to use
 
 ```bash
-python3 skills/price-monitoring-tracker/scripts/price-monitoring-tracker.py --help
-python3 skills/price-monitoring-tracker/scripts/price-monitoring-tracker.py --demo
+python3 skills/price-monitoring-tracker/scripts/price-tracker.py --help
+python3 skills/price-monitoring-tracker/scripts/price-tracker.py --demo
 ```
 
 Алгоритм:
 
 1. Описать объекты в links.json.
-2. Запустить price-monitoring-tracker.py --links links.json --data prices.json.
+2. Запустить price-tracker.py --links links.json --data prices.json.
 3. Смотреть колонку изменения %.
 4. Обновлять цены по --check (нужен интернет).
 

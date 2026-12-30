@@ -35,7 +35,7 @@ python3 scripts/analyze.py --demo
 - Цена_за_м2: макс 210000.0, мин 188000.0
 - Комнат: макс 3.0, мин 1.0
 
-Отчёт: /workspace/product/optimizator/platform/demo-report.md
+Отчёт: /workspace/product/optimizator/demo-report.md
 ```
 
 ## Что этот навык НЕ делает

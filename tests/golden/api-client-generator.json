@@ -5,8 +5,8 @@
     "demo": true
   },
   "expect_exit_code": 0,
-  "expect_stdout_sha256": "3b3b921dce912b8553023b6ebd155e3a42cde1dd44ddebb8a57df15d4decef58",
+  "expect_stdout_sha256": "023272600de48d3987888ae7d8c045804164c2ab952a1b1238e8143b792a61ff",
   "expect_stdout_lines": 5,
   "expect_stderr_empty": true,
-  "snapshot": "Клиент записан: api_client.py\nGET    /objects  — Список объектов\nPOST   /objects  — Создать объект\nGET    /objects/{id}  — Объект по идентификатору\nОпераций сгенерировано: 3"
+  "snapshot": "Клиент записан: <TMPDIR>/api_client.py\nGET    /objects  — Список объектов\nPOST   /objects  — Создать объект\nGET    /objects/{id}  — Объект по идентификатору\nОпераций сгенерировано: 3"
 }

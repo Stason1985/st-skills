@@ -383,7 +383,11 @@ def main(argv=None) -> int:
         (pkg / "__init__.py").write_text(init, encoding="utf-8")
         print(f"Пакет записан: {pkg}")
     else:
-        out = Path(args.out).expanduser() if args.out else Path("api_client.py")
+        if args.out:
+            out = Path(args.out).expanduser()
+        else:
+            import tempfile as _tf
+            out = Path(_tf.mkdtemp(prefix="api-client-gen-demo-")) / "api_client.py"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(module, encoding="utf-8")
         print(f"Клиент записан: {out}")

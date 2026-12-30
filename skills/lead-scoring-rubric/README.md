@@ -7,7 +7,7 @@
 ## Демо
 
 ```bash
-python3 scripts/lead-qualifier.py --demo
+python3 scripts/lead_score.py --demo
 ```
 
 Полный пример входа и выхода — `examples/demo.md`.
@@ -36,7 +36,7 @@ python3 scripts/lead-qualifier.py --demo
 ## Пример запуска
 
 ```bash
-python3 scripts/lead-qualifier.py --demo
+python3 scripts/lead_score.py --demo
 ```
 
 ## Ограничения
@@ -78,7 +78,7 @@ Free-тариф открыт всем и навсегда — без ключа 
 | Действие | Что даём |
 |---|---|
 | ⭐ Звезда на GitHub | +1 месяц Pro |
-| 📝 Отзыв в каталоге | Lifetime −50 % (промокод 9 950 ₽) |
+| 📝 Отзыв в каталоге | Lifetime −50 % (промокод 19 950 ₽) |
 | 🐛 Кейс или баг-репорт | Pro навсегда |
 
 Получить бонус: https://st-skills.ru/reward/

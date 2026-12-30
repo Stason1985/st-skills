@@ -5,8 +5,8 @@
     "demo": true
   },
   "expect_exit_code": 0,
-  "expect_stdout_sha256": "794b0d1af6b7a7c351e7dd086d65b74abddcfac15c8cdf6656eeeff0f923b352",
+  "expect_stdout_sha256": "881da4357a44de640bd2f7849a2b27bcb124802582c841bb5c8c1c094e1aa3de",
   "expect_stdout_lines": 14,
   "expect_stderr_empty": true,
-  "snapshot": "Собран пакет: .skill-mcp-demo/lead-form-check\n  INSTALL.md\n  LICENSE\n  README.en.md\n  README.md\n  examples/demo.md\n  glama.json\n  install.sh\n  package.json\n  server.json\n  skills/lead-form-check/SKILL.en.md\n  skills/lead-form-check/SKILL.md\n  skills/lead-form-check/scripts/lead-form-check.py\n  skills/lead-form-check/scripts/lead-form-check_server.py"
+  "snapshot": "Собран пакет: <TMPDIR>/lead-form-check\n  INSTALL.md\n  LICENSE\n  README.en.md\n  README.md\n  examples/demo.md\n  glama.json\n  install.sh\n  package.json\n  server.json\n  skills/lead-form-check/SKILL.en.md\n  skills/lead-form-check/SKILL.md\n  skills/lead-form-check/scripts/lead-form-check.py\n  skills/lead-form-check/scripts/lead-form-check_server.py"
 }

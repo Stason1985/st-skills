@@ -785,8 +785,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 0,
-      "agent_price_rub": 0,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -1102,8 +1102,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 0,
-      "agent_price_rub": 0,
+      "price_rub": 990,
+      "agent_price_rub": 3,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -2280,8 +2280,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 0,
-      "agent_price_rub": 0,
+      "price_rub": 990,
+      "agent_price_rub": 3,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -3208,7 +3208,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 100,
+      "eval_score": 92,
       "price_rub": 1490,
       "agent_price_rub": 4,
       "permissions": {
@@ -3570,8 +3570,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 0,
-      "agent_price_rub": 0,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -4411,8 +4411,8 @@
       "version": "0.1.0",
       "status": "beta",
       "eval_score": 100,
-      "price_rub": 0,
-      "agent_price_rub": 0,
+      "price_rub": 990,
+      "agent_price_rub": 3,
       "permissions": {
         "network": false,
         "read_only": true,
@@ -4771,7 +4771,7 @@
       "price_rub": 1490,
       "agent_price_rub": 4,
       "permissions": {
-        "network": true,
+        "network": false,
         "read_only": true,
         "secrets": "none",
         "filesystem": "read-only",
@@ -4974,6 +4974,6 @@
       }
     }
   ],
-  "eval_avg": 100.0,
-  "eval_perfect": 84
+  "eval_avg": 99.9,
+  "eval_perfect": 83
 }

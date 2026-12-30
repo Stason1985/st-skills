@@ -17,6 +17,16 @@ Writes Russian cold-outreach letters and checks them before sending.
 
 ## How to use
 
+Script: `scripts/cold_email.py` (Python 3.12, standard library only).
+
+```bash
+python3 scripts/cold_email.py --generate --input letter.json
+python3 scripts/cold_email.py --check --input letter.json
+python3 scripts/cold_email.py --demo
+```
+
+The same through npm:
+
 ```bash
 npx cold-email-writer-spru --generate --input letter.json
 npx cold-email-writer-spru --check --input letter.json

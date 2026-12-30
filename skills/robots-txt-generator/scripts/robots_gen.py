@@ -176,6 +176,9 @@ def main(argv=None) -> int:
         print(txt, end="")
     if args.out:
         Path(args.out).expanduser().write_text(txt, encoding="utf-8")
+    if args.demo:
+        print("\n[демо] Собран robots.txt для %s: %d закрытых разделов." % (site, len(args.disallow or [])))
+        print("[демо] Код выхода 0 — успех, 2 — файл не прошёл проверку.")
     return 0
 
 
