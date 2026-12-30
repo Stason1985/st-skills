@@ -1,5 +1,8 @@
-"""Распознавание речи: отправка аудиофайла на ASR-сервис (по умолчанию — наш
-локальный whisper.cpp на https://asr-szhmi.spru.run/asr).
+"""Распознавание речи: отправка аудиофайла на ASR-сервис.
+
+Адрес сервиса задаёт оператор явно: флагом --asr-url или переменной
+окружения MEETING_NOTES_ASR_URL. Жёстко заданного адреса нет — без явного
+opt-in навык в сеть не ходит.
 
 Используется только стандартная библиотека, дополнительных зависимостей нет.
 """
@@ -13,7 +16,8 @@ import urllib.request
 # Сетевой вызов включается только явным opt-in: адрес должен быть задан
 # оператором через --asr-url или переменную окружения MEETING_NOTES_ASR_URL.
 # Без этого навык не ходит в сеть вообще.
-DEFAULT_ASR_URL = os.environ.get("MEETING_NOTES_ASR_URL", "").rstrip("/")
+from .netcfg import DEFAULT_ASR_URL, AsrUrlError, validate_asr_url
+
 MAX_BYTES = 100 * 1024 * 1024
 
 
@@ -25,6 +29,10 @@ def health(base_url: str | None = None, timeout: int = 20) -> dict:
     base_url = (base_url or DEFAULT_ASR_URL).rstrip("/")
     if not base_url:
         raise AsrError("адрес ASR не задан: укажите --asr-url или MEETING_NOTES_ASR_URL")
+    try:
+        base_url = validate_asr_url(base_url)
+    except AsrUrlError as e:
+        raise AsrError(f"некорректный адрес ASR: {e}") from e
     url = base_url.rstrip("/") + "/health"
     try:
         with urllib.request.urlopen(url, timeout=timeout) as r:
@@ -38,6 +46,10 @@ def transcribe_file(path: str, base_url: str | None = None, timeout: int = 300) 
     base_url = (base_url or DEFAULT_ASR_URL).rstrip("/")
     if not base_url:
         raise AsrError("адрес ASR не задан: укажите --asr-url или MEETING_NOTES_ASR_URL")
+    try:
+        base_url = validate_asr_url(base_url)
+    except AsrUrlError as e:
+        raise AsrError(f"некорректный адрес ASR: {e}") from e
     if not os.path.exists(path):
         raise AsrError(f"файл не найден: {path}")
     size = os.path.getsize(path)

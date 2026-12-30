@@ -30,7 +30,7 @@
       "priceNote": "входит в Pro Pack",
       "status": "stable",
       "version": "1.0.0",
-      "install": "npx -y @szhmi/st-skills@0.10.0 bundle sales-kit",
+      "install": "npx -y @szhmi/st-skills@0.11.0 bundle sales-kit",
       "page": "https://st-skills.ru/bundles/sales-kit/"
     },
     "data-kit": {
@@ -59,7 +59,7 @@
       "priceNote": "входит в Pro Pack",
       "status": "stable",
       "version": "1.0.0",
-      "install": "npx -y @szhmi/st-skills@0.10.0 bundle data-kit",
+      "install": "npx -y @szhmi/st-skills@0.11.0 bundle data-kit",
       "page": "https://st-skills.ru/bundles/data-kit/"
     },
     "frontend-kit": {
@@ -76,7 +76,7 @@
       "priceNote": "входит в Pro Pack",
       "status": "stable",
       "version": "1.0.0",
-      "install": "npx -y @szhmi/st-skills@0.10.0 bundle frontend-kit",
+      "install": "npx -y @szhmi/st-skills@0.11.0 bundle frontend-kit",
       "page": "https://st-skills.ru/bundles/frontend-kit/"
     },
     "docs-kit": {
@@ -92,7 +92,7 @@
       "priceNote": "входит в Pro Pack",
       "status": "stable",
       "version": "1.0.0",
-      "install": "npx -y @szhmi/st-skills@0.10.0 bundle docs-kit",
+      "install": "npx -y @szhmi/st-skills@0.11.0 bundle docs-kit",
       "page": "https://st-skills.ru/bundles/docs-kit/"
     },
     "video-kit": {
@@ -108,7 +108,7 @@
       "priceNote": "входит в Pro Pack",
       "status": "stable",
       "version": "1.0.0",
-      "install": "npx -y @szhmi/st-skills@0.10.0 bundle video-kit",
+      "install": "npx -y @szhmi/st-skills@0.11.0 bundle video-kit",
       "page": "https://st-skills.ru/bundles/video-kit/"
     },
     "ops-kit": {
@@ -131,7 +131,7 @@
       "priceNote": "входит в Pro Pack",
       "status": "stable",
       "version": "1.0.0",
-      "install": "npx -y @szhmi/st-skills@0.10.0 bundle ops-kit",
+      "install": "npx -y @szhmi/st-skills@0.11.0 bundle ops-kit",
       "page": "https://st-skills.ru/bundles/ops-kit/"
     }
   }

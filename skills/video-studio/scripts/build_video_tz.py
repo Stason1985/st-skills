@@ -43,29 +43,14 @@ def squeeze_urls():
 
 
 def _post_json(url: str, payload: dict, timeout: int = 60) -> dict:
-    import urllib.request
+    """Отправляет запрос на удалённое сжатие.
 
-    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"),
-                                 headers={"Content-Type": "application/json",
-                                          "Accept": "application/json, text/event-stream"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        body = resp.read().decode("utf-8", "replace")
-    # streamable-http может вернуть SSE
-    out = {}
-    for line in body.splitlines():
-        line = line.strip()
-        if line.startswith("data:"):
-            line = line[6:].strip()
-        if not line.startswith("{"):
-            continue
-        try:
-            obj = json.loads(line)
-        except json.JSONDecodeError:
-            continue
-        out = obj
-        if "result" in obj:
-            break
-    return out
+    Используется только когда оператор явно задал переменную окружения
+    SPRU_SQUEEZE_URL; сам HTTP-клиент лежит в scripts/squeeze_client.py.
+    """
+    from squeeze_client import post_json
+
+    return post_json(url, payload, timeout)
 
 
 def try_squeeze(request: str) -> dict:

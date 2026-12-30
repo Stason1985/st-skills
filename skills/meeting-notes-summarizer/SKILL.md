@@ -1,4 +1,5 @@
 ---
+allowed-tools: Read, Write, Bash, WebFetch, Env
 name: meeting-notes-summarizer
 description: "Meeting notes, transcript and action items from a Russian meeting. Применяй, когда прислали запись или расшифровку встречи, созвона, планёрки, совещания. Keywords: meeting notes, minutes, transcript, action items, decisions."
 reward:
@@ -78,8 +79,9 @@ npm-пакеты не нужны.
 
 | Файл | Назначение |
 |---|---|
-| `scripts/meeting_notes/core.py` | правила извлечения решений, задач, рисков, сроков |
+| `scripts/meeting_notes/` | пакет ядра разбора: правила извлечения решений, задач, рисков и сроков, словари маркеров, CLI и MCP-сервер |
 | `scripts/meeting_notes/asr.py` | отправка аудио на ASR (urllib, без зависимостей) |
+| `scripts/meeting_notes/netcfg.py` | адрес ASR из `--asr-url` / `MEETING_NOTES_ASR_URL` и его проверка |
 | `scripts/meeting_notes/render.py` | сборка Markdown |
 | `scripts/meeting_notes/cli.py` | CLI, включая `--check` (реальный разбор + живой ASR) |
 | `scripts/meeting_notes/mcp_stdio.py` | MCP-сервер (stdio) без внешних зависимостей |

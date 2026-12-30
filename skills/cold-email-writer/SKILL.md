@@ -1,4 +1,5 @@
 ---
+allowed-tools: Read, Bash
 name: cold-email-writer
 description: "Cold email outreach copy in Russian: three variants of one email. Применяй, когда просят написать холодное письмо, письмо незнакомому клиенту, аутрич или follow-up. Keywords: cold email, cold outreach, prospecting, lead email, first contact."
 reward:

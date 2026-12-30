@@ -1,4 +1,5 @@
 ---
+allowed-tools: Read, Write, Bash, WebFetch, Env
 name: video-studio
 description: "Vertical video studio. Keywords: reels, shorts, vertical video, storyboard, shot list."
 license: MIT
@@ -31,7 +32,7 @@ reward:
 
 1. **Сожми просьбу** через Промпт-компрессор (MCP `spru_squeeze`, level `medium`). Модель сжатия по сети включается **только если оператор явно задал переменную окружения `SPRU_SQUEEZE_URL`**; по умолчанию сеть не используется и работают локальные правила (`strip_fillers`). Результат: только факты, цифры, названия.
 2. **Вытащи факты**: цена, площадь, этаж, сроки, названия. (`extract_facts`)
-3. **Собери ТЗ** по фиксированной структуре (см. ниже). (`build_video_tz.py` / `build_tz`)
+3. **Собери ТЗ** по фиксированной структуре (см. ниже). (`build_video_tz.py` / `build_tz`; сетевой клиент сжатия — `scripts/squeeze_client.py`, включается только через `SPRU_SQUEEZE_URL`)
 4. **Если не хватает** формата, хронометража, главной цифры или CTA — задай **не более 3 уточняющих вопросов** (`needs_questions`). Если ответов нет — собери ТЗ по умолчанию: **1080×1920, 17 с, 6 планов, хук = главная цифра, CTA в конце**.
 
 Скрипт: `scripts/video_studio.py` (Python 3.12). CLI-обёртка `video-studio` вызывает его же.
