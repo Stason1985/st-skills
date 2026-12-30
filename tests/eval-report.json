@@ -23,7 +23,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.052,
+        "seconds": 0.065,
         "sha_mismatch": false,
         "stderr": "",
         "network": "разрешена по флагу",
@@ -50,7 +50,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 269,
@@ -75,7 +75,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.033,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1092,
@@ -100,7 +100,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.051,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 690,
@@ -125,7 +125,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.051,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
         "network": "генерирует сетевой код, сам не ходит в сеть",
@@ -151,7 +151,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 879,
@@ -176,7 +176,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.03,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 256,
@@ -201,7 +201,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.059,
+        "seconds": 0.043,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 560,
@@ -226,7 +226,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 822,
@@ -251,7 +251,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 622,
@@ -276,7 +276,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 661,
@@ -301,7 +301,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.044,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 455,
@@ -326,7 +326,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.047,
+        "seconds": 0.043,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 211,
@@ -351,7 +351,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.03,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1592,
@@ -376,7 +376,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.038,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 2136,
@@ -401,7 +401,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1079,
@@ -426,7 +426,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.047,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 466,
@@ -451,7 +451,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.049,
+        "seconds": 0.04,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 593,
@@ -476,7 +476,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 827,
@@ -501,7 +501,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.049,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 186,
@@ -526,7 +526,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.046,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1595,
@@ -551,7 +551,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1711,
@@ -576,7 +576,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1179,
@@ -601,7 +601,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.05,
+        "seconds": 0.046,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 261,
@@ -626,7 +626,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.045,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 316,
@@ -651,7 +651,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.044,
+        "seconds": 0.046,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 403,
@@ -701,7 +701,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 448,
@@ -726,7 +726,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.048,
+        "seconds": 0.04,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1224,
@@ -751,7 +751,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.042,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 2193,
@@ -776,7 +776,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.045,
+        "seconds": 0.047,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 325,
@@ -801,7 +801,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.053,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 608,
@@ -826,7 +826,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.039,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 663,
@@ -851,7 +851,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.042,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1151,
@@ -876,7 +876,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.038,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1724,
@@ -901,7 +901,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.03,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 970,
@@ -926,7 +926,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.038,
+        "seconds": 0.032,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 724,
@@ -951,7 +951,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 510,
@@ -976,7 +976,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.033,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 600,
@@ -1026,7 +1026,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.043,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 3195,
@@ -1051,7 +1051,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.045,
+        "seconds": 0.039,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 364,
@@ -1076,7 +1076,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.041,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 784,
@@ -1126,7 +1126,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.048,
+        "seconds": 0.027,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 992,
@@ -1151,7 +1151,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.051,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 439,
@@ -1176,7 +1176,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.059,
+        "seconds": 0.049,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 682,
@@ -1226,7 +1226,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.038,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 179,
@@ -1251,7 +1251,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.506,
+        "seconds": 0.359,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 192,
@@ -1276,7 +1276,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.04,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 321,
@@ -1301,7 +1301,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.038,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 470,
@@ -1326,7 +1326,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.033,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 566,
@@ -1351,7 +1351,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.033,
+        "seconds": 0.039,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1377,
@@ -1376,7 +1376,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 315,
@@ -1401,7 +1401,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.04,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 325,
@@ -1426,7 +1426,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.05,
+        "seconds": 0.041,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 538,
@@ -1451,7 +1451,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.044,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 482,
@@ -1476,7 +1476,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.046,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 221,
@@ -1501,7 +1501,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.042,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 237,
@@ -1576,7 +1576,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.033,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 930,
@@ -1601,7 +1601,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.046,
+        "seconds": 0.038,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1350,
@@ -1626,7 +1626,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.056,
+        "seconds": 0.068,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 356,
@@ -1651,7 +1651,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.361,
+        "seconds": 0.355,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 909,
@@ -1676,7 +1676,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.062,
+        "seconds": 0.067,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1263,
@@ -1701,7 +1701,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1898,
@@ -1776,7 +1776,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.049,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 588,
@@ -1801,7 +1801,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 492,
@@ -1826,7 +1826,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.038,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 399,
@@ -1851,7 +1851,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.044,
+        "seconds": 0.041,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1943,
@@ -1876,7 +1876,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.032,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1517,
@@ -1926,7 +1926,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 823,
@@ -1951,7 +1951,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.043,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 2359,
@@ -1976,7 +1976,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.04,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 520,
@@ -2001,7 +2001,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.044,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 890,
@@ -2026,7 +2026,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.04,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 505,
@@ -2051,7 +2051,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.311,
+        "seconds": 0.314,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 1266,
@@ -2076,7 +2076,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.04,
+        "seconds": 0.043,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 596,
@@ -2101,7 +2101,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.064,
+        "seconds": 0.068,
         "sha_mismatch": false,
         "stderr": "",
         "demo_chars": 183,

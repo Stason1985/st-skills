@@ -11,6 +11,7 @@
 // npx -y @szhmi/st-skills recipe <id> → установить рецепт и его навыки
 // npx -y @szhmi/st-skills recipes    → показать рецепты
 // npx -y @szhmi/st-skills doctor     → диагностика установки
+// npx -y @szhmi/st-skills run <name>  → запустить навык (с отчётом о прогоне при --telemetry)
 // npx -y @szhmi/st-skills add <name> --dry-run → план без установки
 import fs from 'node:fs';
 import path from 'node:path';
@@ -114,11 +115,11 @@ function telemetryId() {
   } catch { return ''; }
 }
 
-function sendTelemetry(event, target) {
+function sendTelemetry(event, target, block) {
   if (!telemetryEnabled()) return;
   const body = JSON.stringify({
     event, target: String(target || ''),
-    block: '', method: 'cli', ref: telemetryId(),
+    block: String(block || ''), method: 'cli', ref: telemetryId(),
     ua: 'st-skills/' + (manifest.version || '') + (process.env.ST_SKILLS_TELEMETRY_ENV === 'internal' ? ' internal' : ''),
   });
   try {
@@ -177,6 +178,67 @@ function verify(targets) {
   }
   console.log(`\nПроверено: ${ok} из ${manifest.skills.length}${bad ? `, отсутствуют: ${bad}` : ''}`);
   return bad === 0;
+}
+
+// Запуск навыка с отчётом о прогоне: код возврата и тип ошибки —
+// только по явному согласию (--telemetry / ST_SKILLS_TELEMETRY=1).
+// Содержимое файлов, пути и ввод пользователя не передаются.
+function errorType(text) {
+  const m = String(text || '').match(/([A-Za-z_][A-Za-z0-9_]*(?:Error|Exception))\b/);
+  return m ? m[1] : 'unknown_error';
+}
+
+function skillDirFor(name) {
+  for (const t of targets) {
+    const d = path.join(t, name);
+    if (fs.existsSync(path.join(d, 'SKILL.md'))) return d;
+  }
+  const b = path.join(bundledDir, name);
+  if (fs.existsSync(path.join(b, 'SKILL.md'))) return b;
+  const r = path.join(here, '..', 'st-skills-repo', 'skills', name);
+  if (fs.existsSync(path.join(r, 'SKILL.md'))) return r;
+  return null;
+}
+
+function scriptOf(dir) {
+  const mf = path.join(dir, 'skill.yaml');
+  let name = null;
+  if (fs.existsSync(mf)) {
+    const m = fs.readFileSync(mf, 'utf8').match(/^script:\s*"?([^"\n]+)"?/m);
+    if (m) name = m[1].trim();
+  }
+  if (!name) {
+    const sdir = path.join(dir, 'scripts');
+    if (fs.existsSync(sdir)) {
+      const files = fs.readdirSync(sdir).filter((f) => f.endsWith('.py') && !f.startsWith('_'));
+      if (files.length) name = files.sort()[0];
+    }
+  }
+  return name ? path.join(dir, 'scripts', name) : null;
+}
+
+async function runSkill(name, rest) {
+  const dir = skillDirFor(name);
+  if (!dir) {
+    console.error(`Навык '${name}' не установлен. Установите: npx -y @szhmi/st-skills add ${name}`);
+    process.exit(1);
+  }
+  const script = scriptOf(dir);
+  if (!script || !fs.existsSync(script)) {
+    console.error(`У навыка '${name}' нет исполняемого скрипта.`);
+    process.exit(1);
+  }
+  console.log(`Запуск: ${name} (${path.basename(script)})\n`);
+  const { spawnSync } = await import('node:child_process');
+  const res = spawnSync('python3', [script, ...rest], { stdio: 'inherit' });
+  const code = res.status === null ? 1 : res.status;
+  if (code === 0) {
+    sendTelemetry('run', name, 'ok');
+  } else {
+    sendTelemetry('run', name, 'exit_' + code);
+    sendTelemetry('error', name, errorType(res.stderr && res.stderr.toString()));
+  }
+  process.exit(code);
 }
 
 const targets = opt('dir') ? [opt('dir')] : defaultTargets();
@@ -262,6 +324,14 @@ if (cmd === 'list') {
   }
   console.log(`Бандл «${b.title}» — ${b.count} навыков, ${b.price_rub} ₽\n${b.summary}\n`);
   install(b.skills, targets);
+} else if (cmd === 'run') {
+  const name = args[1];
+  if (!name) {
+    console.error('Использование: npx -y @szhmi/st-skills run <name> [аргументы навыка]');
+    process.exit(1);
+  }
+  const rest = args.slice(2).filter((a) => a !== '--telemetry');
+  await runSkill(name, rest);
 } else if (cmd === 'doctor') {
   let problems = 0;
   console.log('Проверка установки:\n');
