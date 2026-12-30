@@ -47,6 +47,20 @@ npx -y @szhmi/st-skills add docx-writer
 npx -y skills add Stason1985/st-skills
 ```
 
+### Где ещё можно поставить
+
+| Площадка | Как |
+|---|---|
+| Claude Code | `/plugin marketplace add Stason1985/st-skills`, затем `/plugin install st-skills` |
+| Cursor | `npx -y skills add Stason1985/st-skills` — навыки попадут в `~/.cursor/skills` |
+| Codex CLI / Gemini CLI / OpenCode | `npx -y skills add Stason1985/st-skills` |
+| MCP-агенты | `https://st-skills-mcp.spru.run/mcp/<навык>/mcp` — 83 сервера, HTTP streamable |
+| skills.sh | `npx -y skills add Stason1985/st-skills` — индекс читает тот же формат |
+| npm | `npx -y @szhmi/st-skills` |
+| Любой агент по протоколу Agent Skills | `https://st-skills.ru/.well-known/agent-skills/index.json` |
+
+[![skills.sh](https://skills.sh/b/Stason1985/st-skills)](https://skills.sh/Stason1985/st-skills)
+
 ## Команды
 
 | Команда | Что делает |
@@ -83,12 +97,12 @@ npx -y skills add Stason1985/st-skills
 
 ## Цены
 
-- Навык поштучно — **990 ₽**.
-- Блок (пакет) — фиксированная цена: docs 2490 ₽, video 1490 ₽, lead 2490 ₽, web 2990 ₽, data 2990 ₽, dev 3490 ₽, design 1990 ₽, content 2990 ₽, ops 2490 ₽, market 3490 ₽.
-- Полная коллекция — **4990 ₽** (Полная коллекция: 83 навыков одним установщиком).
-- Тариф для агентских сценариев (MCP) — 4990 ₽.
+- **Free Starter Pack** — **0 ₽**, навсегда, без регистрации: 10 навыков + рецепт «SEO-аудит за 4 шага».
+- **Pro Pack** — **19 900 ₽** разово: 83 навыка, рецепты, eval-отчёты, обновления. Один платёж, без подписки.
+- **Lifetime** — **19 900 ₽** один раз: то же самое, но навсегда.
+- **Team** — **4 900 ₽/мес**: приватный реестр и поддержка. Открывается после того, как появятся внешние MCP-вызовы.
 
-Цены зафиксированы в `packs.json` и `skills.json` пакета.
+Поштучных покупок нет: 83 отдельных платежа убивают конверсию. Скиллы и цены зафиксированы в `catalog.json`, `packs.json` и `skills.json`.
 
 ## Состав навыков
 

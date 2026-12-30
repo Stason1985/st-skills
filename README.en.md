@@ -47,6 +47,20 @@ Via the repository (Claude Code / Codex / Cursor):
 npx -y skills add Stason1985/st-skills
 ```
 
+### Where else you can install it
+
+| Platform | How |
+|---|---|
+| Claude Code | `/plugin marketplace add Stason1985/st-skills`, then `/plugin install st-skills` |
+| Cursor | `npx -y skills add Stason1985/st-skills` — skills land in `~/.cursor/skills` |
+| Codex CLI / Gemini CLI / OpenCode | `npx -y skills add Stason1985/st-skills` |
+| MCP agents | `https://st-skills-mcp.spru.run/mcp/<skill>/mcp` — 83 servers, HTTP streamable |
+| skills.sh | `npx -y skills add Stason1985/st-skills` — the index reads the same format |
+| npm | `npx -y @szhmi/st-skills` |
+| Any Agent Skills protocol client | `https://st-skills.ru/.well-known/agent-skills/index.json` |
+
+[![skills.sh](https://skills.sh/b/Stason1985/st-skills)](https://skills.sh/Stason1985/st-skills)
+
 ## Commands
 
 | Command | What it does |
@@ -83,12 +97,12 @@ Or the whole set in one command via npm: `npx -y @szhmi/st-skills`.
 
 ## Prices
 
-- Single skill — **990 RUB**.
-- Pack — fixed price: docs 2490 RUB, video 1490 RUB, lead 2490 RUB, web 2990 RUB, data 2990 RUB, dev 3490 RUB, design 1990 RUB, content 2990 RUB, ops 2490 RUB.
-- Full collection — **4990 RUB** (Полная коллекция: 82 навыка одним установщиком).
-- Agent/MCP plan — 4990 RUB.
+- **Free Starter Pack** — **0 RUB**, forever, no registration: 10 skills plus the "SEO audit in 4 steps" recipe.
+- **Pro Pack** — **19,900 RUB** one-time: 83 skills, recipes, eval reports, updates. One payment, no subscription.
+- **Lifetime** — **19,900 RUB** once: the same, forever.
+- **Team** — **4,900 RUB/month**: private registry and support. Opens once external MCP calls exist.
 
-Prices are pinned in `packs.json` and `skills.json`.
+No per-skill purchases: 83 separate payments kill conversion. Prices are pinned in `catalog.json`, `packs.json` and `skills.json`.
 
 ## Skill roster
 

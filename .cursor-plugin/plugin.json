@@ -1,0 +1,347 @@
+{
+  "name": "st-skills",
+  "displayName": "S.T. Skills",
+  "version": "0.4.0",
+  "description": "83 детерминированных офлайн-навыка для ИИ-агентов: SEO-аудит, разбор страниц, семантика, контент-аудит, PDF-отчёты, лиды, финансы, данные. Без API-ключей, без сети, eval 84/84.",
+  "author": {
+    "name": "Stas Shakun",
+    "url": "https://github.com/Stason1985"
+  },
+  "homepage": "https://st-skills.ru/",
+  "repository": "https://github.com/Stason1985/st-skills",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "a11y-audit",
+      "path": "skills/a11y-audit"
+    },
+    {
+      "name": "ad-copy-generator",
+      "path": "skills/ad-copy-generator"
+    },
+    {
+      "name": "anomaly-scan",
+      "path": "skills/anomaly-scan"
+    },
+    {
+      "name": "api-client-generator",
+      "path": "skills/api-client-generator"
+    },
+    {
+      "name": "blog-outline-builder",
+      "path": "skills/blog-outline-builder"
+    },
+    {
+      "name": "brand-system",
+      "path": "skills/brand-system"
+    },
+    {
+      "name": "browser-qa-check",
+      "path": "skills/browser-qa-check"
+    },
+    {
+      "name": "budget-check",
+      "path": "skills/budget-check"
+    },
+    {
+      "name": "calendar-plan",
+      "path": "skills/calendar-plan"
+    },
+    {
+      "name": "citation-fact-checker",
+      "path": "skills/citation-fact-checker"
+    },
+    {
+      "name": "code-redundancy-auditor",
+      "path": "skills/code-redundancy-auditor"
+    },
+    {
+      "name": "cohort",
+      "path": "skills/cohort"
+    },
+    {
+      "name": "cold-call-script-writer",
+      "path": "skills/cold-call-script-writer"
+    },
+    {
+      "name": "cold-email-writer",
+      "path": "skills/cold-email-writer"
+    },
+    {
+      "name": "competitor-deep-dive",
+      "path": "skills/competitor-deep-dive"
+    },
+    {
+      "name": "content-audit",
+      "path": "skills/content-audit"
+    },
+    {
+      "name": "correlation-scan",
+      "path": "skills/correlation-scan"
+    },
+    {
+      "name": "data-dictionary",
+      "path": "skills/data-dictionary"
+    },
+    {
+      "name": "decision-log",
+      "path": "skills/decision-log"
+    },
+    {
+      "name": "deliverability",
+      "path": "skills/deliverability"
+    },
+    {
+      "name": "demand-trends",
+      "path": "skills/demand-trends"
+    },
+    {
+      "name": "design-audit",
+      "path": "skills/design-audit"
+    },
+    {
+      "name": "document-extractor",
+      "path": "skills/document-extractor"
+    },
+    {
+      "name": "docx-writer",
+      "path": "skills/docx-writer"
+    },
+    {
+      "name": "expense-categorizer",
+      "path": "skills/expense-categorizer"
+    },
+    {
+      "name": "ffmpeg-recipe",
+      "path": "skills/ffmpeg-recipe"
+    },
+    {
+      "name": "forecast-simple",
+      "path": "skills/forecast-simple"
+    },
+    {
+      "name": "frontend-ui-review",
+      "path": "skills/frontend-ui-review"
+    },
+    {
+      "name": "growth-plan-90d",
+      "path": "skills/growth-plan-90d"
+    },
+    {
+      "name": "i18n-audit",
+      "path": "skills/i18n-audit"
+    },
+    {
+      "name": "invoice-generator",
+      "path": "skills/invoice-generator"
+    },
+    {
+      "name": "json-schema-generator",
+      "path": "skills/json-schema-generator"
+    },
+    {
+      "name": "keyword-research",
+      "path": "skills/keyword-research"
+    },
+    {
+      "name": "landing-composer",
+      "path": "skills/landing-composer"
+    },
+    {
+      "name": "landing-page-anatomy",
+      "path": "skills/landing-page-anatomy"
+    },
+    {
+      "name": "lead-scoring-rubric",
+      "path": "skills/lead-scoring-rubric"
+    },
+    {
+      "name": "llm-model-router",
+      "path": "skills/llm-model-router"
+    },
+    {
+      "name": "log-parser",
+      "path": "skills/log-parser"
+    },
+    {
+      "name": "markdown-toc",
+      "path": "skills/markdown-toc"
+    },
+    {
+      "name": "market-research-report",
+      "path": "skills/market-research-report"
+    },
+    {
+      "name": "mcp-skill-builder",
+      "path": "skills/mcp-skill-builder"
+    },
+    {
+      "name": "meeting-notes-summarizer",
+      "path": "skills/meeting-notes-summarizer"
+    },
+    {
+      "name": "metric-defs",
+      "path": "skills/metric-defs"
+    },
+    {
+      "name": "motion-rules",
+      "path": "skills/motion-rules"
+    },
+    {
+      "name": "newsletter-draft-writer",
+      "path": "skills/newsletter-draft-writer"
+    },
+    {
+      "name": "office-doc-generator",
+      "path": "skills/office-doc-generator"
+    },
+    {
+      "name": "okr-drafting-assistant",
+      "path": "skills/okr-drafting-assistant"
+    },
+    {
+      "name": "palette-from-image",
+      "path": "skills/palette-from-image"
+    },
+    {
+      "name": "pdf-report-builder",
+      "path": "skills/pdf-report-builder"
+    },
+    {
+      "name": "pii-redactor",
+      "path": "skills/pii-redactor"
+    },
+    {
+      "name": "pivot",
+      "path": "skills/pivot"
+    },
+    {
+      "name": "plain-translate",
+      "path": "skills/plain-translate"
+    },
+    {
+      "name": "plan-verification-check",
+      "path": "skills/plan-verification-check"
+    },
+    {
+      "name": "pr-description",
+      "path": "skills/pr-description"
+    },
+    {
+      "name": "price-monitoring-tracker",
+      "path": "skills/price-monitoring-tracker"
+    },
+    {
+      "name": "pricing-page-copywriter",
+      "path": "skills/pricing-page-copywriter"
+    },
+    {
+      "name": "project-map",
+      "path": "skills/project-map"
+    },
+    {
+      "name": "quote-calc",
+      "path": "skills/quote-calc"
+    },
+    {
+      "name": "redirect-map",
+      "path": "skills/redirect-map"
+    },
+    {
+      "name": "robots-txt-generator",
+      "path": "skills/robots-txt-generator"
+    },
+    {
+      "name": "secrets-scan",
+      "path": "skills/secrets-scan"
+    },
+    {
+      "name": "semver-check",
+      "path": "skills/semver-check"
+    },
+    {
+      "name": "seo-audit",
+      "path": "skills/seo-audit"
+    },
+    {
+      "name": "sitemap-xml-generator",
+      "path": "skills/sitemap-xml-generator"
+    },
+    {
+      "name": "spreadsheet-insight-analyzer",
+      "path": "skills/spreadsheet-insight-analyzer"
+    },
+    {
+      "name": "sql-explainer-optimizer",
+      "path": "skills/sql-explainer-optimizer"
+    },
+    {
+      "name": "sql-migration-planner",
+      "path": "skills/sql-migration-planner"
+    },
+    {
+      "name": "storyboard-card-writer",
+      "path": "skills/storyboard-card-writer"
+    },
+    {
+      "name": "style-guide",
+      "path": "skills/style-guide"
+    },
+    {
+      "name": "subtitle-srt",
+      "path": "skills/subtitle-srt"
+    },
+    {
+      "name": "survey-parse",
+      "path": "skills/survey-parse"
+    },
+    {
+      "name": "svg-icon-gen",
+      "path": "skills/svg-icon-gen"
+    },
+    {
+      "name": "tam-sam-som-calculator",
+      "path": "skills/tam-sam-som-calculator"
+    },
+    {
+      "name": "test-case-generator",
+      "path": "skills/test-case-generator"
+    },
+    {
+      "name": "text-summarizer",
+      "path": "skills/text-summarizer"
+    },
+    {
+      "name": "thumbnail-plan",
+      "path": "skills/thumbnail-plan"
+    },
+    {
+      "name": "tone-of-voice-editor",
+      "path": "skills/tone-of-voice-editor"
+    },
+    {
+      "name": "top-n-report",
+      "path": "skills/top-n-report"
+    },
+    {
+      "name": "trust-signal-auditor",
+      "path": "skills/trust-signal-auditor"
+    },
+    {
+      "name": "unit-economics-calculator",
+      "path": "skills/unit-economics-calculator"
+    },
+    {
+      "name": "video-studio",
+      "path": "skills/video-studio"
+    },
+    {
+      "name": "web-performance-auditor",
+      "path": "skills/web-performance-auditor"
+    },
+    {
+      "name": "xlsx-formulas",
+      "path": "skills/xlsx-formulas"
+    }
+  ]
+}
