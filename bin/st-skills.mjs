@@ -1,0 +1,147 @@
+#!/usr/bin/env node
+// st-skills — установка навыков S.T. одной командой.
+// npx -y @szhmi/st-skills            → установить все навыки
+// npx -y @szhmi/st-skills list       → показать каталог
+// npx -y @szhmi/st-skills packs      → показать блоки (пакеты)
+// npx -y @szhmi/st-skills pack <id>  → установить один блок
+// npx -y @szhmi/st-skills add <name> → установить один навык
+// npx -y @szhmi/st-skills verify     → проверить установку
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const pkgRootDir = path.join(here, '..');
+const manifest = JSON.parse(fs.readFileSync(path.join(pkgRootDir, 'skills.json'), 'utf8'));
+const packsManifest = JSON.parse(fs.readFileSync(path.join(pkgRootDir, 'packs.json'), 'utf8'));
+const bundledDir = path.join(pkgRootDir, 'skills');
+const req = createRequire(import.meta.url);
+
+function npmPkgRoot(pkg) {
+  try {
+    return path.dirname(req.resolve(pkg + '/package.json'));
+  } catch {}
+  try {
+    let dir = path.dirname(req.resolve(pkg));
+    while (dir !== path.dirname(dir)) {
+      const pj = path.join(dir, 'package.json');
+      if (fs.existsSync(pj) && JSON.parse(fs.readFileSync(pj, 'utf8')).name === pkg) return dir;
+      dir = path.dirname(dir);
+    }
+  } catch {}
+  return null;
+}
+
+// Источник навыка: npm-пакет навыка, иначе встроенная копия в этом пакете.
+function skillSource(s) {
+  const root = npmPkgRoot(s.npm);
+  if (root) {
+    const dir = path.join(root, 'skills', s.name);
+    if (fs.existsSync(path.join(dir, 'SKILL.md'))) return { dir, from: s.npm };
+  }
+  const bundled = path.join(bundledDir, s.name);
+  if (fs.existsSync(path.join(bundled, 'SKILL.md'))) return { dir: bundled, from: 'в составе @szhmi/st-skills' };
+  return null;
+}
+
+function defaultTargets() {
+  const home = os.homedir();
+  const t = [path.join(home, '.agents', 'skills')];
+  const claude = path.join(home, '.claude', 'skills');
+  if (fs.existsSync(path.join(home, '.claude'))) t.push(claude);
+  return t;
+}
+
+function copyDir(src, dst) {
+  fs.mkdirSync(dst, { recursive: true });
+  for (const e of fs.readdirSync(src, { withFileTypes: true })) {
+    const s = path.join(src, e.name), d = path.join(dst, e.name);
+    if (e.isDirectory()) copyDir(s, d);
+    else fs.copyFileSync(s, d);
+  }
+}
+
+const args = process.argv.slice(2);
+const cmd = args[0] && !args[0].startsWith('-') ? args[0] : 'install';
+const opt = (n, d) => {
+  const i = args.indexOf('--' + n);
+  return i >= 0 && args[i + 1] ? args[i + 1] : d;
+};
+
+function install(names, targets) {
+  let ok = 0, fail = 0;
+  const wanted = names.length ? names : manifest.skills.map((s) => s.name);
+  for (const s of manifest.skills) {
+    if (!wanted.includes(s.name)) continue;
+    const src = skillSource(s);
+    if (!src) { console.log(`  ✗ ${s.name}: источник не найден (npm ${s.npm})`); fail++; continue; }
+    for (const t of targets) {
+      const dst = path.join(t, s.name);
+      fs.rmSync(dst, { recursive: true, force: true });
+      copyDir(src.dir, dst);
+    }
+    console.log(`  ✓ ${s.name}  (${src.from})`);
+    ok++;
+  }
+  console.log(`\nУстановлено навыков: ${ok}${fail ? `, с ошибками: ${fail}` : ''}`);
+  console.log('Каталоги: ' + targets.join(', '));
+  console.log('Проверка: npx -y @szhmi/st-skills verify');
+  return ok;
+}
+
+function verify(targets) {
+  let ok = 0, bad = 0;
+  for (const s of manifest.skills) {
+    const found = targets.filter((t) => fs.existsSync(path.join(t, s.name, 'SKILL.md')));
+    if (found.length) { console.log(`  ✓ ${s.name}`); ok++; }
+    else { console.log(`  ✗ ${s.name} — не установлен`); bad++; }
+  }
+  console.log(`\nПроверено: ${ok} из ${manifest.skills.length}${bad ? `, отсутствуют: ${bad}` : ''}`);
+  return bad === 0;
+}
+
+const targets = opt('dir') ? [opt('dir')] : defaultTargets();
+const byName = new Map(manifest.skills.map((s) => [s.name, s]));
+
+if (cmd === 'list') {
+  console.log(`S.T. skills — ${manifest.skills.length} навыков:\n`);
+  for (const s of manifest.skills) {
+    const price = s.priceRub ? `${s.priceRub} ₽` : '';
+    console.log(`  ${s.name.padEnd(20)} ${String(s.block || '').padEnd(9)} npm: ${String(s.npm).padEnd(30)} ${price}`);
+  }
+  console.log('\nУстановка всех: npx -y @szhmi/st-skills');
+  console.log('Блоки: npx -y @szhmi/st-skills packs');
+} else if (cmd === 'verify') {
+  process.exit(verify(targets) ? 0 : 1);
+} else if (cmd === 'packs') {
+  const total = packsManifest.packs.reduce((a, b) => a + b.count, 0);
+  console.log(`S.T. skill-пакеты — ${packsManifest.packs.length} блоков, ${total} навыков в блоках:\n`);
+  for (const pk of packsManifest.packs) {
+    const price = pk.priceRub ? `  ${pk.priceRub} ₽` : '';
+    console.log(`  ${pk.id.padEnd(8)} ${String(pk.count).padStart(2)} навыков  ${pk.title}${price}`);
+    console.log(`           ${pk.what} — для: ${pk.who}`);
+    if (pk.planned && pk.planned.length) console.log(`           в подготовке: ${pk.planned.join(', ')}`);
+  }
+  const pr = packsManifest.pricing || {};
+  if (pr.fullCollection) console.log(`\nПолная коллекция: ${pr.fullCollection} ₽ — ${pr.fullCollectionNote || ''}`);
+  console.log('Установка блока: npx -y @szhmi/st-skills pack <id>');
+  console.log('Установка всего: npx -y @szhmi/st-skills');
+} else if (cmd === 'pack') {
+  const id = args[1];
+  const pk = packsManifest.packs.find((x) => x.id === id);
+  if (!pk) {
+    console.error(`Пакет '${id}' не найден. Доступные: ${packsManifest.packs.map((x) => x.id).join(', ')}`);
+    process.exit(1);
+  }
+  console.log(`Пакет «${pk.title}» — ${pk.count} навыков${pk.priceRub ? `, ${pk.priceRub} ₽` : ''}\n`);
+  install(pk.skills.map((x) => x.name), targets);
+} else if (cmd === 'add') {
+  const names = args.slice(1).filter((a) => !a.startsWith('--'));
+  const unknown = names.filter((n) => !byName.has(n));
+  if (unknown.length) console.error('Неизвестные навыки: ' + unknown.join(', '));
+  install(names.filter((n) => byName.has(n)), targets);
+} else {
+  install([], targets);
+}

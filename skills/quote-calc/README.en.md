@@ -1,0 +1,41 @@
+# Quote Calc — quote from price list
+
+Calculates a commercial offer from a price list: finds the price of each line, multiplies by quantity, applies a percentage discount, adds VAT and builds a Markdown proposal. The order can be a JSON file or text like 'code: quantity'. Use for quick quote calculations. Works offline.
+
+## Features
+
+- Читает прайс и заказ из JSON, заказ принимается и текстом «код: количество»
+- Считает суммы по позициям, общую сумму, скидку в процентах и НДС
+- Отмечает позиции, которых нет в прайсе, и не добавляет их в итог
+- Печатает таблицу позиций и сохраняет Markdown-предложение
+- Код выхода 2, если часть позиций не найдена в прайсе
+
+## Install
+
+Copy the skill folder and run the script:
+
+```bash
+python3 scripts/quote_calc.py --demo
+```
+
+See `INSTALL.md` for details.
+
+## Usage
+
+```bash
+python3 scripts/quote_calc.py --price-list price.json --items items.json
+```
+```bash
+python3 scripts/quote_calc.py --price-list price.json --items items.json --discount 10 --vat 20
+```
+```bash
+python3 scripts/quote_calc.py --demo
+```
+
+## Exit codes
+
+0 — успех; 2 — есть позиции без цены; 1 — ошибка ввода
+
+## License
+
+MIT. See `LICENSE`.

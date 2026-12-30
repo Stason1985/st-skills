@@ -1,0 +1,444 @@
+{
+  "version": "1.1",
+  "packs": [
+    {
+      "id": "docs",
+      "title": "Документы и отчёты",
+      "what": "Бухгалтерия, документы, сметы, отчёты",
+      "who": "Бухгалтер, экономист, юрист по договорам",
+      "packNpm": "@szhmi/pack-docs",
+      "count": 11,
+      "priceRub": 2490,
+      "perSkillRub": 178,
+      "skills": [
+        {
+          "name": "budget-check"
+        },
+        {
+          "name": "doc-extract"
+        },
+        {
+          "name": "docx-writer"
+        },
+        {
+          "name": "expense-categorize"
+        },
+        {
+          "name": "invoice-gen"
+        },
+        {
+          "name": "office-docs"
+        },
+        {
+          "name": "pdf-report"
+        },
+        {
+          "name": "quote-calc"
+        },
+        {
+          "name": "spreadsheet-insights"
+        },
+        {
+          "name": "unit-economics"
+        },
+        {
+          "name": "xlsx-formulas"
+        }
+      ],
+      "planned": [
+        "csv-cleaner",
+        "pdf-table-extract",
+        "pptx-builder"
+      ],
+      "perSkillRubSingle": 990,
+      "saveRub": 11370
+    },
+    {
+      "id": "video",
+      "title": "Видео и визуал",
+      "what": "Ролики, сторис, превью, монтаж",
+      "who": "SMM, видеограф, рилс-мейкер",
+      "packNpm": "@szhmi/pack-video",
+      "count": 7,
+      "priceRub": 1490,
+      "perSkillRub": 213,
+      "skills": [
+        {
+          "name": "ffmpeg-recipe"
+        },
+        {
+          "name": "palette-from-image"
+        },
+        {
+          "name": "storyboard-cards"
+        },
+        {
+          "name": "subtitle-srt"
+        },
+        {
+          "name": "svg-icon-gen"
+        },
+        {
+          "name": "thumbnail-plan"
+        },
+        {
+          "name": "video-studio"
+        }
+      ],
+      "planned": [],
+      "perSkillRubSingle": 990,
+      "saveRub": 5440
+    },
+    {
+      "id": "lead",
+      "title": "Лиды и продажи",
+      "what": "Продажи по лидам, скрипты, воронка",
+      "who": "Агент, менеджер по продажам, риелтор",
+      "packNpm": "@szhmi/pack-lead",
+      "count": 6,
+      "priceRub": 2490,
+      "perSkillRub": 249,
+      "skills": [
+        {
+          "name": "ad-copy"
+        },
+        {
+          "name": "cold-call-script"
+        },
+        {
+          "name": "cold-email"
+        },
+        {
+          "name": "lead-qualifier"
+        },
+        {
+          "name": "lead-score"
+        },
+        {
+          "name": "pricing-copy"
+        }
+      ],
+      "planned": [
+        "ab-test-plan",
+        "case-study-gen",
+        "email-sequence",
+        "landing-copy"
+      ],
+      "perSkillRubSingle": 990,
+      "saveRub": 7410
+    },
+    {
+      "id": "web",
+      "title": "Сайт и SEO",
+      "what": "Лендинги, SEO, техническое здоровье сайта",
+      "who": "Фрилансер-веб, SEO-специалист, маркетолог",
+      "packNpm": "@szhmi/pack-web",
+      "count": 9,
+      "priceRub": 2990,
+      "perSkillRub": 230,
+      "skills": [
+        {
+          "name": "browser-check"
+        },
+        {
+          "name": "deliverability"
+        },
+        {
+          "name": "keyword-density"
+        },
+        {
+          "name": "landing-composer"
+        },
+        {
+          "name": "page-anatomy"
+        },
+        {
+          "name": "page-speed-checklist"
+        },
+        {
+          "name": "redirect-map"
+        },
+        {
+          "name": "robots-gen"
+        },
+        {
+          "name": "sitemap-gen"
+        }
+      ],
+      "planned": [
+        "link-checker",
+        "og-spec",
+        "schema-org-gen",
+        "seo-meta-gen",
+        "serp-snippet"
+      ],
+      "perSkillRubSingle": 990,
+      "saveRub": 9880
+    },
+    {
+      "id": "data",
+      "title": "Данные и аналитика",
+      "what": "Отчёты по цифрам, прогнозы, метрики",
+      "who": "Аналитик, продакт, бухгалтер",
+      "packNpm": "@szhmi/pack-data",
+      "count": 12,
+      "priceRub": 2990,
+      "perSkillRub": 249,
+      "skills": [
+        {
+          "name": "anomaly-scan"
+        },
+        {
+          "name": "cohort-lite"
+        },
+        {
+          "name": "correlation-scan"
+        },
+        {
+          "name": "data-dictionary"
+        },
+        {
+          "name": "forecast-simple"
+        },
+        {
+          "name": "log-parser"
+        },
+        {
+          "name": "metric-defs"
+        },
+        {
+          "name": "pivot-lite"
+        },
+        {
+          "name": "price-tracker"
+        },
+        {
+          "name": "spreadsheet-insights"
+        },
+        {
+          "name": "survey-parse"
+        },
+        {
+          "name": "top-n-report"
+        }
+      ],
+      "planned": [],
+      "perSkillRubSingle": 990,
+      "saveRub": 8890
+    },
+    {
+      "id": "dev",
+      "title": "Разработка и код",
+      "what": "Ревью, безопасность, сборка MCP-инструментов",
+      "who": "Разработчик, DevOps, ИИ-инженер",
+      "packNpm": "@szhmi/pack-dev",
+      "count": 15,
+      "priceRub": 3490,
+      "perSkillRub": 159,
+      "skills": [
+        {
+          "name": "api-client-gen"
+        },
+        {
+          "name": "browser-check"
+        },
+        {
+          "name": "deliverability"
+        },
+        {
+          "name": "json-schema-gen"
+        },
+        {
+          "name": "minimal-code"
+        },
+        {
+          "name": "model-router"
+        },
+        {
+          "name": "pii-redactor"
+        },
+        {
+          "name": "plan-verify"
+        },
+        {
+          "name": "pr-description"
+        },
+        {
+          "name": "project-map"
+        },
+        {
+          "name": "secrets-scan"
+        },
+        {
+          "name": "semver-check"
+        },
+        {
+          "name": "skill-mcp-builder"
+        },
+        {
+          "name": "sql-assistant"
+        },
+        {
+          "name": "trust-check"
+        }
+      ],
+      "planned": [
+        "changelog-gen",
+        "code-review-lite",
+        "dependency-license",
+        "dockerfile-lint",
+        "env-lint",
+        "markdown-lint",
+        "regex-tester"
+      ],
+      "perSkillRubSingle": 990,
+      "saveRub": 18290
+    },
+    {
+      "id": "design",
+      "title": "Дизайн и бренд",
+      "what": "Токены, UI, движение, фирменный стиль",
+      "who": "Дизайнер, моушн-дизайнер, бренд-менеджер",
+      "packNpm": "@szhmi/pack-design",
+      "count": 4,
+      "priceRub": 1990,
+      "perSkillRub": 398,
+      "skills": [
+        {
+          "name": "brand-system"
+        },
+        {
+          "name": "design-audit"
+        },
+        {
+          "name": "frontend-ui"
+        },
+        {
+          "name": "motion-rules"
+        }
+      ],
+      "planned": [],
+      "perSkillRubSingle": 990,
+      "saveRub": 2960
+    },
+    {
+      "id": "content",
+      "title": "Контент и текст",
+      "what": "Тексты без «ИИ-примет», фактчекинг, посты",
+      "who": "Копирайтер, редактор, SMM",
+      "packNpm": "@szhmi/pack-content",
+      "count": 15,
+      "priceRub": 2990,
+      "perSkillRub": 187,
+      "skills": [
+        {
+          "name": "blog-outline"
+        },
+        {
+          "name": "cold-email"
+        },
+        {
+          "name": "fact-check-lite"
+        },
+        {
+          "name": "glossary"
+        },
+        {
+          "name": "interview-notes"
+        },
+        {
+          "name": "meeting-notes"
+        },
+        {
+          "name": "newsletter-draft"
+        },
+        {
+          "name": "plain-translate"
+        },
+        {
+          "name": "quote-card"
+        },
+        {
+          "name": "readability"
+        },
+        {
+          "name": "research-brief"
+        },
+        {
+          "name": "style-guide"
+        },
+        {
+          "name": "summarize"
+        },
+        {
+          "name": "text-humanizer"
+        },
+        {
+          "name": "tone-editor"
+        }
+      ],
+      "planned": [
+        "social-post-gen"
+      ],
+      "perSkillRubSingle": 990,
+      "saveRub": 12850
+    },
+    {
+      "id": "ops",
+      "title": "Операционка и процессы",
+      "what": "Протоколы, планы, рабочие процессы",
+      "who": "Руководитель, продюсер, операционщик",
+      "packNpm": "@szhmi/pack-ops",
+      "count": 12,
+      "priceRub": 2490,
+      "perSkillRub": 208,
+      "skills": [
+        {
+          "name": "decision-log"
+        },
+        {
+          "name": "doc-extract"
+        },
+        {
+          "name": "markdown-toc"
+        },
+        {
+          "name": "meeting-agenda"
+        },
+        {
+          "name": "minimal-code"
+        },
+        {
+          "name": "model-router"
+        },
+        {
+          "name": "office-docs"
+        },
+        {
+          "name": "okr-draft"
+        },
+        {
+          "name": "plan-verify"
+        },
+        {
+          "name": "project-map"
+        },
+        {
+          "name": "prompt-template"
+        },
+        {
+          "name": "trust-check"
+        }
+      ],
+      "planned": [],
+      "perSkillRubSingle": 990,
+      "saveRub": 9390
+    }
+  ],
+  "pricing": {
+    "note": "Пакет — фиксированная цена за блок; навык внутри поштучно стоит 990 ₽.",
+    "fullCollection": 4990,
+    "fullCollectionNote": "Полная коллекция: 100 навыков одним установщиком",
+    "agentPlan": 4990
+  }
+}

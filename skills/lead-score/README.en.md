@@ -1,0 +1,41 @@
+# Lead Score — lead prioritisation
+
+Scores and ranks leads by transparent rules: budget mentioned, concrete interest in a property, contact details, completeness of the request, recency and source. Computes a score, gives a level (hot, warm, cold) and shows why points were given. Use to start with the most important leads. Works offline.
+
+## Features
+
+- Шесть правил начисления с весами: бюджет, объект, контакт, полнота, свежесть, источник
+- Определяет уровень лида: горячий от 70, тёплый от 40
+- Ранжирует лидов по убыванию балла
+- Показывает разбор: за какое правило сколько баллов начислено
+- Код выхода 2, если есть горячие лиды, которыми надо заняться
+
+## Install
+
+Copy the skill folder and run the script:
+
+```bash
+python3 scripts/lead_score.py --demo
+```
+
+See `INSTALL.md` for details.
+
+## Usage
+
+```bash
+python3 scripts/lead_score.py --leads leads.json
+```
+```bash
+python3 scripts/lead_score.py --leads leads.json --out priority.md
+```
+```bash
+python3 scripts/lead_score.py --demo
+```
+
+## Exit codes
+
+0 — успех; 2 — есть горячие лиды; 1 — ошибка ввода
+
+## License
+
+MIT. See `LICENSE`.

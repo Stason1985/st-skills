@@ -1,0 +1,52 @@
+---
+name: ffmpeg-recipe
+description: Собирает готовые команды ffmpeg под типовые задачи: масштаб, обрезка, склейка, звук, обложка, водяной знак, субтитры, web-ролик и GIF. Используй в блоке «Видео и монтаж», когда нужно выполнить задачу «команды ffmpeg» на локальных файлах.
+license: MIT
+---
+
+# Команды ffmpeg
+
+## Когда применять
+
+- задача из блока «Видео и монтаж»: команды ffmpeg;
+- вход — локальный файл, сеть и API-ключи не нужны;
+- нужно понятное объяснение и код выхода, а не «магия» без отчёта.
+
+## Как использовать
+
+```bash
+python3 scripts/ffmpeg_recipe.py --task scale --input in.mp4 --output out.mp4 --width 1080
+```
+```bash
+python3 scripts/ffmpeg_recipe.py --task web --input in.mp4 --output out.mp4
+```
+```bash
+python3 scripts/ffmpeg_recipe.py --task subtitles --input in.mp4 --srt subs.srt --output out.mp4
+```
+
+```bash
+python3 scripts/ffmpeg_recipe.py --demo
+```
+
+```bash
+python3 scripts/ffmpeg_recipe.py --self-test
+```
+
+## Что делает
+
+- задачи: scale, crop, concat, audio, thumbnail, watermark, subtitles, web, gif, reels, trim
+- экранирование путей и аргументов
+- готовый JSON с командой и параметрами
+- вывод команды в stdout или запись в файл
+
+## Код выхода
+
+- `0` — успех, результат выведен;
+- `1` — ошибка ввода (нет файла, неверные параметры);
+- `2` — найдены проблемы в данных или входе (код выхода зависит от навыка).
+
+## Ограничения
+
+- Команда только собирается, ffmpeg не запускается.
+- Нужно знать параметры исходника: кодек, разрешение, частоту кадров.
+- Опции подбираются под типовые случаи, а не под любой исходник.

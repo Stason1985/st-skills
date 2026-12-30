@@ -1,83 +1,180 @@
-# ST Skills — все 26 навыков одной командой
+# ST Skills — 80 AI-навыков одной командой
 
-Коллекция из 26 русскоязычных AI-скилла для агентов (Claude Code, Codex, Cursor, Copilot, Windsurf).
-Каждый скилл — папка с `SKILL.md`, локальный CLI и опциональный MCP-эндпоинт. Всё работает офлайн.
+Русскоязычные навыки для ИИ-агентов: готовый `SKILL.md` + рабочие офлайн-скрипты на Python 3.12.
+Без API-ключей, без секретов, без платных внешних сервисов.
+
+## Что внутри
+
+**80 навыков** в девяти блоках:
+
+| Блок | Навыков | Цена | Для кого |
+|---|---|---|---|
+| **Документы и отчёты** (`docs`) | 11 | 2490 ₽ | Бухгалтер, экономист, юрист по договорам |
+| **Видео и визуал** (`video`) | 7 | 1490 ₽ | SMM, видеограф, рилс-мейкер |
+| **Лиды и продажи** (`lead`) | 6 | 2490 ₽ | Агент, менеджер по продажам, риелтор |
+| **Сайт и SEO** (`web`) | 9 | 2990 ₽ | Фрилансер-веб, SEO-специалист, маркетолог |
+| **Данные и аналитика** (`data`) | 12 | 2990 ₽ | Аналитик, продакт, бухгалтер |
+| **Разработка и код** (`dev`) | 15 | 3490 ₽ | Разработчик, DevOps, ИИ-инженер |
+| **Дизайн и бренд** (`design`) | 4 | 1990 ₽ | Дизайнер, моушн-дизайнер, бренд-менеджер |
+| **Контент и текст** (`content`) | 15 | 2990 ₽ | Копирайтер, редактор, SMM |
+| **Операционка и процессы** (`ops`) | 12 | 2490 ₽ | Руководитель, продюсер, операционщик |
+
+Полный состав — таблица ниже и в `skills.json`.
 
 ## Установка
 
-Одна команда — ставит все 26 навыков в `~/.agents/skills` (и в `~/.claude/skills`, если папка есть):
+Все навыки сразу:
 
 ```bash
 npx -y @szhmi/st-skills
 ```
 
-Через GitHub (тот же набор, без npm):
+Один блок (например, документы):
+
+```bash
+npx -y @szhmi/st-skills pack docs
+```
+
+Один навык:
+
+```bash
+npx -y @szhmi/st-skills add docx-writer
+```
+
+Через репозиторий (для Claude Code / Codex / Cursor):
 
 ```bash
 npx -y skills add Stason1985/st-skills
 ```
 
-Через npm-пакеты по одному:
+## Команды
 
-```bash
-npm i meeting-notes-spru sql-assistant-spru @szhmi/page-anatomy-spru ...
+| Команда | Что делает |
+|---|---|
+| `npx -y @szhmi/st-skills` | установить все 80 навыков |
+| `npx -y @szhmi/st-skills list` | каталог навыков с блоками и ценами |
+| `npx -y @szhmi/st-skills packs` | девять блоков с составом и ценами |
+| `npx -y @szhmi/st-skills pack <id>` | установить блок (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`) |
+| `npx -y @szhmi/st-skills add <name>` | установить один навык |
+| `npx -y @szhmi/st-skills verify` | проверить, что навыки установлены |
+
+Куда ставится: `~/.agents/skills/` и `~/.claude/skills/` (если каталог `~/.claude` есть).
+Другой путь: `npx -y @szhmi/st-skills --dir ./skills`.
+
+## Структура репозитория
+
+```
+skills/<slug>/SKILL.md      — инструкция навыка
+skills/<slug>/SKILL.en.md   — английская версия
+skills/<slug>/scripts/      — рабочие офлайн-скрипты (Python 3.12)
+skills/<slug>/examples/     — примеры и демо
+skills.json                 — манифест навыков (80)
+packs.json                  — девять блоков и цены
+bin/st-skills.mjs           — установщик (тот же, что в npm-пакете)
 ```
 
-Проверка установки:
+Установка из репозитория:
 
 ```bash
-npx -y @szhmi/st-skills verify
+npx -y skills add Stason1985/st-skills
 ```
 
-## Все 26 навыков
+Или весь набор одной командой через npm: `npx -y @szhmi/st-skills`.
 
-| Скилл | npm | GitHub | MCP-эндпоинт |
-| --- | --- | --- | --- |
-| meeting-notes | meeting-notes-spru | Stason1985/meeting-notes | https://spru-skills-mcp.spru.run/mcp/meeting-notes/mcp |
-| sql-assistant | sql-assistant-spru | Stason1985/sql-assistant-spru | https://spru-skills-mcp.spru.run/mcp/sql-assistant/mcp |
-| cold-email | cold-email-spru | Stason1985/cold-email-spru | https://spru-skills-mcp.spru.run/mcp/cold-email/mcp |
-| video-studio | video-studio-spru | Stason1985/video-studio-spru | https://spru-skills-mcp.spru.run/mcp/video-studio/mcp |
-| design-audit | design-audit-spru | Stason1985/design-audit | https://spru-skills-mcp.spru.run/mcp/design-audit/mcp |
-| landing-composer | landing-composer-spru | Stason1985/landing-composer | https://spru-skills-mcp.spru.run/mcp/landing-composer/mcp |
-| motion-rules | motion-rules-spru | Stason1985/motion-rules | https://spru-skills-mcp.spru.run/mcp/motion-rules/mcp |
-| brand-system | brand-system-spru | Stason1985/brand-system | https://spru-skills-mcp.spru.run/mcp/brand-system/mcp |
-| page-anatomy | @szhmi/page-anatomy-spru | Stason1985/page-anatomy | https://spru-skills-mcp.spru.run/mcp/page-anatomy/mcp |
-| doc-extract | @szhmi/doc-extract-spru | Stason1985/doc-extract | https://spru-skills-mcp.spru.run/mcp/doc-extract/mcp |
-| pdf-report | @szhmi/pdf-report-spru | Stason1985/pdf-report | https://spru-skills-mcp.spru.run/mcp/pdf-report/mcp |
-| spreadsheet-insights | @szhmi/spreadsheet-insights-spru | Stason1985/spreadsheet-insights | https://spru-skills-mcp.spru.run/mcp/spreadsheet-insights/mcp |
-| lead-qualifier | @szhmi/lead-qualifier-spru | Stason1985/lead-qualifier | https://spru-skills-mcp.spru.run/mcp/lead-qualifier/mcp |
-| research-brief | @szhmi/research-brief-spru | Stason1985/research-brief | https://spru-skills-mcp.spru.run/mcp/research-brief/mcp |
-| price-tracker | @szhmi/price-tracker-spru | Stason1985/price-tracker | https://spru-skills-mcp.spru.run/mcp/price-tracker/mcp |
-| trust-check | @szhmi/trust-check-spru | Stason1985/trust-check | https://spru-skills-mcp.spru.run/mcp/trust-check/mcp |
-| text-humanizer | @szhmi/text-humanizer-spru | Stason1985/text-humanizer | https://spru-skills-mcp.spru.run/mcp/text-humanizer/mcp |
-| model-router | @szhmi/model-router-spru | Stason1985/model-router | https://spru-skills-mcp.spru.run/mcp/model-router/mcp |
-| project-map | @szhmi/project-map-spru | Stason1985/project-map | https://spru-skills-mcp.spru.run/mcp/project-map/mcp |
-| minimal-code | @szhmi/minimal-code-spru | https://github.com/Stason1985/minimal-code | https://spru-skills-mcp.spru.run/mcp/minimal-code/mcp |
-| plan-verify | @szhmi/plan-verify-spru | https://github.com/Stason1985/plan-verify | https://spru-skills-mcp.spru.run/mcp/plan-verify/mcp |
-| office-docs | @szhmi/office-docs-spru | Stason1985/office-docs | https://spru-skills-mcp.spru.run/mcp/office-docs/mcp |
-| frontend-ui | @szhmi/frontend-ui-spru | Stason1985/frontend-ui | https://spru-skills-mcp.spru.run/mcp/frontend-ui/mcp |
-| browser-check | @szhmi/browser-check-spru | Stason1985/browser-check | https://spru-skills-mcp.spru.run/mcp/browser-check/mcp |
-| skill-mcp-builder | @szhmi/skill-mcp-builder-spru | Stason1985/skill-mcp-builder | https://spru-skills-mcp.spru.run/mcp/skill-mcp-builder/mcp |
-| deliverability | @szhmi/deliverability-spru | Stason1985/deliverability | https://spru-skills-mcp.spru.run/mcp/deliverability/mcp |
+## Цены
 
-MCP-сервер со всеми эндпоинтами: https://spru-skills-mcp.spru.run/
-Каталог для агентов: https://spru-skills-mcp.spru.run/.well-known/ai-catalog.json
-Описание сервера: https://spru-skills-mcp.spru.run/server.json
-Лендинг линейки: https://st-skills.ru/
+- Навык поштучно — **990 ₽**.
+- Блок (пакет) — фиксированная цена: docs 2490 ₽, video 1490 ₽, lead 2490 ₽, web 2990 ₽, data 2990 ₽, dev 3490 ₽, design 1990 ₽, content 2990 ₽, ops 2490 ₽.
+- Полная коллекция — **4990 ₽** (Полная коллекция: 100 навыков одним установщиком).
+- Тариф для агентских сценариев (MCP) — 4990 ₽.
 
-## Демо-ролики (по 8 секунд)
+Цены зафиксированы в `packs.json` и `skills.json` пакета.
 
-| Ролик | Файл |
-| --- | --- |
-| Prompt Compressor | [prompt-compressor-demo.mp4](demos/prompt-compressor-demo.mp4) |
-| SQL Assistant | [sql-assistant-demo.mp4](demos/sql-assistant-demo.mp4) |
-| Video Studio | [video-studio-demo.mp4](demos/video-studio-demo.mp4) |
-| Brand System | [brand-system-demo.mp4](demos/brand-system-demo.mp4) |
-| Meeting Notes | [meeting-notes-demo.mp4](demos/meeting-notes-demo.mp4) |
+## Состав навыков
 
-Полные ролики — 22 шт. по 24 секунды — по запросу.
+| Навык | Блок | npm-пакет | Цена |
+|---|---|---|---|
+| `blog-outline` | content | `@szhmi/blog-outline-spru` | 990 ₽ |
+| `cold-email` | content | `cold-email-spru` | 990 ₽ |
+| `fact-check-lite` | content | `@szhmi/fact-check-lite-spru` | 990 ₽ |
+| `glossary` | content | `@szhmi/glossary-spru` | 0 ₽ |
+| `interview-notes` | content | `@szhmi/interview-notes-spru` | 990 ₽ |
+| `meeting-notes` | content | `meeting-notes-spru` | 990 ₽ |
+| `newsletter-draft` | content | `@szhmi/newsletter-draft-spru` | 990 ₽ |
+| `plain-translate` | content | `@szhmi/plain-translate-spru` | 990 ₽ |
+| `quote-card` | content | `@szhmi/quote-card-spru` | 990 ₽ |
+| `readability` | content | `@szhmi/readability-spru` | 990 ₽ |
+| `research-brief` | content | `@szhmi/research-brief-spru` | 990 ₽ |
+| `style-guide` | content | `@szhmi/style-guide-spru` | 990 ₽ |
+| `summarize` | content | `@szhmi/summarize-spru` | 0 ₽ |
+| `text-humanizer` | content | `@szhmi/text-humanizer-spru` | 990 ₽ |
+| `tone-editor` | content | `@szhmi/tone-editor-spru` | 990 ₽ |
+| `anomaly-scan` | data | `@szhmi/anomaly-scan-spru` | 990 ₽ |
+| `budget-check` | data | `@szhmi/budget-check-spru` | 990 ₽ |
+| `cohort-lite` | data | `@szhmi/cohort-lite-spru` | 990 ₽ |
+| `correlation-scan` | data | `@szhmi/correlation-scan-spru` | 990 ₽ |
+| `data-dictionary` | data | `@szhmi/data-dictionary-spru` | 990 ₽ |
+| `expense-categorize` | data | `@szhmi/expense-categorize-spru` | 990 ₽ |
+| `forecast-simple` | data | `@szhmi/forecast-simple-spru` | 1490 ₽ |
+| `log-parser` | data | `@szhmi/log-parser-spru` | 1490 ₽ |
+| `metric-defs` | data | `@szhmi/metric-defs-spru` | 0 ₽ |
+| `pivot-lite` | data | `@szhmi/pivot-lite-spru` | 990 ₽ |
+| `price-tracker` | data | `@szhmi/price-tracker-spru` | 990 ₽ |
+| `spreadsheet-insights` | data | `@szhmi/spreadsheet-insights-spru` | 990 ₽ |
+| `survey-parse` | data | `@szhmi/survey-parse-spru` | 990 ₽ |
+| `top-n-report` | data | `@szhmi/top-n-report-spru` | 990 ₽ |
+| `brand-system` | design | `brand-system-spru` | 990 ₽ |
+| `design-audit` | design | `design-audit-spru` | 990 ₽ |
+| `frontend-ui` | design | `@szhmi/frontend-ui-spru` | 990 ₽ |
+| `motion-rules` | design | `motion-rules-spru` | 990 ₽ |
+| `palette-from-image` | design | `@szhmi/palette-from-image-spru` | 990 ₽ |
+| `svg-icon-gen` | design | `@szhmi/svg-icon-gen-spru` | 990 ₽ |
+| `api-client-gen` | dev | `@szhmi/api-client-gen-spru` | 1490 ₽ |
+| `browser-check` | dev | `@szhmi/browser-check-spru` | 990 ₽ |
+| `deliverability` | dev | `@szhmi/deliverability-spru` | 990 ₽ |
+| `json-schema-gen` | dev | `@szhmi/json-schema-gen-spru` | 990 ₽ |
+| `minimal-code` | dev | `@szhmi/minimal-code-spru` | 990 ₽ |
+| `model-router` | dev | `@szhmi/model-router-spru` | 990 ₽ |
+| `pii-redactor` | dev | `@szhmi/pii-redactor-spru` | 990 ₽ |
+| `plan-verify` | dev | `@szhmi/plan-verify-spru` | 990 ₽ |
+| `pr-description` | dev | `@szhmi/pr-description-spru` | 990 ₽ |
+| `project-map` | dev | `@szhmi/project-map-spru` | 990 ₽ |
+| `secrets-scan` | dev | `@szhmi/secrets-scan-spru` | 990 ₽ |
+| `semver-check` | dev | `@szhmi/semver-check-spru` | 990 ₽ |
+| `skill-mcp-builder` | dev | `@szhmi/skill-mcp-builder-spru` | 990 ₽ |
+| `sql-assistant` | dev | `sql-assistant-spru` | 990 ₽ |
+| `trust-check` | dev | `@szhmi/trust-check-spru` | 990 ₽ |
+| `decision-log` | docs | `@szhmi/decision-log-spru` | 990 ₽ |
+| `doc-extract` | docs | `@szhmi/doc-extract-spru` | 990 ₽ |
+| `docx-writer` | docs | `@szhmi/docx-writer-spru` | 1490 ₽ |
+| `invoice-gen` | docs | `@szhmi/invoice-gen-spru` | 990 ₽ |
+| `meeting-agenda` | docs | `@szhmi/meeting-agenda-spru` | 990 ₽ |
+| `office-docs` | docs | `@szhmi/office-docs-spru` | 990 ₽ |
+| `pdf-report` | docs | `@szhmi/pdf-report-spru` | 990 ₽ |
+| `quote-calc` | docs | `@szhmi/quote-calc-spru` | 1490 ₽ |
+| `unit-economics` | docs | `@szhmi/unit-economics-spru` | 1490 ₽ |
+| `xlsx-formulas` | docs | `@szhmi/xlsx-formulas-spru` | 990 ₽ |
+| `ad-copy` | lead | `@szhmi/ad-copy-spru` | 990 ₽ |
+| `cold-call-script` | lead | `@szhmi/cold-call-script-spru` | 990 ₽ |
+| `lead-qualifier` | lead | `@szhmi/lead-qualifier-spru` | 990 ₽ |
+| `lead-score` | lead | `@szhmi/lead-score-spru` | 990 ₽ |
+| `pricing-copy` | lead | `@szhmi/pricing-copy-spru` | 990 ₽ |
+| `markdown-toc` | ops | `@szhmi/markdown-toc-spru` | 990 ₽ |
+| `okr-draft` | ops | `@szhmi/okr-draft-spru` | 990 ₽ |
+| `prompt-template` | ops | `@szhmi/prompt-template-spru` | 990 ₽ |
+| `ffmpeg-recipe` | video | `@szhmi/ffmpeg-recipe-spru` | 1490 ₽ |
+| `storyboard-cards` | video | `@szhmi/storyboard-cards-spru` | 990 ₽ |
+| `subtitle-srt` | video | `@szhmi/subtitle-srt-spru` | 1490 ₽ |
+| `thumbnail-plan` | video | `@szhmi/thumbnail-plan-spru` | 1490 ₽ |
+| `video-studio` | video | `video-studio-spru` | 990 ₽ |
+| `keyword-density` | web | `@szhmi/keyword-density-spru` | 990 ₽ |
+| `landing-composer` | web | `landing-composer-spru` | 990 ₽ |
+| `page-anatomy` | web | `@szhmi/page-anatomy-spru` | 990 ₽ |
+| `page-speed-checklist` | web | `@szhmi/page-speed-checklist-spru` | 990 ₽ |
+| `redirect-map` | web | `@szhmi/redirect-map-spru` | 990 ₽ |
+| `robots-gen` | web | `@szhmi/robots-gen-spru` | 990 ₽ |
+| `sitemap-gen` | web | `@szhmi/sitemap-gen-spru` | 990 ₽ |
 
 ## Лицензия
 
-MIT. Без регистрации, без платных API, все скиллы работают локально.
-Автор: Stas Shakun (ИП).
+MIT — см. `LICENSE`. Код и тексты оригинальные, офлайн, Python 3.12.

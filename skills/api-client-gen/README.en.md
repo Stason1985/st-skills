@@ -1,0 +1,41 @@
+# API Client Gen — API client generator
+
+Generates a Python client from an OpenAPI 3 spec: collects operations and parameters, prints the endpoint list, and writes a module with a urllib-based client class or a full package with __init__.py, client.py and example.py. Use to avoid hand-writing clients. Works offline.
+
+## Features
+
+- Читает OpenAPI 3 в JSON и собирает операции с параметрами
+- Переводит имена операций в snake_case для имён методов
+- Печатает список эндпоинтов без генерации кода
+- Создаёт модуль или пакет с клиентом на urllib.request
+- Код генерируется без внешних зависимостей
+
+## Install
+
+Copy the skill folder and run the script:
+
+```bash
+python3 scripts/api_client_gen.py --demo
+```
+
+See `INSTALL.md` for details.
+
+## Usage
+
+```bash
+python3 scripts/api_client_gen.py --spec openapi.json --list
+```
+```bash
+python3 scripts/api_client_gen.py --spec openapi.json --out client.py --class-name ApiClient
+```
+```bash
+python3 scripts/api_client_gen.py --spec openapi.json --package api_client
+```
+
+## Exit codes
+
+0 — успех; 2 — в спецификации нет операций; 1 — ошибка ввода
+
+## License
+
+MIT. See `LICENSE`.
