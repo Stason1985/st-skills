@@ -73,7 +73,8 @@ python3 scripts/palette_from_image.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add palette-from-image
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill palette-from-image -a claude-code
 ```
 
 ## Бесплатно и навсегда

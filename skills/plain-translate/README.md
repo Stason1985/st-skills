@@ -73,7 +73,8 @@ python3 scripts/plain_translate.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add plain-translate
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill plain-translate -a claude-code
 ```
 
 ## Бесплатно и навсегда

@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "tone-of-voice-editor-spru"
+npm_package: "@szhmi/st-skills"
 script: "tone_editor.py"
 input_schema:
   type: object

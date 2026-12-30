@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "i18n-audit-spru"
+npm_package: "@szhmi/st-skills"
 script: "i18n_audit.py"
 input_schema:
   type: object

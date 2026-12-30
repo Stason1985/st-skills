@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "quote-calc-spru"
+npm_package: "@szhmi/st-skills"
 script: "quote_calc.py"
 input_schema:
   type: object

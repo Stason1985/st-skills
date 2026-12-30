@@ -40,8 +40,23 @@ def main(argv=None) -> int:
     p.add_argument("--text", help="файл с транскриптом (или - для stdin)")
     p.add_argument("--json", action="store_true", help="печатать JSON вместо Markdown")
     p.add_argument("--demo", action="store_true", help="демо-режим на тестовой встрече")
-    p.add_argument("--out", help="каталог для notes.md / notes.json")
+    p.add_argument("--out", help="каталог для notes.md / notes.json / transcript.txt")
+    p.add_argument("--audio", help="аудиофайл встречи (ogg/mp3/m4a/wav)")
+    p.add_argument("--asr-url", default=None,
+                   help="адрес ASR-сервиса; без него сеть не используется")
     args = p.parse_args(argv)
+
+    if args.audio:
+        # аудио-режим: транскрипция внешним ASR, только при явно заданном адресе
+        from meeting_notes.cli import main as audio_main
+        argv_audio = ["--audio", args.audio]
+        if args.out:
+            argv_audio += ["--out", args.out]
+        if args.asr_url:
+            argv_audio += ["--asr-url", args.asr_url]
+        if args.json:
+            argv_audio.append("--json")
+        return audio_main([a for a in argv_audio if a])
 
     if args.demo and not args.text:
         path = os.path.join(EXAMPLES, "meeting-ru.txt")

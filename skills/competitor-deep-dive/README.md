@@ -76,7 +76,8 @@ python3 scripts/competitor_deep_dive.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add competitor-deep-dive
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill competitor-deep-dive -a claude-code
 ```
 
 ## Бесплатно и навсегда

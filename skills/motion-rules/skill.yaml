@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "motion-rules-spru"
+npm_package: "@szhmi/st-skills"
 script: "motion_rules.py"
 input_schema:
   type: object

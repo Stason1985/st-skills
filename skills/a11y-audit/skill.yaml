@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "a11y-audit-spru"
+npm_package: "@szhmi/st-skills"
 script: "a11y_audit.py"
 input_schema:
   type: object

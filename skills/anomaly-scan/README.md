@@ -69,7 +69,8 @@ python3 scripts/anomaly_scan.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add anomaly-scan
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill anomaly-scan -a claude-code
 ```
 
 ## Бесплатно и навсегда

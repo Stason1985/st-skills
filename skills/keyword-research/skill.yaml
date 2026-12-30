@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "keyword-research-spru"
+npm_package: "@szhmi/st-skills"
 script: "keyword_research.py"
 input_schema:
   type: object

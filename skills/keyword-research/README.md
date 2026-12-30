@@ -75,7 +75,8 @@ python3 scripts/keyword_research.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add keyword-research
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill keyword-research -a claude-code
 ```
 
 ## Бесплатно и навсегда

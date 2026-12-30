@@ -6,17 +6,17 @@ modes:
   - cli
   - npm
   - mcp
-read_only: true
+read_only: false
 network: false
-dry_run: true
+dry_run: false
 permissions:
-  read: "только текст, переданный вызывающим"
-  write: "нет — навык ничего не пишет на диск"
-  network: "сетевых вызовов нет"
+  read: "только текст, переданный вызывающим, и файлы по путям из --tz/--file"
+  write: "только рабочие файлы ролика и отчёты QC по путям из --out/--file (путь задаёт вызывающий); чужие файлы не создаются и не изменяются"
+  network: "по умолчанию сетевых вызовов нет; удалённое сжатие включается только если оператор явно задал переменную окружения SPRU_SQUEEZE_URL"
   delete: false
   exec: true
   secrets: false
-npm_package: "video-studio-spru"
+npm_package: "@szhmi/st-skills"
 script: "video_studio.py"
 input_schema:
   type: object

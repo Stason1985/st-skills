@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "blog-outline-builder-spru"
+npm_package: "@szhmi/st-skills"
 script: "blog_outline.py"
 input_schema:
   type: object

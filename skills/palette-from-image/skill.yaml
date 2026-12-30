@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "palette-from-image-spru"
+npm_package: "@szhmi/st-skills"
 script: "palette_from_image.py"
 input_schema:
   type: object

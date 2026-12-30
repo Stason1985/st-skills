@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "sql-migration-planner-spru"
+npm_package: "@szhmi/st-skills"
 script: "sql_migrate.py"
 input_schema:
   type: object

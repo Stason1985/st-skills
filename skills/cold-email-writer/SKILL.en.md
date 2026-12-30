@@ -25,12 +25,10 @@ python3 scripts/cold_email.py --check --input letter.json
 python3 scripts/cold_email.py --demo
 ```
 
-The same through npm:
+Install the skill from the shared npm package:
 
 ```bash
-npx cold-email-writer-spru --generate --input letter.json
-npx cold-email-writer-spru --check --input letter.json
-npx cold-email-writer-spru --demo
+npx -y skills add Stason1985/st-skills --skill cold-email-writer -a claude-code
 ```
 
 Input is JSON:

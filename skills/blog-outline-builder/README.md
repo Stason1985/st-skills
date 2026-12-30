@@ -73,7 +73,8 @@ python3 scripts/blog_outline.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add blog-outline-builder
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill blog-outline-builder -a claude-code
 ```
 
 ## Бесплатно и навсегда

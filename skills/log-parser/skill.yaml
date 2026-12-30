@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "log-parser-spru"
+npm_package: "@szhmi/st-skills"
 script: "log_parser.py"
 input_schema:
   type: object

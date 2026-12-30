@@ -17,7 +17,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "price-monitoring-tracker-spru"
+npm_package: "@szhmi/st-skills"
 script: "price-tracker.py"
 input_schema:
   type: object

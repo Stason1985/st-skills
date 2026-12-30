@@ -70,7 +70,8 @@ python3 scripts/model_router.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add llm-model-router
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill llm-model-router -a claude-code
 ```
 
 ## Бесплатно и навсегда

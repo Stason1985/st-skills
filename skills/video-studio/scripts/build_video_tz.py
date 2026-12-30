@@ -7,7 +7,8 @@ badge / cta / qc, плюс needs_questions (не больше 3) — если н
 цифры или CTA.
 
 Логика: сначала сжатие просьбы через Промпт-компрессор (MCP spru_squeeze, level medium) —
-если MCP доступен; иначе локальные правила. Затем извлечение фактов, подбор сцен из библиотеки
+только если оператор явно задал переменную окружения SPRU_SQUEEZE_URL; иначе — локальные
+правила, без сетевых вызовов. Затем извлечение фактов, подбор сцен из библиотеки
 промтов, сборка хука из главной цифры, дефолты 1080×1920 / 17 с / 6 планов.
 """
 from __future__ import annotations
@@ -22,23 +23,28 @@ import argparse
 import json
 import os
 import sys
-import urllib.error
-import urllib.request
-
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 from video_core import (build_tz, dumps, estimate_savings, extract_facts, missing_info,  # noqa: E402
                         strip_fillers, tz_to_markdown, SCENE_LIBRARY)
 
-SQUEEZE_URLS = [
-    os.environ.get("SPRU_SQUEEZE_URL", ""),
-    "https://optimizator-mcp.spru.run/mcp",
-]
+# Сетевое сжатие включается только явной настройкой оператора:
+# переменная окружения SPRU_SQUEEZE_URL. Без неё — только локальные правила,
+# сеть не используется вообще.
+SQUEEZE_ENV = "SPRU_SQUEEZE_URL"
 SQUEEZE_LEVEL = "medium"
 
 
+def squeeze_urls():
+    """Список адресов MCP-сжатия: только явно заданный SPRU_SQUEEZE_URL."""
+    url = (os.environ.get(SQUEEZE_ENV) or "").strip()
+    return [url] if url else []
+
+
 def _post_json(url: str, payload: dict, timeout: int = 60) -> dict:
+    import urllib.request
+
     req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"),
                                  headers={"Content-Type": "application/json",
                                           "Accept": "application/json, text/event-stream"})
@@ -64,7 +70,7 @@ def _post_json(url: str, payload: dict, timeout: int = 60) -> dict:
 
 def try_squeeze(request: str) -> dict:
     """Сжать просьбу через Промпт-компрессор. Недоступен — возвращаем локальную обработку."""
-    for url in [u for u in SQUEEZE_URLS if u]:
+    for url in squeeze_urls():
         try:
             resp = _post_json(url, {
                 "jsonrpc": "2.0", "id": 1, "method": "tools/call",
@@ -82,7 +88,7 @@ def try_squeeze(request: str) -> dict:
                 payload = {"squeezed": text}
             squeezed = payload.get("squeezed") or payload.get("command") or text
             return {"source": "mcp:spru_squeeze", "squeezed": squeezed, "raw_payload": payload}
-        except (urllib.error.URLError, OSError, ValueError, TimeoutError):
+        except Exception:  # noqa: BLE001 — сеть недоступна, работаем на локальных правилах
             continue
     squeezed = strip_fillers(request)
     return {"source": "local-rules", "squeezed": squeezed, "raw_payload": {}}

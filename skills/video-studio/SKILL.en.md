@@ -29,13 +29,10 @@ python3 scripts/video_studio.py qc --file reel.mp4
 python3 scripts/video_studio.py demo
 ```
 
-The same through npm:
+Install the skill from the shared npm package:
 
 ```bash
-npx video-studio-spru tz --request "make a reel about our complex" --out tz.json
-npx video-studio-spru build --tz tz.json --frames ./frames --out reel.mp4
-npx video-studio-spru qc --file reel.mp4
-npx video-studio-spru demo
+npx -y skills add Stason1985/st-skills --skill video-studio -a claude-code
 ```
 
 ## Rules
@@ -47,9 +44,9 @@ npx video-studio-spru demo
 ## Permissions
 
 - **Read:** only the input passed by the caller and files named in explicit arguments;
-- **Write:** none — the skill writes nothing to disk;
-- **Network:** disabled — the skill makes no network calls and needs no API keys;
-- **Delete:** none — nothing is deleted;
-- **External programs:** only tools shipped with the skill (e.g. ffmpeg), no network and no package installs.
+- **Write:** only the reel working files and QC reports at the paths given in `--out`/`--file` (the caller chooses the paths); no foreign files are created or modified;
+- **Network:** disabled by default — no network calls are made; remote squeezing is used only if the operator explicitly sets the `SPRU_SQUEEZE_URL` environment variable, and then the brief is sent to that address;
+- **Delete:** only the skill's own temporary working files are removed;
+- **External programs:** `ffmpeg`, `ffprobe` (and `blender` when present) — no network, no package installs.
 - **Secrets:** never read and never logged;
 - **Outside the given file:** nothing is changed, system directories are never read.

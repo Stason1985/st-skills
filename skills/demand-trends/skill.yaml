@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "demand-trends-spru"
+npm_package: "@szhmi/st-skills"
 script: "demand_trends.py"
 input_schema:
   type: object

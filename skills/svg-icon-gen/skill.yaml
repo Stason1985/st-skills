@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "svg-icon-gen-spru"
+npm_package: "@szhmi/st-skills"
 script: "svg_icon_gen.py"
 input_schema:
   type: object

@@ -67,7 +67,8 @@ python3 scripts/page_anatomy.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add landing-page-anatomy
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill landing-page-anatomy -a claude-code
 ```
 
 ## Бесплатно и навсегда

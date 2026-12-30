@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "spreadsheet-insight-analyzer-spru"
+npm_package: "@szhmi/st-skills"
 script: "analyze.py"
 input_schema:
   type: object

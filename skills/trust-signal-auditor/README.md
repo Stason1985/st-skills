@@ -70,7 +70,8 @@ python3 scripts/trust_check.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add trust-signal-auditor
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill trust-signal-auditor -a claude-code
 ```
 
 ## Бесплатно и навсегда

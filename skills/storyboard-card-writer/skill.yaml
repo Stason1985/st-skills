@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "storyboard-card-writer-spru"
+npm_package: "@szhmi/st-skills"
 script: "storyboard_cards.py"
 input_schema:
   type: object

@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "pricing-page-copywriter-spru"
+npm_package: "@szhmi/st-skills"
 script: "pricing_copy.py"
 input_schema:
   type: object

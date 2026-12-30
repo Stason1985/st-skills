@@ -67,7 +67,8 @@ python3 scripts/design_audit.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add design-audit
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill design-audit -a claude-code
 ```
 
 ## Бесплатно и навсегда

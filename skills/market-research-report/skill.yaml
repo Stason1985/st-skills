@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "market-research-report-spru"
+npm_package: "@szhmi/st-skills"
 script: "market_report.py"
 input_schema:
   type: object

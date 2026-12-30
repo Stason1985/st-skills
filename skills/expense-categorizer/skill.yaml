@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "expense-categorizer-spru"
+npm_package: "@szhmi/st-skills"
 script: "expense_categorize.py"
 input_schema:
   type: object

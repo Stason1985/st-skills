@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "landing-page-anatomy-spru"
+npm_package: "@szhmi/st-skills"
 script: "page_anatomy.py"
 input_schema:
   type: object

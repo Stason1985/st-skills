@@ -67,7 +67,8 @@ python3 scripts/brand_system.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add brand-system
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill brand-system -a claude-code
 ```
 
 ## Бесплатно и навсегда

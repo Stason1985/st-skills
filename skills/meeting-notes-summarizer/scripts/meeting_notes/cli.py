@@ -69,7 +69,9 @@ def cmd_check(args) -> int:
 
     # 2. живой вызов ASR
     audio = os.path.join(EXAMPLE_DIR, "audio", "sample-ru.ogg")
-    if os.path.exists(audio):
+    if os.path.exists(audio) and not asr_mod.DEFAULT_ASR_URL:
+        print("  SKIP ASR: адрес не задан (--asr-url или MEETING_NOTES_ASR_URL) — сеть не используется")
+    elif os.path.exists(audio):
         try:
             h = asr_mod.health()
             print(f"  OK   ASR доступен: {h.get('model')}")
@@ -133,7 +135,8 @@ def main(argv=None) -> int:
                                 description="Конспект русской встречи: решения, задачи, риски, сроки.")
     p.add_argument("--text", help="файл с транскриптом (или - для stdin)")
     p.add_argument("--audio", help="аудиофайл встречи (ogg/mp3/m4a/wav)")
-    p.add_argument("--asr-url", default=asr_mod.DEFAULT_ASR_URL, help="адрес ASR-сервиса")
+    p.add_argument("--asr-url", default=asr_mod.DEFAULT_ASR_URL or None,
+                   help="адрес ASR-сервиса (опционально: без него сеть не используется)")
     p.add_argument("--out", help="каталог для notes.md / notes.json / transcript.txt")
     p.add_argument("--json", action="store_true", help="печатать JSON вместо Markdown")
     p.add_argument("--check", action="store_true", help="самопроверка: реальный разбор + живой ASR")

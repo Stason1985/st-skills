@@ -70,7 +70,8 @@ python3 scripts/sql_migrate.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add sql-migration-planner
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill sql-migration-planner -a claude-code
 ```
 
 ## Бесплатно и навсегда

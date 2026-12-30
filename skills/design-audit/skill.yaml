@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "design-audit-spru"
+npm_package: "@szhmi/st-skills"
 script: "design_audit.py"
 input_schema:
   type: object

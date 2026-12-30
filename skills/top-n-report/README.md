@@ -74,7 +74,8 @@ python3 scripts/top_n_report.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add top-n-report
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill top-n-report -a claude-code
 ```
 
 ## Бесплатно и навсегда

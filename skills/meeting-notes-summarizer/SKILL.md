@@ -27,7 +27,7 @@ reward:
 ### 1. Текст
 
 ```bash
-npx meeting-notes-summarizer-spru --text transcript.txt --out ./notes
+python3 scripts/meeting_notes_cli.py --text transcript.txt --out ./notes
 ```
 
 На выходе в `./notes`: `notes.md` (человеческий конспект), `notes.json` (структура),
@@ -36,18 +36,23 @@ npx meeting-notes-summarizer-spru --text transcript.txt --out ./notes
 ### 2. Аудио
 
 ```bash
-npx meeting-notes-summarizer-spru --audio meeting.ogg --out ./notes
+python3 scripts/meeting_notes_cli.py --audio meeting.ogg --out ./notes
 ```
 
-Аудио уходит на ASR-сервис (`https://asr-szhmi.spru.run/asr` по умолчанию,
-переопределяется `--asr-url` или `MEETING_NOTES_ASR_URL`), дальше — тот же разбор.
+Аудио-режим обращается к ASR-сервису **только при явном opt-in**: адрес должен
+быть задан через `--asr-url` или переменную окружения `MEETING_NOTES_ASR_URL`
+(жёстко зашитого адреса нет). Без адреса навык в сеть не ходит и просит задать
+`--asr-url`. Дальше — тот же разбор.
 
 ### 3. Как MCP-сервер (stdio)
 
 ```json
-{ "mcpServers": { "meeting-notes-summarizer": { "command": "npx",
-  "args": ["-y", "meeting-notes-summarizer-spru-mcp"] } } }
+{ "mcpServers": { "meeting-notes-summarizer": { "command": "python3",
+  "args": ["scripts/meeting_notes/mcp_stdio.py"] } } }
 ```
+
+MCP-сервер лежит внутри навыка (`scripts/meeting_notes/mcp_stdio.py`), внешние
+npm-пакеты не нужны.
 
 Инструменты: `extract_meeting`, `meeting_notes_markdown`, `transcribe_audio`,
 `meeting_notes_from_audio`.
@@ -73,16 +78,17 @@ npx meeting-notes-summarizer-spru --audio meeting.ogg --out ./notes
 
 | Файл | Назначение |
 |---|---|
-| `lib/meeting_notes/core.py` | правила извлечения решений, задач, рисков, сроков |
-| `lib/meeting_notes/asr.py` | отправка аудио на ASR (urllib, без зависимостей) |
-| `lib/meeting_notes/render.py` | сборка Markdown |
-| `lib/meeting_notes/cli.py` | CLI, включая `--check` (реальный разбор + живой ASR) |
-| `lib/meeting_notes/mcp_stdio.py` | MCP-сервер (stdio) без внешних зависимостей |
+| `scripts/meeting_notes/core.py` | правила извлечения решений, задач, рисков, сроков |
+| `scripts/meeting_notes/asr.py` | отправка аудио на ASR (urllib, без зависимостей) |
+| `scripts/meeting_notes/render.py` | сборка Markdown |
+| `scripts/meeting_notes/cli.py` | CLI, включая `--check` (реальный разбор + живой ASR) |
+| `scripts/meeting_notes/mcp_stdio.py` | MCP-сервер (stdio) без внешних зависимостей |
+| `scripts/meeting_notes_cli.py` | единый CLI навыка: `--demo` / `--self-test` / `--text` / `--audio` / `--out` / `--json` |
 
 ## Пример
 
 ```bash
-$ npx meeting-notes-summarizer-spru --text examples/meeting-ru.txt --json | head -40
+$ python3 scripts/meeting_notes_cli.py --text examples/meeting-ru.txt --json | head -40
 ```
 
 ## Режим «meeting-agenda»
@@ -105,7 +111,7 @@ $ npx meeting-notes-summarizer-spru --text examples/meeting-ru.txt --json | head
 
 - **Чтение:** только текст, переданный вызывающим (`--text`), и файлы из явных аргументов;
 - **Запись:** только файл отчёта по пути из `--out` (путь задаёт вызывающий); иные файлы не создаются и не изменяются;
-- **Сеть:** запрещена — навык не делает сетевых запросов и не требует API-ключей;
+- **Сеть:** сетевых вызовов нет по умолчанию (`network: false`); режим `--audio` обращается к ASR-сервису только при явно заданном `--asr-url` или `MEETING_NOTES_ASR_URL` — это opt-in, как у video-studio;
 - **Удаление:** нет — ничего не удаляется;
 - **Запуск внешних программ:** нет.
 - **Секреты:** не читаются и не попадают в логи;

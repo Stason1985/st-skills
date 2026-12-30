@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "web-performance-auditor-spru"
+npm_package: "@szhmi/st-skills"
 script: "page_speed_checklist.py"
 input_schema:
   type: object

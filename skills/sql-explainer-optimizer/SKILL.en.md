@@ -1,6 +1,6 @@
 ---
 name: sql-explainer-optimizer
-description: "Read-only SQL assistant for AI agents: builds a safe SELECT from a schema (DDL, table list) and a natural-language question. Use when a schema and a question are available. Keywords: sql, query, select, schema, sqlite."
+description: "SQL assistant for AI agents: builds a safe SELECT from a schema (DDL, table list) and a natural-language question. Use when a schema and a question are available. Keywords: sql, query, select, schema, sqlite."
 license: MIT
 ---
 
@@ -17,8 +17,8 @@ Builds SQL from a database schema and a question. Runs locally, no API keys.
 ## How to use
 
 ```bash
-npx sql-explainer-optimizer-spru --schema schema.sql --question "How many paid orders per city?" --execute
-npx sql-explainer-optimizer-spru --demo
+python3 scripts/sql_assistant.py --schema schema.sql --question "How many paid orders per city?" --execute
+python3 scripts/sql_assistant.py --demo
 ```
 
 | Flag | Meaning |
@@ -32,15 +32,16 @@ npx sql-explainer-optimizer-spru --demo
 ## Rules
 
 - Read-only: only `SELECT` is generated, mutations are rejected.
+- Executable DDL is restricted: only `CREATE TABLE`, `CREATE INDEX` and `CREATE VIEW` from the given schema are executed; any other DDL is rejected with exit code 2.
 - An ambiguous question returns `needs_clarification` instead of a guess.
-- No network access; execution happens on a temporary local database.
+- No network access; execution happens on a temporary local database that is deleted right after the run.
 
 ## Permissions
 
 - **Read:** only the input passed by the caller and files named in explicit arguments;
-- **Write:** none — the skill writes nothing to disk;
+- **Write:** only a temporary SQLite database in the system temp directory — it is created for the run and deleted immediately afterwards; no foreign files are created or modified;
 - **Network:** disabled — the skill makes no network calls and needs no API keys;
-- **Delete:** none — nothing is deleted;
-- **External programs:** none.
+- **Delete:** only the skill's own temporary folder is removed;
+- **External programs:** none — only its own Python code (standard library) runs.
 - **Secrets:** never read and never logged;
 - **Outside the given file:** nothing is changed, system directories are never read.

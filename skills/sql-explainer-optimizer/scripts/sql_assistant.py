@@ -15,6 +15,7 @@ if "--self-test" in _sys.argv:
 import json
 import re
 import sys
+import shutil
 import sqlite3
 import tempfile
 import os
@@ -449,6 +450,82 @@ def build_sql(question: str, ddl: str, dialect: str = "sqlite") -> dict[str, Any
     return {"sql": sql, "table": tname, "columns": cols, "intent": intent}
 
 
+# ---------------------------------------------------------------- безопасный DDL
+
+CREATE_ALLOWED_RE = re.compile(
+    r"^CREATE\s+(?:TEMP\s+|TEMPORARY\s+)?(?:TABLE|INDEX|VIEW)\b", re.I)
+CREATE_INDEX_RE = re.compile(
+    r"^CREATE\s+(?:TEMP\s+|TEMPORARY\s+)?(?:UNIQUE\s+)?INDEX\b", re.I)
+
+
+def split_statements(sql: str) -> list[str]:
+    """Разбить SQL на statements по «;», не режа строку внутри кавычек."""
+    out: list[str] = []
+    buf: list[str] = []
+    quote: str | None = None
+    i = 0
+    n = len(sql)
+    while i < n:
+        ch = sql[i]
+        if quote:
+            buf.append(ch)
+            if ch == quote:
+                if i + 1 < n and sql[i + 1] == quote:
+                    buf.append(sql[i + 1])
+                    i += 2
+                    continue
+                quote = None
+            i += 1
+            continue
+        if ch in ("'", '"', "`"):
+            quote = ch
+            buf.append(ch)
+            i += 1
+            continue
+        if ch == "-" and i + 1 < n and sql[i + 1] == "-":
+            while i < n and sql[i] != "\n":
+                buf.append(sql[i])
+                i += 1
+            continue
+        if ch == ";":
+            stmt = "".join(buf).strip()
+            if stmt:
+                out.append(stmt)
+            buf = []
+            i += 1
+            continue
+        buf.append(ch)
+        i += 1
+    tail = "".join(buf).strip()
+    if tail:
+        out.append(tail)
+    return out
+
+
+def allowed_ddl(ddl: str) -> str:
+    """Оставить только CREATE TABLE / CREATE INDEX / CREATE VIEW. Остальное — отказ.
+
+    Навык исполняет DDL только в своей временной sqlite-базе, поэтому
+    разрешён ровно минимальный набор конструкций, нужный для проверки SELECT.
+    """
+    keep: list[str] = []
+    rejected: list[str] = []
+    for stmt in split_statements(ddl):
+        head = re.sub(r"/\*.*?\*/", " ", stmt, flags=re.S)
+        head = re.sub(r"^\s*(--[^\n]*\n)+", " ", head).strip()
+        if CREATE_ALLOWED_RE.match(head) or CREATE_INDEX_RE.match(head):
+            keep.append(stmt)
+        else:
+            first = head.split(None, 1)[0].upper() if head.split() else "?"
+            rejected.append(first)
+    if rejected:
+        raise SqlRejected(
+            "DDL отклонён: разрешены только CREATE TABLE, CREATE INDEX и CREATE VIEW "
+            "(найдено: %s)." % ", ".join(sorted(set(rejected))))
+    if not keep:
+        raise SqlRejected("DDL отклонён: нет ни одного CREATE TABLE/INDEX/VIEW.")
+    return ";\n".join(keep) + ";\n"
+
 # ---------------------------------------------------------------- локальный прогон
 
 SAMPLE_ROWS = {
@@ -460,11 +537,12 @@ SAMPLE_ROWS = {
 def run_sqlite(sql: str, ddl: str, seed: bool = True, limit_rows: int = 20) -> dict[str, Any]:
     """Создаёт временную sqlite-базу из DDL, наполняет её и выполняет SELECT в read-only режиме."""
     tables = parse_schema(ddl)
+    script = allowed_ddl(ddl)
     tmpdir = tempfile.mkdtemp(prefix="sql-explainer-optimizer-")
     dbpath = os.path.join(tmpdir, "demo.db")
     conn = sqlite3.connect(dbpath)
     try:
-        conn.executescript(ddl)
+        conn.executescript(script)
         if seed:
             for tname, t in tables.items():
                 if not t["columns"]:
@@ -502,16 +580,18 @@ def run_sqlite(sql: str, ddl: str, seed: bool = True, limit_rows: int = 20) -> d
         rows = cur.fetchmany(limit_rows)
     finally:
         ro.close()
+        shutil.rmtree(tmpdir, ignore_errors=True)
     return {"columns": cols, "rows": [list(r) for r in rows]}
 
 
 def explain_sqlite(sql: str, ddl: str) -> list[str]:
     tables = parse_schema(ddl)
+    script = allowed_ddl(ddl)
     tmpdir = tempfile.mkdtemp(prefix="sql-explainer-optimizer-explain-")
     dbpath = os.path.join(tmpdir, "demo.db")
     conn = sqlite3.connect(dbpath)
     try:
-        conn.executescript(ddl)
+        conn.executescript(script)
         for tname, t in tables.items():
             if not t["columns"]:
                 continue
@@ -531,6 +611,7 @@ def explain_sqlite(sql: str, ddl: str) -> list[str]:
         return [str(r) for r in plan]
     finally:
         conn.close()
+        shutil.rmtree(tmpdir, ignore_errors=True)
 
 
 # ---------------------------------------------------------------- CLI-логика
@@ -623,22 +704,30 @@ def main(argv: list[str]) -> int:
             print(str(e))
         return 2
     sql = built["sql"]
-    if args.format == "json":
-        payload = {"status": "ok", "sql": sql, "table": built["table"], "dialect": args.dialect}
+    try:
+        if args.format == "json":
+            payload = {"status": "ok", "sql": sql, "table": built["table"], "dialect": args.dialect}
+            if args.execute:
+                payload["result"] = run_sqlite(sql, ddl)
+            print(json.dumps(payload, ensure_ascii=False, indent=2))
+            return 0
+        print(sql)
+        if args.format == "explain":
+            for line in explain_sqlite(sql, ddl):
+                print(line)
         if args.execute:
-            payload["result"] = run_sqlite(sql, ddl)
-        print(json.dumps(payload, ensure_ascii=False, indent=2))
-        return 0
-    print(sql)
-    if args.format == "explain":
-        for line in explain_sqlite(sql, ddl):
-            print(line)
-    if args.execute:
-        res = run_sqlite(sql, ddl)
-        print("")
-        print("Колонки: " + ", ".join(res["columns"]))
-        for r in res["rows"]:
-            print("  " + " | ".join(str(x) for x in r))
+            res = run_sqlite(sql, ddl)
+            print("")
+            print("Колонки: " + ", ".join(res["columns"]))
+            for r in res["rows"]:
+                print("  " + " | ".join(str(x) for x in r))
+    except SqlRejected as e:
+        if args.format == "json":
+            print(json.dumps({"status": "rejected", "message": str(e), "sql": None},
+                             ensure_ascii=False, indent=2))
+        else:
+            print(str(e))
+        return 2
     return 0
 
 

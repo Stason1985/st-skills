@@ -70,7 +70,8 @@ python3 scripts/calendar_plan.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add calendar-plan
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill calendar-plan -a claude-code
 ```
 
 ## Бесплатно и навсегда

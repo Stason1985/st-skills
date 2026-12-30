@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "budget-check-spru"
+npm_package: "@szhmi/st-skills"
 script: "budget_check.py"
 input_schema:
   type: object

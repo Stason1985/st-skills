@@ -20,8 +20,8 @@ Returns Markdown and JSON.
 ## How to use
 
 ```bash
-npx meeting-notes-summarizer-spru --text transcript.txt --out ./notes
-npx meeting-notes-summarizer-spru --demo
+python3 scripts/meeting_notes_cli.py --text transcript.txt --out ./notes
+python3 scripts/meeting_notes_cli.py --demo
 ```
 
 Output in `./notes`: `notes.md`, `notes.json`, `transcript.txt`.
@@ -52,7 +52,7 @@ Output in `./notes`: `notes.md`, `notes.json`, `transcript.txt`.
 
 - **Read:** only the text passed by the caller (`--text`) and files named in explicit arguments;
 - **Write:** only the report file at the path given in `--out` (the caller chooses the path); no other file is created or modified;
-- **Network:** disabled — the skill makes no network calls and needs no API keys;
+- **Network:** no network calls by default (`network: false`); `--audio` mode calls the ASR service only when the address is explicitly given via `--asr-url` or `MEETING_NOTES_ASR_URL` — an opt-in, like video-studio;
 - **Delete:** none — nothing is deleted;
 - **External programs:** none.
 - **Secrets:** never read and never logged;

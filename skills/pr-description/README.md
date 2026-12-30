@@ -69,7 +69,8 @@ python3 scripts/pr_description.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add pr-description
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill pr-description -a claude-code
 ```
 
 ## Бесплатно и навсегда

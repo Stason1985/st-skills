@@ -3,7 +3,7 @@
 ## Команда
 
 ```bash
-npx meeting-notes-spru --text examples/meeting-ru.txt --out ./notes
+python3 scripts/meeting_notes_cli.py --text examples/meeting-ru.txt --out ./notes
 ```
 
 ## Вход

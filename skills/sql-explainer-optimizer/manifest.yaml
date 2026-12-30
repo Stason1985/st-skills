@@ -3,7 +3,7 @@ slug: sql-explainer-optimizer
 version: 0.1.0
 category: data
 subgroup: -
-description: "Read-only SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite."
+description: "SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite."
 summary: "SQL-ассистент"
 inputs:
   - input
@@ -12,7 +12,7 @@ inputs:
 outputs:
   - data
 tools: [cli, npm, mcp]
-permissions: [read_only, no_write, no_network, no_secrets]
+permissions: [read_input_file, write_temp_file, no_network, no_secrets]
 examples:
   - examples/demo.md
 evals:

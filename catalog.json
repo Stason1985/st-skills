@@ -1287,7 +1287,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 100,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -1419,7 +1419,7 @@
       "subgroup": "audits",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 100,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -1549,7 +1549,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 100,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -1820,7 +1820,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 100,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -2156,7 +2156,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 100,
       "free": true,
       "access": "free",
       "permissions": {
@@ -2276,7 +2276,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 100,
       "free": true,
       "access": "free",
       "permissions": {
@@ -2750,7 +2750,7 @@
         "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
-        "dry_run": true
+        "dry_run": false
       },
       "modes": [
         "cli",
@@ -2936,7 +2936,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 100,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -3001,7 +3001,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 100,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -3586,7 +3586,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 86,
+      "eval_score": 93,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -3919,7 +3919,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 100,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -4130,7 +4130,7 @@
       "subgroup": "audits",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 100,
       "free": true,
       "access": "free",
       "permissions": {
@@ -4312,7 +4312,7 @@
       "name": "sql-explainer-optimizer",
       "slug": "sql-explainer-optimizer",
       "task": "SQL-ассистент",
-      "description": "Read-only SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite.",
+      "description": "SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite.",
       "triggers": [
         "Есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам».",
         "Нужно проверить, что запрос к неизвестной БД ничего не меняет.",
@@ -4329,10 +4329,10 @@
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
-        "dry_run": true
+        "dry_run": false
       },
       "modes": [
         "cli",
@@ -5327,15 +5327,15 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 100,
       "free": false,
       "access": "pro",
       "permissions": {
         "network": false,
-        "read_only": true,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
-        "dry_run": true
+        "dry_run": false
       },
       "modes": [
         "cli",
@@ -5397,7 +5397,7 @@
       "subgroup": "",
       "version": "0.1.0",
       "status": "beta",
-      "eval_score": 92,
+      "eval_score": 100,
       "free": false,
       "access": "pro",
       "permissions": {
@@ -5555,6 +5555,6 @@
       }
     }
   ],
-  "eval_avg": 98.7,
-  "eval_perfect": 71
+  "eval_avg": 99.9,
+  "eval_perfect": 83
 }

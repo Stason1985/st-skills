@@ -24,10 +24,10 @@ SCRIPT = os.path.join(HERE, "scripts", 'video_studio.py')
 
 # флаги, объявленные скриптом: флаг -> metavar (пусто, если значение не нужно)
 FLAGS = {'--request': '', '--file': '', '--out': '', '--markdown': '', '--duration': '', '--format': '', '--cta': '', '--tz': '', '--frames': '', '--music': '', '--voice': '', '--badge-text': '', '--transition': '', '--at': ''}
-# флаги, значение которых — путь к файлу или каталогу
-PATH_FLAGS = []
-# флаги, в которые навык пишет результат
-WRITE_FLAGS = []
+# флаги, значение которых — путь к файлу или каталогу (вход)
+PATH_FLAGS = ['--file', '--tz', '--frames', '--music', '--voice']
+# флаги, в которые навык пишет результат (ролик, обложка, отчёт, ТЗ)
+WRITE_FLAGS = ['--out']
 # основной флаг входа из файла и основной флаг текстового входа
 FILE_FLAG = ''
 TEXT_FLAG = ''
@@ -39,7 +39,8 @@ DENY_DIRS = ("/etc", "/usr", "/bin", "/sbin", "/boot", "/proc", "/sys",
 OUT_EXT = (".md", ".markdown", ".json", ".txt", ".csv", ".tsv", ".html", ".htm",
            ".xml", ".srt", ".vtt", ".svg", ".py", ".ts", ".yaml", ".yml",
            ".pdf", ".docx", ".xlsx", ".pptx", ".png", ".jpg", ".jpeg", ".gif",
-           ".log", ".txt")
+           ".log", ".txt", ".mp4", ".mov", ".mkv", ".webm", ".wav",
+           ".m4a", ".mp3")
 
 
 def _path_ok(value, write=False):

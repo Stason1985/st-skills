@@ -10,7 +10,10 @@ import os
 import urllib.error
 import urllib.request
 
-DEFAULT_ASR_URL = os.environ.get("MEETING_NOTES_ASR_URL", "https://asr-szhmi.spru.run").rstrip("/")
+# Сетевой вызов включается только явным opt-in: адрес должен быть задан
+# оператором через --asr-url или переменную окружения MEETING_NOTES_ASR_URL.
+# Без этого навык не ходит в сеть вообще.
+DEFAULT_ASR_URL = os.environ.get("MEETING_NOTES_ASR_URL", "").rstrip("/")
 MAX_BYTES = 100 * 1024 * 1024
 
 
@@ -18,7 +21,10 @@ class AsrError(Exception):
     pass
 
 
-def health(base_url: str = DEFAULT_ASR_URL, timeout: int = 20) -> dict:
+def health(base_url: str | None = None, timeout: int = 20) -> dict:
+    base_url = (base_url or DEFAULT_ASR_URL).rstrip("/")
+    if not base_url:
+        raise AsrError("адрес ASR не задан: укажите --asr-url или MEETING_NOTES_ASR_URL")
     url = base_url.rstrip("/") + "/health"
     try:
         with urllib.request.urlopen(url, timeout=timeout) as r:
@@ -27,8 +33,11 @@ def health(base_url: str = DEFAULT_ASR_URL, timeout: int = 20) -> dict:
         raise AsrError(f"ASR недоступен ({url}): {e}") from e
 
 
-def transcribe_file(path: str, base_url: str = DEFAULT_ASR_URL, timeout: int = 300) -> dict:
+def transcribe_file(path: str, base_url: str | None = None, timeout: int = 300) -> dict:
     """Возвращает {'text': ..., 'seconds': ..., 'source_url': ...}."""
+    base_url = (base_url or DEFAULT_ASR_URL).rstrip("/")
+    if not base_url:
+        raise AsrError("адрес ASR не задан: укажите --asr-url или MEETING_NOTES_ASR_URL")
     if not os.path.exists(path):
         raise AsrError(f"файл не найден: {path}")
     size = os.path.getsize(path)

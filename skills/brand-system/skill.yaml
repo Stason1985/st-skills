@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "brand-system-spru"
+npm_package: "@szhmi/st-skills"
 script: "brand_system.py"
 input_schema:
   type: object

@@ -1,6 +1,6 @@
 ---
 name: sql-explainer-optimizer
-description: "Read-only SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite."
+description: "SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite."
 reward:
   star: "+1 month of Pro"
   review: "lifetime -50% (promo code 19950 RUB)"
@@ -23,7 +23,7 @@ reward:
 ### Вариант 1: локально (рекомендуется, без сети)
 
 ```bash
-npx sql-explainer-optimizer-spru --schema schema.sql --question "Сколько заказов в статусе paid по городам?" --execute
+python3 scripts/sql_assistant.py --schema schema.sql --question "Сколько заказов в статусе paid по городам?" --execute
 ```
 
 Флаги:
@@ -42,7 +42,7 @@ npx sql-explainer-optimizer-spru --schema schema.sql --question "Сколько 
 Тот же движок есть на Python (только стандартная библиотека):
 
 ```bash
-python3 files/sql_assistant.py --schema schema.sql --question "..." --execute
+python3 scripts/sql_assistant.py --schema schema.sql --question "..." --execute
 ```
 
 ### Вариант 2: через MCP
@@ -58,11 +58,12 @@ python3 files/sql_assistant.py --schema schema.sql --question "..." --execute
 - Если вопрос неоднозначен (непонятна таблица или колонка агрегата) — спроси уточнение, а не угадывай.
 - Не подставляй значения из вопроса в SQL без экранирования одинарных кавычек.
 - `--execute` работает только на временной базе, созданной из присланной схемы: файл вашей БД не открывается и не меняется.
+- **Исполняемый DDL ограничен.** Из присланной схемы выполняются только `CREATE TABLE`, `CREATE INDEX` и `CREATE VIEW`; любой другой DDL (`DROP`, `ALTER`, `INSERT`, `TRUNCATE`, `ATTACH`, `PRAGMA` и т.п.) отклоняется с кодом выхода 2.
 
 ## Пример
 
 ```bash
-$ npx sql-explainer-optimizer-spru --schema schema.sql --question "Сколько заказов в статусе paid по городам?" --execute
+$ python3 scripts/sql_assistant.py --schema schema.sql --question "Сколько заказов в статусе paid по городам?" --execute
 SELECT COUNT(*) AS count
 FROM orders
 WHERE status = 'paid'
@@ -75,10 +76,10 @@ GROUP BY city
 
 ## Разрешения
 
-- **Чтение:** только вход, переданный вызывающим, и файлы из явных аргументов;
-- **Запись:** нет — навык ничего не пишет на диск;
-- **Сеть:** запрещена — навык не делает сетевых запросов и не требует API-ключей;
-- **Удаление:** нет — ничего не удаляется;
-- **Запуск внешних программ:** нет.
+- **Чтение:** только вход, переданный вызывающим, и файл схемы по пути `--schema`;
+- **Запись:** только временная sqlite-база в системном temp-каталоге — она создаётся на время прогона и удаляется сразу после; чужие файлы не создаются и не изменяются;
+- **Сеть:** сетевых вызовов нет, API-ключи не нужны;
+- **Удаление:** удаляется только собственная временная папка навыка;
+- **Запуск внешних программ:** нет — работает только свой Python-код (стандартная библиотека);
 - **Секреты:** не читаются и не попадают в логи;
 - **Вне переданного файла:** ничего не меняется, системные каталоги не читаются.

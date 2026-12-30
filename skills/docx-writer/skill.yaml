@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "docx-writer-spru"
+npm_package: "@szhmi/st-skills"
 script: "docx_writer.py"
 input_schema:
   type: object

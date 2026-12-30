@@ -74,7 +74,8 @@ python3 scripts/unit_economics.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add unit-economics-calculator
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill unit-economics-calculator -a claude-code
 ```
 
 ## Бесплатно и навсегда

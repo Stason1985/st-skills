@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "style-guide-spru"
+npm_package: "@szhmi/st-skills"
 script: "style_guide.py"
 input_schema:
   type: object

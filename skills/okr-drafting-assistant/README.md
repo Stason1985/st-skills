@@ -69,7 +69,8 @@ python3 scripts/okr_draft.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add okr-drafting-assistant
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill okr-drafting-assistant -a claude-code
 ```
 
 ## Бесплатно и навсегда

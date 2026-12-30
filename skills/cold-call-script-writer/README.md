@@ -73,7 +73,8 @@ python3 scripts/cold_call_script.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add cold-call-script-writer
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill cold-call-script-writer -a claude-code
 ```
 
 ## Бесплатно и навсегда

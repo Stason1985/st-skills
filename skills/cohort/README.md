@@ -69,7 +69,8 @@ python3 scripts/cohort_lite.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add cohort
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill cohort -a claude-code
 ```
 
 ## Бесплатно и навсегда

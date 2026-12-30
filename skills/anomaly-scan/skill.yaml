@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "anomaly-scan-spru"
+npm_package: "@szhmi/st-skills"
 script: "anomaly_scan.py"
 input_schema:
   type: object

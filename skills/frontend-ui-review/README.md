@@ -70,7 +70,8 @@ python3 scripts/frontend_ui.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add frontend-ui-review
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill frontend-ui-review -a claude-code
 ```
 
 ## Бесплатно и навсегда

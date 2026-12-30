@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "pr-description-spru"
+npm_package: "@szhmi/st-skills"
 script: "pr_description.py"
 input_schema:
   type: object

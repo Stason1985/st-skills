@@ -74,7 +74,8 @@ python3 scripts/correlation_scan.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add correlation-scan
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill correlation-scan -a claude-code
 ```
 
 ## Бесплатно и навсегда

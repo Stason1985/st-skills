@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "cold-call-script-writer-spru"
+npm_package: "@szhmi/st-skills"
 script: "cold_call_script.py"
 input_schema:
   type: object

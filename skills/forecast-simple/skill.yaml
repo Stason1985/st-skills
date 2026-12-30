@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "forecast-simple-spru"
+npm_package: "@szhmi/st-skills"
 script: "forecast_simple.py"
 input_schema:
   type: object

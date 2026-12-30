@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "cohort-spru"
+npm_package: "@szhmi/st-skills"
 script: "cohort_lite.py"
 input_schema:
   type: object

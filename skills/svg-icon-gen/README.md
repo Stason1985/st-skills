@@ -74,7 +74,8 @@ python3 scripts/svg_icon_gen.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add svg-icon-gen
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill svg-icon-gen -a claude-code
 ```
 
 ## Бесплатно и навсегда

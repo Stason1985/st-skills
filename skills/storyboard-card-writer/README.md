@@ -69,7 +69,8 @@ python3 scripts/storyboard_cards.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add storyboard-card-writer
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill storyboard-card-writer -a claude-code
 ```
 
 ## Бесплатно и навсегда

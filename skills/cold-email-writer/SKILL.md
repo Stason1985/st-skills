@@ -31,12 +31,10 @@ python3 scripts/cold_email.py --generate --input письмо.json
 python3 scripts/cold_email.py --demo
 ```
 
-То же через npm:
+Установка навыка из общего npm-пакета:
 
 ```bash
-npx cold-email-writer-spru --check --input письмо.json
-npx cold-email-writer-spru --generate --input письмо.json
-npx cold-email-writer-spru --demo
+npx -y skills add Stason1985/st-skills --skill cold-email-writer -a claude-code
 ```
 
 Вход — JSON:
@@ -81,10 +79,18 @@ MCP (если настроен эндпоинт `st-skills-mcp`):
 ## Пример
 
 ```bash
-$ npx cold-email-writer-spru --check --input examples/case-3.json
-Проверка письма (cold-email-writer-spru 0.1.1)
-Вариантов: 3 | ошибок: 2 | предупреждений: 1 | плейсхолдеров: 1
-Вердикт: нужны правки
+$ python3 scripts/cold_email.py --check --input examples/case-3.json
+{
+  "version": "0.1.3",
+  ...
+  "summary": {
+    "variants": 3,
+    "errors": 7,
+    "warnings": 5,
+    "placeholders": 2,
+    "verdict": "нужны правки"
+  }
+}
 ```
 
 Подробности — `README.md`, примеры — в `examples/`.

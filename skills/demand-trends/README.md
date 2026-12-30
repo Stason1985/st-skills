@@ -76,7 +76,8 @@ python3 scripts/demand_trends.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add demand-trends
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill demand-trends -a claude-code
 ```
 
 ## Бесплатно и навсегда

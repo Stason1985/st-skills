@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "document-extractor-spru"
+npm_package: "@szhmi/st-skills"
 script: "doc_extract.py"
 input_schema:
   type: object

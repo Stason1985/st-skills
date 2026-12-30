@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "json-schema-generator-spru"
+npm_package: "@szhmi/st-skills"
 script: "json_schema_gen.py"
 input_schema:
   type: object

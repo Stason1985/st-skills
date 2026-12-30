@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "pii-redactor-spru"
+npm_package: "@szhmi/st-skills"
 script: "pii_redactor.py"
 input_schema:
   type: object

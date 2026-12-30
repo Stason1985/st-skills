@@ -74,7 +74,8 @@ python3 scripts/fact_check_lite.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add citation-fact-checker
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill citation-fact-checker -a claude-code
 ```
 
 ## Бесплатно и навсегда

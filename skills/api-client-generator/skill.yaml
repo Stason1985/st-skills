@@ -17,7 +17,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "api-client-generator-spru"
+npm_package: "@szhmi/st-skills"
 script: "api_client_gen.py"
 input_schema:
   type: object

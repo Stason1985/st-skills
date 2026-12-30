@@ -69,7 +69,8 @@ python3 scripts/json_schema_gen.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add json-schema-generator
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill json-schema-generator -a claude-code
 ```
 
 ## Бесплатно и навсегда

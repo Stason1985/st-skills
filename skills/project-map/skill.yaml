@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "project-map-spru"
+npm_package: "@szhmi/st-skills"
 script: "project_map.py"
 input_schema:
   type: object

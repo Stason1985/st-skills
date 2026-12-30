@@ -3,7 +3,7 @@
 ## Команда
 
 ```bash
-npx meeting-notes-spru --audio examples/audio/sample-ru.ogg --out ./notes
+python3 scripts/meeting_notes_cli.py --audio examples/audio/sample-ru.ogg --out ./notes
 ```
 
 Аудио — синтезированный русский фрагмент планёрки (`examples/audio/sample-ru.ogg`, 15 секунд).

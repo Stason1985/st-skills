@@ -74,7 +74,8 @@ python3 scripts/redirect_map.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add redirect-map
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill redirect-map -a claude-code
 ```
 
 ## Бесплатно и навсегда

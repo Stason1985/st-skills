@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "landing-composer-spru"
+npm_package: "@szhmi/st-skills"
 script: "landing_composer.py"
 input_schema:
   type: object

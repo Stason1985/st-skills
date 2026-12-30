@@ -73,7 +73,8 @@ python3 scripts/forecast_simple.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add forecast-simple
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill forecast-simple -a claude-code
 ```
 
 ## Бесплатно и навсегда

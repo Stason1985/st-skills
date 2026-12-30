@@ -23,10 +23,12 @@ from skill_core import SkillRunner, emit, load_manifest, main as core_main  # no
 SCRIPT = os.path.join(HERE, "scripts", 'sql_assistant.py')
 
 # флаги, объявленные скриптом: флаг -> metavar (пусто, если значение не нужно)
-FLAGS = {'--schema': 'SCHEMA', '--question': 'QUESTION', '--execute': '', '--check': '', '--demo': '', '--version': ''}
+FLAGS = {'--schema': 'SCHEMA', '--question': 'QUESTION', '--dialect': 'DIALECT',
+         '--format': 'FORMAT', '--execute': '', '--check': '', '--demo': '',
+         '--version': ''}
 # флаги, значение которых — путь к файлу или каталогу
-PATH_FLAGS = []
-# флаги, в которые навык пишет результат
+PATH_FLAGS = ['--schema']
+# флаги, в которые навык пишет результат (у навыка их нет: запись только во временную базу)
 WRITE_FLAGS = []
 # основной флаг входа из файла и основной флаг текстового входа
 FILE_FLAG = ''

@@ -74,7 +74,8 @@ python3 scripts/ad_copy.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add ad-copy-generator
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill ad-copy-generator -a claude-code
 ```
 
 ## Бесплатно и навсегда

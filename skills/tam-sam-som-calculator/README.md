@@ -76,7 +76,8 @@ python3 scripts/market_sizing.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add tam-sam-som-calculator
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill tam-sam-som-calculator -a claude-code
 ```
 
 ## Бесплатно и навсегда

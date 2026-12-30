@@ -76,7 +76,8 @@ python3 scripts/growth_plan_fast.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add growth-plan-90d
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill growth-plan-90d -a claude-code
 ```
 
 ## Бесплатно и навсегда

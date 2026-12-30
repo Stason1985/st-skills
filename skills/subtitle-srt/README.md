@@ -74,7 +74,8 @@ python3 scripts/subtitle_srt.py --demo
 ## Установка
 
 ```bash
-npx -y @szhmi/st-skills@0.9.1 add subtitle-srt
+# npm-пакет @szhmi/st-skills@0.11.0
+npx -y skills add Stason1985/st-skills --skill subtitle-srt -a claude-code
 ```
 
 ## Бесплатно и навсегда

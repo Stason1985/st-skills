@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "lead-scoring-rubric-spru"
+npm_package: "@szhmi/st-skills"
 script: "lead_score.py"
 input_schema:
   type: object

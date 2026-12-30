@@ -16,7 +16,7 @@ permissions:
   delete: false
   exec: false
   secrets: false
-npm_package: "office-doc-generator-spru"
+npm_package: "@szhmi/st-skills"
 script: "office_docs.py"
 input_schema:
   type: object

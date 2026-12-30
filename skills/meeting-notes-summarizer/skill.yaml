@@ -8,15 +8,15 @@ modes:
   - mcp
 read_only: false
 network: false
-dry_run: true
+dry_run: false
 permissions:
   read: "только текст, переданный вызывающим, и файлы из явных аргументов"
   write: "только файл отчёта по пути из --out (путь задаёт вызывающий); иные файлы не создаются и не изменяются"
-  network: "сетевых вызовов нет"
+  network: "по умолчанию сетевых вызовов нет; режим --audio обращается к ASR-сервису только при явно заданном --asr-url или переменной окружения MEETING_NOTES_ASR_URL (opt-in)"
   delete: false
   exec: false
   secrets: false
-npm_package: "meeting-notes-summarizer-spru"
+npm_package: "@szhmi/st-skills"
 script: "interview_notes.py"
 input_schema:
   type: object
