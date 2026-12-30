@@ -1,0 +1,12 @@
+{
+  "skill": "price-monitoring-tracker",
+  "entry": "price-tracker.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "788f3be66d8aa47baf215cdaea869a7e180370f353bb0f8803f0edb6f6eac329",
+  "expect_stdout_lines": 9,
+  "expect_stderr_empty": true,
+  "snapshot": "# Мониторинг цен\n\n| Название | Было | Стало | Изменение | Дата |\n|---|---|---|---|---|\n| Объект А | 8900000 ₽ | 8400000 ₽ | -5% | <DATE> |\n| Объект Б | 5400000 ₽ | 5400000 ₽ | — | <DATE> |\n| Объект В | 3150000 ₽ | 2650000 ₽ | -15% | <DATE> |\n\nCSV: <TMPDIR>/prices.csv"
+}

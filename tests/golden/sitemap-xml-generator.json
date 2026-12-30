@@ -1,0 +1,12 @@
+{
+  "skill": "sitemap-xml-generator",
+  "entry": "sitemap_gen.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "df869bcbbf677522f7b0f5bbe49e5b39167be3ac6ee279f011a55862d8deee32",
+  "expect_stdout_lines": 15,
+  "expect_stderr_empty": true,
+  "snapshot": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url>\n    <loc>https://example.ru/about</loc>\n\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>\n  <url>\n    <loc>https://example.ru/</loc>\n\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>\n</urlset>"
+}

@@ -1,0 +1,32 @@
+name: price-monitoring-tracker
+version: 0.1.0
+summary: "Price Tracker — мониторинг цен"
+description: "Ведёт историю цен по ссылкам, считает изменение в процентах, минимум и максимум, флагирует скачки, умеет выгружать CSV. Сеть используется только по флагу --check. Keywords: price tracking, price history, мониторинг цен, изменение цены. Keywords:…"
+modes:
+  - cli
+  - npm
+  - mcp
+read_only: true
+network: true
+network_flag: "--check"
+dry_run: true
+npm_package: "price-monitoring-tracker-spru"
+script: "price-tracker.py"
+input_schema:
+  type: object
+  properties:
+    input:
+      type: string
+    demo:
+      type: boolean
+    text:
+      type: string
+output_schema:
+  type: object
+  required: []
+  properties: {}
+exit_codes:
+  ok: 0
+  data_error: 1
+  runtime_error: 2
+  contract_error: 3

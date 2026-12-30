@@ -1,0 +1,12 @@
+{
+  "skill": "sql-explainer-optimizer",
+  "entry": "sql_assistant.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "2e69a44de63e4cbf935543035f59f51ef5652d0de5b6522d8451844dd5334cad",
+  "expect_stdout_lines": 39,
+  "expect_stderr_empty": true,
+  "snapshot": "== SQL-ассистент: проверка ==\n\n-- 1. Схема (демо)\nCREATE TABLE orders (\n  id INTEGER PRIMARY KEY,\n  customer_id INTEGER,\n  amount INTEGER,\n  price INTEGER,\n  status TEXT,\n  created_at TEXT,\n  city TEXT\n);\n\n-- 2. Вопрос: Сколько заказов в статусе paid по городам?\n\n-- 3. Сгенерированный SQL\nSELECT COUNT(*) AS count\nFROM orders\nWHERE status = 'paid'\nGROUP BY city\n\n-- 4. Локальный прогон (временная sqlite-база, read-only)\nКолонки: count\n  1\n  1\n  1\n\n-- 5. План (EXPLAIN QUERY PLAN)\n  (6, 0, 216, 'SCAN orders')\n  (10, 0, 0, 'USE TEMP B-TREE FOR GROUP BY')\n\n-- 6. Read-only защита: попытка изменить данные\n  DELETE FROM orders WHERE id = 1;         -> отклонено: запрос должен начинаться с SELECT/WITH/EXPLAIN, а начинается с 'delete'\n  UPDATE orders SET amount = 0;            -> отклонено: запрос должен начинаться с SELECT/WITH/EXPLAIN, а начинается с 'update'\n  DROP TABLE orders;                       -> отклонено: запрос должен начинаться с SELECT/WITH/EXPLAIN, а начинается с 'drop'\n  INSERT INTO orders (id) VALUES (9);      -> отклонено: запрос должен начинаться с SELECT/WITH/EXPLAIN, а начинается с 'insert'\n\nЭкономия токенов: ~21 (DDL целиком 39 токенов -> SQL 18 токенов)\nГотово. Это локальный реальный вызов: временная база создана, SELECT выполнен."
+}

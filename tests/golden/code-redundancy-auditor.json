@@ -1,0 +1,12 @@
+{
+  "skill": "code-redundancy-auditor",
+  "entry": "minimal_code.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "fa9728f5c281d77c8dbac52d5f1b3f474b7e1d93dc18668c75b9ccf4f6e5df55",
+  "expect_stdout_lines": 22,
+  "expect_stderr_empty": true,
+  "snapshot": "# Ревью лишнего кода\n\n- Корень: `<TMPDIR>`\n- Файлов с кодом: 4, строк: 22\n- Оценка строк, которые можно убрать: ~6 (27.3 %)\n\n## Дублирующиеся блоки\n\n- 6 строк × 2: `def compute(values):` — <TMPDIR>/a.py, <TMPDIR>/b.py\n\n## Повторяющиеся литералы\n\n- ×3: `timeout-30-seconds`\n\n## Возможно неиспользуемые файлы\n\n- `b.py` — имя файла больше нигде не встречается\n- `orphan.py` — имя файла больше нигде не встречается\n\n## TODO / FIXME\n\n- `main.py:4` — # TODO: вынести в utils"
+}

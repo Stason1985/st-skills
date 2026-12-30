@@ -1,31 +1,28 @@
-# ffmpeg-recipe — пример
+# Пример: ffmpeg-recipe
 
-## Демо без своих файлов
+## Вход
 
 ```bash
 python3 scripts/ffmpeg_recipe.py --demo
 ```
 
-Скрипт печатает детерминированный пример и завершается с кодом 0.
+## Выход
 
-## Работа на своих данных
-
-```bash
-python3 scripts/ffmpeg_recipe.py --task scale --input in.mp4 --output out.mp4 --width 1080
 ```
-```bash
-python3 scripts/ffmpeg_recipe.py --task web --input in.mp4 --output out.mp4
-```
-```bash
-python3 scripts/ffmpeg_recipe.py --task subtitles --input in.mp4 --srt subs.srt --output out.mp4
-```
+Задача: web — Сжать под веб: H.264 + AAC, faststart
+Команда:
+ffmpeg -y -i clip.mp4 -vf 'scale=trunc(iw/2)*2:trunc(ih/2)*2' -c:v libx264 -preset medium -crf 23 -c:a aac -b:a 128k -movflags +faststart clip.web.mp4
+Подсказка: запустите в папке с исходником; пути в команде — относительные.
 
-## Самопроверка
 
-```bash
-python3 scripts/ffmpeg_recipe.py --self-test
+Задача: reels — Вертикальный ролик 1080x1920 из горизонтального
+Команда:
+ffmpeg -y -i clip.mp4 -vf 'scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:color=black' -c:v libx264 -crf 20 -c:a aac -b:a 128k -r 30 clip.reels.mp4
+Подсказка: запустите в папке с исходником; пути в команде — относительные.
 ```
 
-Ожидаемый вывод: строка `PASS N/N` и код выхода 0.
+## Что этот навык НЕ делает
 
-Скрипт работает офлайн, только со стандартной библиотекой Python 3.12.
+- не выходит в сеть и не вызывает внешние API;
+- не придумывает факты, которых нет во входных данных;
+- не меняет файлы на диске (режим read-only).

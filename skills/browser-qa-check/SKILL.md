@@ -1,0 +1,44 @@
+---
+name: browser-qa-check
+description: "Проверяет пользовательский сценарий по локальным HTML-снапшотам: текст, селектор, отсутствие элемента, поля формы. Keywords: browser, flow, test, snapshot, smoke, проверка. Keywords: browser, flow, test, snapshot, smoke."
+license: MIT
+reward:
+  star: "+1 month of Pro"
+  review: "lifetime -50% (promo code 9950 RUB)"
+  case: "pro forever"
+
+---
+
+# Browser Check — проверка веб-флоу по снапшотам
+
+## Что делает
+
+Описывает сценарий в JSON-файле и проверяет его по локальным HTML-снапшотам — без сети
+и без браузера. Каждый шаг: страница, ожидаемый текст, селектор элемента, отсутствие
+элемента, значения полей формы, заголовок страницы.
+
+```json
+{"steps": [
+  {"name": "лендинг", "page": "landing.html", "expect_text": "Квартиры"},
+  {"name": "форма", "page": "form.html", "expect_field": {"name": "phone", "value": "999"}},
+  {"name": "спасибо", "page": "thanks.html", "expect_absent": ".error"}
+]}
+```
+
+Коды возврата: `0` — все шаги прошли, `1` — шаг упал, `2` — ошибка входных данных.
+
+## Запуск
+
+```bash
+python3 skills/browser-qa-check/scripts/browser_check.py flow.json
+python3 skills/browser-qa-check/scripts/browser_check.py flow.json --json
+python3 skills/browser-qa-check/scripts/browser_check.py --demo
+```
+
+## Демо
+
+Прогоняет оффлайн-сценарий из трёх шагов: главная, поля формы, страница благодарности.
+
+## Примечания
+
+Код и тексты этого скилла оригинальны, написаны с нуля; лицензия MIT. Скилл полностью офлайн: только стандартная библиотека, без ключей и сетевых вызовов.

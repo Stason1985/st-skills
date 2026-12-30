@@ -1,24 +1,28 @@
-# i18n-audit — пример
+# Пример: i18n-audit
 
 ## Вход
 
 ```bash
-python3 scripts/i18n_audit.py --file page.txt --locale ru
-python3 scripts/i18n_audit.py --file page.txt --json
+python3 scripts/i18n_audit.py --demo
 ```
 
-## Демо
+## Выход
 
-```bash
-python3 scripts/i18n_audit.py --self-test
+```
+Локаль: ru
+Оценка: 77/100
+Проблем: 4
+
+| Тип | Важность | Где |
+|---|---|---|
+| mixed_language | high | Цена: {price} |
+| date_format | medium | дата 01.02.2026: неоднозначный порядок, локаль ru требует DMY |
+| unfilled_placeholder | medium | price |
+| number_format | low | число 4.5: десятичный разделитель должен быть ',' |
 ```
 
-Скрипт работает офлайн, только со стандартной библиотекой Python 3.12.
+## Что этот навык НЕ делает
 
-## Самопроверка
-
-```bash
-python3 scripts/i18n_audit.py --self-test
-```
-
-Ожидаемый вывод: `PASS N/N` и код выхода 0.
+- не выходит в сеть и не вызывает внешние API;
+- не придумывает факты, которых нет во входных данных;
+- не меняет файлы на диске (режим read-only).

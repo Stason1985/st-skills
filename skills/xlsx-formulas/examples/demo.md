@@ -1,24 +1,19 @@
-# xlsx-formulas — пример
+# Пример: xlsx-formulas
 
 ## Вход
-
-```bash
-python3 scripts/xlsx_formulas.py --input data.csv --out book.xlsx
-python3 scripts/xlsx_formulas.py --input data.csv --out book.xlsx --check
-```
-
-## Демо
 
 ```bash
 python3 scripts/xlsx_formulas.py --demo
 ```
 
-Скрипт работает офлайн, только со стандартной библиотекой Python 3.12.
+## Выход
 
-## Самопроверка
-
-```bash
-python3 scripts/xlsx_formulas.py --self-test
+```
+Книга записана: book.xlsx
 ```
 
-Ожидаемый вывод: `PASS N/N` и код выхода 0.
+## Что этот навык НЕ делает
+
+- не выходит в сеть и не вызывает внешние API;
+- не придумывает факты, которых нет во входных данных;
+- не меняет файлы на диске (режим read-only).

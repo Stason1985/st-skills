@@ -1,31 +1,25 @@
-# palette-from-image — пример
+# Пример: palette-from-image
 
-## Демо без своих файлов
+## Вход
 
 ```bash
 python3 scripts/palette_from_image.py --demo
 ```
 
-Скрипт печатает детерминированный пример и завершается с кодом 0.
+## Выход
 
-## Работа на своих данных
+```
+Палитра: palette_from_image_demo.png
+Размер: 4x2
 
-```bash
-python3 scripts/palette_from_image.py --input photo.png --colors 6
-```
-```bash
-python3 scripts/palette_from_image.py --input photo.png --colors 4 --json
-```
-```bash
-python3 scripts/palette_from_image.py --input photo.png --colors 6 --out palette.json
+1. #D01020  rgb(208, 16, 32)  50.0%  текст #FFFFFF
+2. #1020C0  rgb(16, 32, 192)  50.0%  текст #FFFFFF
+
+Превью: [#D01020][#1020C0]
 ```
 
-## Самопроверка
+## Что этот навык НЕ делает
 
-```bash
-python3 scripts/palette_from_image.py --self-test
-```
-
-Ожидаемый вывод: строка `PASS N/N` и код выхода 0.
-
-Скрипт работает офлайн, только со стандартной библиотекой Python 3.12.
+- не выходит в сеть и не вызывает внешние API;
+- не придумывает факты, которых нет во входных данных;
+- не меняет файлы на диске (режим read-only).

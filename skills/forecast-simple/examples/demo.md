@@ -1,31 +1,28 @@
-# forecast-simple — пример
+# Пример: forecast-simple
 
-## Демо без своих файлов
+## Вход
 
 ```bash
 python3 scripts/forecast_simple.py --demo
 ```
 
-Скрипт печатает детерминированный пример и завершается с кодом 0.
+## Выход
 
-## Работа на своих данных
-
-```bash
-python3 scripts/forecast_simple.py --input data.csv --column revenue --periods 3
 ```
-```bash
-python3 scripts/forecast_simple.py --input data.csv --column revenue --method moving --window 3 --json
-```
-```bash
-python3 scripts/forecast_simple.py --input data.csv --column revenue --out forecast.json
-```
+Демо: продажи по месяцам, линейный тренд
+Прогноз «revenue», метод linear
+Точек в истории: 6, горизонт: 3
+Ошибка на отложенной выборке (MAPE): 3.97%
 
-## Самопроверка
-
-```bash
-python3 scripts/forecast_simple.py --self-test
+  Период |       Значение |            Низ |           Верх
+-----------------------------------------------------------
+       7 |   1,762,000.00 |   1,647,138.55 |   1,876,861.45
+       8 |   1,856,857.14 |   1,741,995.70 |   1,971,718.59
+       9 |   1,951,714.29 |   1,836,852.84 |   2,066,575.73
 ```
 
-Ожидаемый вывод: строка `PASS N/N` и код выхода 0.
+## Что этот навык НЕ делает
 
-Скрипт работает офлайн, только со стандартной библиотекой Python 3.12.
+- не выходит в сеть и не вызывает внешние API;
+- не придумывает факты, которых нет во входных данных;
+- не меняет файлы на диске (режим read-only).

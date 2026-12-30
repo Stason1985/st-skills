@@ -1,0 +1,12 @@
+{
+  "skill": "pdf-report-builder",
+  "entry": "extract.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "dc43f4b8f762644732df72ede55dc10fa59040fc66aebe5df04ffe6823834091",
+  "expect_stdout_lines": 2,
+  "expect_stderr_empty": true,
+  "snapshot": "Сохранено: /workspace/product/optimizator/demo.md\nОбъём: 36 слов, строк: 4. Таблиц: 1. Первый заголовок: «Отчёт по продажам за 2026 год.». Ключевые числа: 2026, 300, 000, 316, 133, 860."
+}

@@ -1,31 +1,20 @@
-# svg-icon-gen — пример
+# Пример: svg-icon-gen
 
-## Демо без своих файлов
+## Вход
 
 ```bash
 python3 scripts/svg_icon_gen.py --demo
 ```
 
-Скрипт печатает детерминированный пример и завершается с кодом 0.
+## Выход
 
-## Работа на своих данных
-
-```bash
-python3 scripts/svg_icon_gen.py --shape circle --size 64 --out icon.svg
 ```
-```bash
-python3 scripts/svg_icon_gen.py --shape arrow --fill '#f5c518' --stroke '#111111'
-```
-```bash
-python3 scripts/svg_icon_gen.py --list-shapes
+Демо: иконка «стрелка» 64×64
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img"><title>Стрелка</title><rect x="0" y="0" width="64" height="64" rx="4" fill="#ffffff"/><polygon points="2,20.48 44.8,20.48 44.8,12.8 62,32.0 44.8,51.2 44.8,43.519999999999996 2,43.519999999999996" fill="#f5c518" stroke="#111111" stroke-width="2" stroke-linejoin="round"/></svg>
 ```
 
-## Самопроверка
+## Что этот навык НЕ делает
 
-```bash
-python3 scripts/svg_icon_gen.py --self-test
-```
-
-Ожидаемый вывод: строка `PASS N/N` и код выхода 0.
-
-Скрипт работает офлайн, только со стандартной библиотекой Python 3.12.
+- не выходит в сеть и не вызывает внешние API;
+- не придумывает факты, которых нет во входных данных;
+- не меняет файлы на диске (режим read-only).

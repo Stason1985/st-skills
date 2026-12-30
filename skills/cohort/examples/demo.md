@@ -1,24 +1,26 @@
-# cohort-lite — пример
+# Пример: cohort
 
 ## Вход
-
-```bash
-python3 scripts/cohort_lite.py --file users.csv --registration reg_date --activity activity_date
-python3 scripts/cohort_lite.py --file users.csv --registration reg_date --activity activity_date --out cohort.csv
-```
-
-## Демо
 
 ```bash
 python3 scripts/cohort_lite.py --demo
 ```
 
-Скрипт работает офлайн, только со стандартной библиотекой Python 3.12.
+## Выход
 
-## Самопроверка
+```
+# Когорты (месяц)
 
-```bash
-python3 scripts/cohort_lite.py --self-test
+Пользователей: 5, когорт: 2, максимальный период: 2
+
+| Когорта | Размер | 0 месяц | 1 месяц | 2 месяц |
+|---|---|---|---|---|
+| 2026-01 | 4 | 50% | 25% | 25% |
+| 2026-02 | 1 | 100% | 0% | 0% |
 ```
 
-Ожидаемый вывод: `PASS N/N` и код выхода 0.
+## Что этот навык НЕ делает
+
+- не выходит в сеть и не вызывает внешние API;
+- не придумывает факты, которых нет во входных данных;
+- не меняет файлы на диске (режим read-only).

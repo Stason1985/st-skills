@@ -1,0 +1,31 @@
+name: browser-qa-check
+version: 0.1.0
+summary: "Browser Check — проверка веб-флоу по снапшотам"
+description: "Проверяет пользовательский сценарий по локальным HTML-снапшотам: текст, селектор, отсутствие элемента, поля формы. Keywords: browser, flow, test, snapshot, smoke, проверка. Keywords: browser, flow, test, snapshot, smoke."
+modes:
+  - cli
+  - npm
+  - mcp
+read_only: true
+network: false
+dry_run: true
+npm_package: "browser-qa-check-spru"
+script: "browser_check.py"
+input_schema:
+  type: object
+  properties:
+    input:
+      type: string
+    demo:
+      type: boolean
+    text:
+      type: string
+output_schema:
+  type: object
+  required: []
+  properties: {}
+exit_codes:
+  ok: 0
+  data_error: 1
+  runtime_error: 2
+  contract_error: 3

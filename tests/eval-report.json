@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "skills": 82,
-  "perfect": 82,
+  "skills": 81,
+  "perfect": 81,
   "avg_score": 100.0,
   "results": [
     {
@@ -16,13 +16,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.068,
+        "seconds": 0.041,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "ad-copy",
+      "skill": "ad-copy-generator",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -33,7 +33,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.068,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -50,13 +50,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.072,
+        "seconds": 0.04,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "api-client-gen",
+      "skill": "api-client-generator",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -67,14 +67,14 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.055,
+        "seconds": 0.039,
         "sha_mismatch": false,
         "stderr": "",
         "network": "генерирует сетевой код, сам не ходит в сеть"
       }
     },
     {
-      "skill": "blog-outline",
+      "skill": "blog-outline-builder",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -85,7 +85,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.046,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -102,13 +102,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.049,
+        "seconds": 0.033,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "browser-check",
+      "skill": "browser-qa-check",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -119,7 +119,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.049,
+        "seconds": 0.046,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -136,7 +136,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.048,
+        "seconds": 0.039,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -153,7 +153,41 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.05,
+        "seconds": 0.045,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "citation-fact-checker",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.052,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "code-redundancy-auditor",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.041,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -170,13 +204,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.07,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "cold-call-script",
+      "skill": "cold-call-script-writer",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -187,13 +221,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.062,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "cold-email",
+      "skill": "cold-email-writer",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -204,7 +238,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.05,
+        "seconds": 0.039,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -221,7 +255,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.04,
+        "seconds": 0.049,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -238,7 +272,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.038,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -255,7 +289,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.064,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -272,7 +306,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.053,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -306,7 +340,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.06,
+        "seconds": 0.062,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -323,7 +357,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -340,81 +374,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.045,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "doc-extract",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.047,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "docx-writer",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.056,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "expense-categorize",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.055,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "fact-check",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.046,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "ffmpeg-recipe",
+      "skill": "document-extractor",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -431,6 +397,57 @@
       }
     },
     {
+      "skill": "docx-writer",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.055,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "expense-categorizer",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.043,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "ffmpeg-recipe",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.038,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
       "skill": "forecast-simple",
       "score": 100,
       "checks": {
@@ -442,13 +459,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.061,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "frontend-ui",
+      "skill": "frontend-ui-review",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -459,13 +476,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "growth-plan-fast",
+      "skill": "growth-plan-90d",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -476,7 +493,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.044,
+        "seconds": 0.085,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -493,13 +510,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.052,
+        "seconds": 0.051,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "invoice-gen",
+      "skill": "invoice-generator",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -510,13 +527,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.052,
+        "seconds": 0.054,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "json-schema-gen",
+      "skill": "json-schema-generator",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -527,7 +544,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.056,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -544,13 +561,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.047,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "lead-score",
+      "skill": "landing-page-anatomy",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -561,7 +578,41 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.065,
+        "seconds": 0.031,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "lead-scoring-rubric",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.038,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "llm-model-router",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.044,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -578,7 +629,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.089,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -595,41 +646,24 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.07,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "market-report",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.049,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "market-sizing",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
         "seconds": 0.041,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "market-research-report",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -646,13 +680,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.045,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "meeting-notes",
+      "skill": "meeting-notes-summarizer",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -663,7 +697,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.04,
+        "seconds": 0.043,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -680,41 +714,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.047,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "minimal-code",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.057,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "model-router",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.039,
+        "seconds": 0.05,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -731,13 +731,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.038,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "newsletter-draft",
+      "skill": "newsletter-draft-writer",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -748,13 +748,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.046,
+        "seconds": 0.053,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "office-docs",
+      "skill": "office-doc-generator",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -765,13 +765,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.066,
+        "seconds": 0.067,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "okr-draft",
+      "skill": "okr-drafting-assistant",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -782,41 +782,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.042,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "page-anatomy",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.037,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "page-speed-checklist",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.052,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -833,13 +799,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.042,
+        "seconds": 0.04,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "pdf-report",
+      "skill": "pdf-report-builder",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -850,7 +816,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.114,
+        "seconds": 0.479,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -867,7 +833,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.045,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -884,7 +850,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.044,
         "sha_mismatch": false,
         "stderr": ""
       }
@@ -901,167 +867,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.052,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "plan-verify",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.046,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "pr-description",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.04,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "price-tracker",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "network_flagged": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.067,
-        "sha_mismatch": false,
-        "stderr": "",
-        "network": "разрешена по флагу"
-      }
-    },
-    {
-      "skill": "pricing-copy",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.047,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "project-map",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.045,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "quote-calc",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.038,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "redirect-map",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.042,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "research-brief",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.037,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "robots-gen",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.048,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "secrets-scan",
+      "skill": "plan-verification-check",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -1078,7 +890,7 @@
       }
     },
     {
-      "skill": "semver-check",
+      "skill": "pr-description",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -1089,115 +901,31 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.046,
+        "seconds": 0.048,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "sitemap-gen",
+      "skill": "price-monitoring-tracker",
       "score": 100,
       "checks": {
         "golden_output": true,
         "exit_code": true,
         "no_stderr": true,
         "fast": true,
-        "no_network_code": true,
+        "network_flagged": true,
         "read_only": true
       },
       "detail": {
-        "seconds": 0.061,
+        "seconds": 0.07,
         "sha_mismatch": false,
-        "stderr": ""
+        "stderr": "",
+        "network": "разрешена по флагу"
       }
     },
     {
-      "skill": "spreadsheet-insights",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.049,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "sql-assistant",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.077,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "sql-migrate",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.044,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "storyboard-cards",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.043,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "style-guide",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.049,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "subtitle-srt",
+      "skill": "pricing-page-copywriter",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -1214,7 +942,7 @@
       }
     },
     {
-      "skill": "summarize",
+      "skill": "project-map",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -1225,98 +953,13 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.033,
+        "seconds": 0.052,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "survey-parse",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.038,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "svg-icon-gen",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.047,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "test-gen",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.042,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "thumbnail-plan",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.079,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "tone-editor",
-      "score": 100,
-      "checks": {
-        "golden_output": true,
-        "exit_code": true,
-        "no_stderr": true,
-        "fast": true,
-        "no_network_code": true,
-        "read_only": true
-      },
-      "detail": {
-        "seconds": 0.046,
-        "sha_mismatch": false,
-        "stderr": ""
-      }
-    },
-    {
-      "skill": "top-n-report",
+      "skill": "quote-calc",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -1333,7 +976,7 @@
       }
     },
     {
-      "skill": "trust-check",
+      "skill": "redirect-map",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -1344,13 +987,217 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.051,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": ""
       }
     },
     {
-      "skill": "unit-economics",
+      "skill": "robots-txt-generator",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.037,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "secrets-scan",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.04,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "semver-check",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.039,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "sitemap-xml-generator",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.079,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "spreadsheet-insight-analyzer",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.403,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "sql-explainer-optimizer",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.079,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "sql-migration-planner",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.038,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "storyboard-card-writer",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.037,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "style-guide",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.039,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "subtitle-srt",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.04,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "survey-parse",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.04,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "svg-icon-gen",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.043,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "tam-sam-som-calculator",
       "score": 100,
       "checks": {
         "golden_output": true,
@@ -1367,6 +1214,125 @@
       }
     },
     {
+      "skill": "test-case-generator",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.034,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "text-summarizer",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.048,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "thumbnail-plan",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.043,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "tone-of-voice-editor",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.05,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "top-n-report",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.054,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "trust-signal-auditor",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.045,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
+      "skill": "unit-economics-calculator",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.036,
+        "sha_mismatch": false,
+        "stderr": ""
+      }
+    },
+    {
       "skill": "video-studio",
       "score": 100,
       "checks": {
@@ -1378,10 +1344,27 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.339,
+        "seconds": 0.329,
         "sha_mismatch": false,
         "stderr": "",
         "network": "разрешена по флагу"
+      }
+    },
+    {
+      "skill": "web-performance-auditor",
+      "score": 100,
+      "checks": {
+        "golden_output": true,
+        "exit_code": true,
+        "no_stderr": true,
+        "fast": true,
+        "no_network_code": true,
+        "read_only": true
+      },
+      "detail": {
+        "seconds": 0.047,
+        "sha_mismatch": false,
+        "stderr": ""
       }
     },
     {
@@ -1396,7 +1379,7 @@
         "read_only": true
       },
       "detail": {
-        "seconds": 0.081,
+        "seconds": 0.072,
         "sha_mismatch": false,
         "stderr": ""
       }

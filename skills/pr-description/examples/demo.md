@@ -1,24 +1,47 @@
-# pr-description — пример
+# Пример: pr-description
 
 ## Вход
-
-```bash
-python3 scripts/pr_description.py --input meta.json --out DESCRIPTION.md
-python3 scripts/pr_description.py --scan ./project --check DESCRIPTION.md
-```
-
-## Демо
 
 ```bash
 python3 scripts/pr_description.py --demo
 ```
 
-Скрипт работает офлайн, только со стандартной библиотекой Python 3.12.
+## Выход
 
-## Самопроверка
+```
+# szhmi-example
+
+Пример пакета для проверки сборки описания
+
+## Назначение
+
+Пример пакета для проверки сборки описания
+
+## Возможности
+
+- первая возможность
+- вторая возможность
+- третья возможность
+
+## Установка
 
 ```bash
-python3 scripts/pr_description.py --self-test
+pip install szhmi-example
 ```
 
-Ожидаемый вывод: `PASS N/N` и код выхода 0.
+## Использование
+
+```bash
+example --help
+```
+
+## Лицензия
+
+MIT
+```
+
+## Что этот навык НЕ делает
+
+- не выходит в сеть и не вызывает внешние API;
+- не придумывает факты, которых нет во входных данных;
+- не меняет файлы на диске (режим read-only).
