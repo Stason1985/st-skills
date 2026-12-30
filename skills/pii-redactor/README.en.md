@@ -15,7 +15,7 @@ S.T. skill from the "Разработка" block (dev).
 ## Install
 
 ```bash
-cp -r pii-redactor ~/.spru/skills/
+cp -r pii-redactor ~/.agents/skills/
 python3 pii-redactor/scripts/pii_redactor.py --self-test
 ```
 

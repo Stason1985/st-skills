@@ -15,7 +15,7 @@
 ## Установка
 
 ```bash
-cp -r cold-call-script ~/.spru/skills/
+cp -r cold-call-script ~/.agents/skills/
 python3 cold-call-script/scripts/cold_call_script.py --self-test
 ```
 

@@ -1,0 +1,122 @@
+name: quality
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  golden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Синтаксис всех скриптов
+        run: |
+          python -m compileall -q skills platform/skill-core || true
+          python - <<'PY'
+          import pathlib, py_compile, sys
+          bad = []
+          for p in pathlib.Path("skills").rglob("*.py"):
+              try:
+                  py_compile.compile(str(p), doraise=True)
+              except Exception as e:
+                  bad.append((str(p), str(e)))
+          print("проверено файлов:", len(list(pathlib.Path('skills').rglob('*.py'))))
+          for b in bad:
+              print("ОШИБКА:", b)
+          sys.exit(1 if bad else 0)
+          PY
+
+      - name: Золотые фикстуры и eval-баллы
+        run: |
+          python platform/run_tests.py
+
+      - name: Единый контракт: адаптеры отвечают {ok,data,warnings,errors}
+        run: |
+          python - <<'PY'
+          import json, pathlib, subprocess, sys
+          bad = []
+          for mf in sorted(pathlib.Path("skills").glob("*/skill.yaml")):
+              slug = mf.parent.name
+              ad = mf.parent / "adapter.py"
+              if not ad.exists():
+                  continue
+              p = subprocess.run([sys.executable, str(ad), "--demo"],
+                                 capture_output=True, text=True, timeout=90)
+              try:
+                  data = json.loads(p.stdout)
+              except Exception:
+                  bad.append((slug, "не JSON"))
+                  continue
+              for key in ("ok", "data", "warnings", "errors"):
+                  if key not in data:
+                      bad.append((slug, f"нет поля {key}"))
+          for b in bad:
+              print("ОШИБКА:", b)
+          print("адаптеров с единым контрактом:", len(list(pathlib.Path('skills').glob('*/adapter.py'))))
+          sys.exit(1 if bad else 0)
+          PY
+
+      - name: Секреты в репозитории
+        run: |
+          python skills/secrets-scan/scripts/secrets_scan.py --path . || true
+
+      - name: Каталог и реестр в актуальном состоянии
+        run: |
+          python platform/gen_catalog.py
+          git diff --exit-code catalog.json || (echo "catalog.json устарел — запустите platform/gen_catalog.py" && exit 1)
+
+      - name: Манифесты и лицензия
+        run: |
+          python - <<'PY'
+          import pathlib, re, sys
+          bad = []
+          for mf in sorted(pathlib.Path("skills").glob("*/skill.yaml")):
+              text = mf.read_text(encoding="utf-8")
+              for key in ("name:", "version:", "modes:", "read_only:", "network:", "dry_run:",
+                          "input_schema:", "output_schema:", "exit_codes:"):
+                  if key not in text:
+                      bad.append((mf.parent.name, f"нет {key}"))
+              if "network: true" in text:
+                  bad.append((mf.parent.name, "сеть разрешена без подтверждения"))
+          for b in bad:
+              print("ОШИБКА:", b)
+          sys.exit(1 if bad else 0)
+          PY
+
+      - name: Единый установщик: manifest и бандлы валидны
+        run: |
+          node bin/st-skills.mjs list >/dev/null
+          node - <<'JS'
+          const fs = require('fs');
+          const cat = JSON.parse(fs.readFileSync('catalog.json', 'utf8'));
+          const packs = JSON.parse(fs.readFileSync('packs.json', 'utf8'));
+          const names = new Set(cat.skills.map(s => s.slug));
+          const missing = [];
+          for (const [id, p] of Object.entries(packs.packs || packs)) {
+            for (const s of (p.skills || [])) if (!names.has(s)) missing.push(id + ':' + s);
+          }
+          console.log('навыков в каталоге:', cat.skills.length, 'бандлов:', Object.keys(packs.packs || packs).length);
+          if (missing.length) { console.log('НЕТ В КАТАЛОГЕ:', missing); process.exit(1); }
+          JS
+
+  publish-npm:
+    needs: golden
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          registry-url: https://registry.npmjs.org
+      - run: npm ci
+      - name: Публикация с provenance
+        run: npm publish --provenance --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

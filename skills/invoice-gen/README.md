@@ -15,7 +15,7 @@
 ## Установка
 
 ```bash
-cp -r invoice-gen ~/.spru/skills/
+cp -r invoice-gen ~/.agents/skills/
 python3 invoice-gen/scripts/invoice_gen.py --self-test
 ```
 

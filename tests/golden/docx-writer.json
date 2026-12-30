@@ -1,0 +1,12 @@
+{
+  "skill": "docx-writer",
+  "entry": "docx_writer.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "2d2f953903f7ad08ae00eb0b1894c737ace5cd46349e143d226bea05ca81945f",
+  "expect_stdout_lines": 3,
+  "expect_stderr_empty": true,
+  "snapshot": "Демо-файл: /tmp/docx_writer_demo.docx\nDOCX записан: /tmp/docx_writer_demo.docx\nРазмер: 3093 байт, блоков: 8"
+}

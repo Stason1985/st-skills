@@ -15,7 +15,7 @@ S.T. skill from the "Разработка" block (dev).
 ## Install
 
 ```bash
-cp -r pr-description ~/.spru/skills/
+cp -r pr-description ~/.agents/skills/
 python3 pr-description/scripts/pr_description.py --self-test
 ```
 

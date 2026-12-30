@@ -9,6 +9,12 @@
     python3 skill_mcp_builder.py --name lead-form --desc "Проверка формы заявки" --out ./build
 """
 from __future__ import annotations
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))
 
 import argparse
 import json
@@ -70,12 +76,6 @@ from __future__ import annotations
 import json
 import sys
 from pathlib import Path
-import sys as _sys
-if "--self-test" in _sys.argv:
-    import os as _os
-    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-    from _selftest import run_self_test
-    raise SystemExit(run_self_test(__file__))
 
 SERVER_NAME = "{name}"
 SERVER_VERSION = "0.1.0"

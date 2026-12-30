@@ -1,0 +1,12 @@
+{
+  "skill": "ffmpeg-recipe",
+  "entry": "ffmpeg_recipe.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "163d04e1cf68c00f36bfc113708ef4b83d9064235646a17a264d9de83c6f11f4",
+  "expect_stdout_lines": 10,
+  "expect_stderr_empty": true,
+  "snapshot": "Задача: web — Сжать под веб: H.264 + AAC, faststart\nКоманда:\nffmpeg -y -i clip.mp4 -vf 'scale=trunc(iw/2)*2:trunc(ih/2)*2' -c:v libx264 -preset medium -crf 23 -c:a aac -b:a 128k -movflags +faststart clip.web.mp4\nПодсказка: запустите в папке с исходником; пути в команде — относительные.\n\n\nЗадача: reels — Вертикальный ролик 1080x1920 из горизонтального\nКоманда:\nffmpeg -y -i clip.mp4 -vf 'scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:color=black' -c:v libx264 -crf 20 -c:a aac -b:a 128k -r 30 clip.reels.mp4\nПодсказка: запустите в папке с исходником; пути в команде — относительные."
+}

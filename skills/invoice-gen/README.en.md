@@ -15,7 +15,7 @@ S.T. skill from the "Документы и отчёты" block (docs).
 ## Install
 
 ```bash
-cp -r invoice-gen ~/.spru/skills/
+cp -r invoice-gen ~/.agents/skills/
 python3 invoice-gen/scripts/invoice_gen.py --self-test
 ```
 

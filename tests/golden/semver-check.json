@@ -1,0 +1,12 @@
+{
+  "skill": "semver-check",
+  "entry": "semver_check.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "3073621443e29d7c1cb2b3bea8c53b00dcea7c752a0dab402978c8d6e90b486b",
+  "expect_stdout_lines": 10,
+  "expect_stderr_empty": true,
+  "snapshot": "# Проверка версий\n\nВсего версий: 4, валидных: 4.\n\n| Проверка | Результат |\n|---|---|\n| Невалидные версии | нет |\n| Дубли | нет |\n| Порядок по возрастанию | да |\n| Последняя версия | 2.0.0 |"
+}

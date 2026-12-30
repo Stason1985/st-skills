@@ -15,7 +15,7 @@ S.T. skill from the "Контент и текст" block (content).
 ## Install
 
 ```bash
-cp -r style-guide ~/.spru/skills/
+cp -r style-guide ~/.agents/skills/
 python3 style-guide/scripts/style_guide.py --self-test
 ```
 

@@ -1,0 +1,12 @@
+{
+  "skill": "markdown-toc",
+  "entry": "markdown_toc.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "7c4c4b2f6b15ade68a8ff32266daf3ce34870f62667183daa6e54b316b3b2cae",
+  "expect_stdout_lines": 24,
+  "expect_stderr_empty": true,
+  "snapshot": "# Руководство по продаже\n\n<!-- toc -->\n- [Подготовка](#подготовка)\n  - [Объявление](#объявление)\n  - [Фото](#фото)\n- [Показы](#показы)\n  - [Договор](#договор)\n- [Итог](#итог)\n<!-- /toc -->\n\n\nВступление.\n\n## Подготовка\n\n### Объявление\n### Фото\n\n## Показы\n\n### Договор\n\n## Итог"
+}

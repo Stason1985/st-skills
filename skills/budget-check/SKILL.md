@@ -1,6 +1,6 @@
 ---
 name: budget-check
-description: "-h, --help show this help message and exit. Применяй, когда сравнивает план и факт по бюджету из CSV: отклонения по статьям, итоги, перерасход и недобор, отчёт в Markdown. Keywords: бюджет, план-факт, перерасход, отчёт."
+description: "Сравнивает план и факт по бюджету из CSV: отклонения, итоги, перерасход. Keywords: бюджет, план-факт, csv, отчёт."
 license: MIT
 ---
 

@@ -15,7 +15,7 @@
 ## Установка
 
 ```bash
-cp -r anomaly-scan ~/.spru/skills/
+cp -r anomaly-scan ~/.agents/skills/
 python3 anomaly-scan/scripts/anomaly_scan.py --self-test
 ```
 

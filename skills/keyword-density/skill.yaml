@@ -1,0 +1,35 @@
+name: keyword-density
+version: 0.1.0
+summary: "Плотность ключевых слов (keyword-density)"
+description: "Считает плотность ключевых слов и фраз в тексте: частотность, число употреблений, переспам и разброс по тексту. Используй, когда нужно выполнить задачу из блока «Сайт и SEO». Keywords: плотность ключевых слов, seo, семантика. Keywords: плотность…"
+modes:
+  - cli
+  - npm
+  - mcp
+read_only: true
+network: false
+dry_run: true
+npm_package: "keyword-density-spru"
+script: "keyword_density.py"
+input_schema:
+  type: object
+  properties:
+    input:
+      type: string
+    demo:
+      type: boolean
+    text:
+      type: string
+output_schema:
+  type: object
+  required: []
+  properties: {}
+exit_codes:
+  ok: 0
+  data_error: 1
+  runtime_error: 2
+  contract_error: 3
+triggers:
+  - "нужно проверить SEO-текст на переспам ключевыми словами"
+  - "считать плотность фраз из нескольких слов"
+  - "найти места, где ключ сбивается в кучу"

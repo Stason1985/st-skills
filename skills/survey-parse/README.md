@@ -15,7 +15,7 @@
 ## Установка
 
 ```bash
-cp -r survey-parse ~/.spru/skills/
+cp -r survey-parse ~/.agents/skills/
 python3 survey-parse/scripts/survey_parse.py --self-test
 ```
 

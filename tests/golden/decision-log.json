@@ -1,0 +1,12 @@
+{
+  "skill": "decision-log",
+  "entry": "decision_log.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "9d4523e8fb4ab13f50558534d42a612d084bd556dbef3a6c45212f42fab761f3",
+  "expect_stdout_lines": 7,
+  "expect_stderr_empty": true,
+  "snapshot": "Записей: 2\n  2026-01-15 · срок — Средний темп\n  2026-02-01 · срок — Быстрый темп\n\nИстория по ключу «срок»: записей 2\n  2026-01-15 — Средний темп (Стас)\n  2026-02-01 — Быстрый темп (Стас)"
+}

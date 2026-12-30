@@ -1,0 +1,31 @@
+name: landing-composer
+version: 0.1.0
+summary: "Landing Composer — сборка лендинга из брифа"
+description: "Собирает одностраничный лендинг из брифа (ключ: значение): hero → обещание → доказательства → как работает → что входит → тарифы → FAQ → форма с одним полем. Keywords: landing page generator, лендинг, посадочная страница, бриф, html. Keywords:…"
+modes:
+  - cli
+  - npm
+  - mcp
+read_only: true
+network: false
+dry_run: true
+npm_package: "landing-composer-spru"
+script: "_selftest.py"
+input_schema:
+  type: object
+  properties:
+    input:
+      type: string
+    demo:
+      type: boolean
+    text:
+      type: string
+output_schema:
+  type: object
+  required: []
+  properties: {}
+exit_codes:
+  ok: 0
+  data_error: 1
+  runtime_error: 2
+  contract_error: 3

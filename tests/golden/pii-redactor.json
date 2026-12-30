@@ -1,0 +1,12 @@
+{
+  "skill": "pii-redactor",
+  "entry": "pii_redactor.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "1206338e9622ccf896157705396f9ad125b38e49578903a144f9407e300e2a9d",
+  "expect_stdout_lines": 14,
+  "expect_stderr_empty": true,
+  "snapshot": "# Персональные данные\n\nНайдено совпадений: 6\n\n| Тип | Значение | Позиция |\n|---|---|---|\n| телефон | +7 (978) 843-36-42 | 35 |\n| e-mail | ivan@example.com | 61 |\n| паспорт РФ | 45 12 345678 | 87 |\n| ИНН | 7707083893 | 105 |\n| номер карты | 4276 3800 1234 5678 | 123 |\n| адрес | ул. Ленина д. 12 | 151 |\n\n**Режим: detect**"
+}

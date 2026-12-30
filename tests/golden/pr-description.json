@@ -1,0 +1,12 @@
+{
+  "skill": "pr-description",
+  "entry": "pr_description.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "49a6265edccf4c65c7cfd1cb215607782c1c8af9e4093799a15e77ffd1cc2107",
+  "expect_stdout_lines": 29,
+  "expect_stderr_empty": true,
+  "snapshot": "# szhmi-example\n\nПример пакета для проверки сборки описания\n\n## Назначение\n\nПример пакета для проверки сборки описания\n\n## Возможности\n\n- первая возможность\n- вторая возможность\n- третья возможность\n\n## Установка\n\n```bash\npip install szhmi-example\n```\n\n## Использование\n\n```bash\nexample --help\n```\n\n## Лицензия\n\nMIT"
+}

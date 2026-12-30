@@ -10,18 +10,18 @@
     python3 frontend_ui.py --html '<html>...</html>'
 """
 from __future__ import annotations
-
-import argparse
-import json
-import re
-from html.parser import HTMLParser
-from pathlib import Path
 import sys as _sys
 if "--self-test" in _sys.argv:
     import os as _os
     _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
     from _selftest import run_self_test
     raise SystemExit(run_self_test(__file__))
+
+import argparse
+import json
+import re
+from html.parser import HTMLParser
+from pathlib import Path
 
 SEV_ORDER = {"critical": 0, "high": 1, "medium": 2, "low": 3}
 

@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """brand-system: дизайн-токены из референсов и брифа."""
-import argparse, json, re, sys
-from pathlib import Path
 import sys as _sys
 if "--self-test" in _sys.argv:
     import os as _os
     _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
     from _selftest import run_self_test
     raise SystemExit(run_self_test(__file__))
+import argparse, json, re, sys
+from pathlib import Path
 def hex_to_hsl(h):
     h=h.strip().lstrip("#")
     if len(h)==3: h="".join(c*2 for c in h)
@@ -71,3 +71,10 @@ def main():
         print("Записано: %s"%p)
     return 0
 if __name__=="__main__": sys.exit(main())
+
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))

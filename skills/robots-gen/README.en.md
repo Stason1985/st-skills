@@ -14,7 +14,7 @@ S.T. skill from the "Сайт и SEO" block (web).
 ## Install
 
 ```bash
-cp -r robots-gen ~/.spru/skills/
+cp -r robots-gen ~/.agents/skills/
 python3 robots-gen/scripts/robots_gen.py --self-test
 ```
 

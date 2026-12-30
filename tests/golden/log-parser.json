@@ -1,0 +1,12 @@
+{
+  "skill": "log-parser",
+  "entry": "log_parser.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "b6af4a3d125a7c36699e727fb28c3bb1fa5f72600f219fed13aaf67e87009be1",
+  "expect_stdout_lines": 25,
+  "expect_stderr_empty": true,
+  "snapshot": "Демо: разбор лога сервиса\nСтрок в логе: 8\nС уровнем: 8, ошибок (ERROR+FATAL): 4\n\nУровни:\n  FATAL    1\n  ERROR    3\n  WARN     1\n  INFO     3\n\nЧастые сообщения:\n      2  request id=N handled in Nms\n      2  timeout calling api.example.com after Ns\n      2  database connection lost\n      1  service started on port N\n      1  queue depth N near limit\n\nТаймлайн:\n  2026-01-15 10  ##### 5\n  2026-01-15 11  ### 3\n\nПоследние строки:\n  [2026-01-15 11:00:00] INFO: request id=1002 handled in 9ms\n  [2026-01-15 11:04:20] FATAL: database connection lost\n  [2026-01-15 11:05:00] ERROR: database connection lost"
+}

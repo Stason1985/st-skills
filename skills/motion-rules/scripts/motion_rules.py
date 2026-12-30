@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """motion-rules: токены и правила анимации интерфейса."""
-import argparse, json, sys
 import sys as _sys
 if "--self-test" in _sys.argv:
     import os as _os
     _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
     from _selftest import run_self_test
     raise SystemExit(run_self_test(__file__))
+import argparse, json, sys
 TOKENS={"--dur-fast":"120ms","--dur-base":"200ms","--dur-slow":"320ms","--dur-scene":"600ms",
  "--ease-out":"cubic-bezier(0.16,1,0.3,1)","--ease-in-out":"cubic-bezier(0.65,0,0.35,1)",
  "--ease-spring":"cubic-bezier(0.34,1.56,0.64,1)"}
@@ -40,3 +40,10 @@ def main():
     print("\nОбщее: анимировать 1–2 свойства, не layout-свойства, уважать prefers-reduced-motion.")
     return 0
 if __name__=="__main__": sys.exit(main())
+
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))

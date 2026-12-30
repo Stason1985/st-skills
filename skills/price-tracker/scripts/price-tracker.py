@@ -10,6 +10,12 @@
 Сеть используется только по явному флагу --check; режим --demo полностью оффлайн.
 """
 from __future__ import annotations
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))
 
 import argparse
 import csv
@@ -18,12 +24,6 @@ import re
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
-import sys as _sys
-if "--self-test" in _sys.argv:
-    import os as _os
-    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-    from _selftest import run_self_test
-    raise SystemExit(run_self_test(__file__))
 
 PRICE_RE = re.compile(r"(\d[\d\s ]{2,})\s*(₽|руб|р\.|USD|EUR|\$)?", re.I)
 DEMO_LINKS = [

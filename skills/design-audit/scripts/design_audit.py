@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """design-audit: ищет типичные «AI-паттерны» дизайна в HTML/CSS."""
-import argparse, json, re, sys
-from pathlib import Path
 import sys as _sys
 if "--self-test" in _sys.argv:
     import os as _os
     _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
     from _selftest import run_self_test
     raise SystemExit(run_self_test(__file__))
+import argparse, json, re, sys
+from pathlib import Path
 
 RULES = {
  "gradient-text":("high","Градиентный текст (background-clip:text)"),
@@ -63,6 +63,12 @@ def main():
     ap.add_argument("--fail-on",choices=["none","low","medium","high"],default="none")
     a=ap.parse_args()
     demo="""<html><head><style>
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))
 h1{background:linear-gradient(90deg,#f00,#00f);-webkit-background-clip:text;background-clip:text}
 .card{backdrop-filter:blur(12px);border-radius:32px;box-shadow:0 4px 20px #0001}
 p{font-size:10px}</style></head><body>

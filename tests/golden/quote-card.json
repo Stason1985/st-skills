@@ -1,0 +1,12 @@
+{
+  "skill": "quote-card",
+  "entry": "quote_card.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "ed1399a457ce8765f7802901b06b2130f7c290a86fb82b421f01a69b3b01c57a",
+  "expect_stdout_lines": 38,
+  "expect_stderr_empty": true,
+  "snapshot": "# Карточка цитаты\n\nПалитра: dark (фон #0B1220, текст #F5F7FA)\nКонтраст: 17.45:1 — норма\nКегль: 48 (запрошено 48), строк: 3 из 6\n\n## Разбивка\n\n1. Квартира с видом на город — это не про\n2. площадь, а про перспективу, которую вы\n3. будете видеть каждое утро.\n\n## JSON-макет\n\n{\n  \"text\": \"Квартира с видом на город — это не про площадь, а про перспективу,\\nкоторую вы будете видеть каждое утро.\",\n  \"lines\": [\n    \"Квартира с видом на город — это не про\",\n    \"площадь, а про перспективу, которую вы\",\n    \"будете видеть каждое утро.\"\n  ],\n  \"line_count\": 3,\n  \"width_chars\": 40,\n  \"font_size\": 48,\n  \"requested_font_size\": 48,\n  \"max_lines\": 6,\n  \"palette\": \"dark\",\n  \"colors\": {\n    \"bg\": \"#0B1220\",\n    \"fg\": \"#F5F7FA\",\n    \"accent\": \"#F2C200\"\n  },\n  \"contrast_ratio\": 17.45,\n  \"contrast_ok\": true,\n  \"height_estimate_px\": 186,\n  \"author_slot\": true,\n  \"author\": \"\"\n}"
+}

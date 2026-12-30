@@ -1,0 +1,12 @@
+{
+  "skill": "json-schema-gen",
+  "entry": "json_schema_gen.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "a27358a44136ee2199f742c525f31408070c0f3e36cc46c59ff5bfdf845d7a43",
+  "expect_stdout_lines": 46,
+  "expect_stderr_empty": true,
+  "snapshot": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"id\": {\n      \"type\": \"integer\"\n    },\n    \"title\": {\n      \"type\": \"string\"\n    },\n    \"price\": {\n      \"type\": \"integer\"\n    },\n    \"active\": {\n      \"type\": \"boolean\"\n    },\n    \"tags\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"string\"\n      }\n    },\n    \"owner\": {\n      \"type\": \"object\",\n      \"properties\": {\n        \"name\": {\n          \"type\": \"string\"\n        },\n        \"phone\": {\n          \"type\": \"string\"\n        }\n      },\n      \"required\": [\n        \"name\",\n        \"phone\"\n      ]\n    }\n  },\n  \"required\": [\n    \"id\",\n    \"title\",\n    \"price\",\n    \"active\",\n    \"tags\",\n    \"owner\"\n  ]\n}"
+}

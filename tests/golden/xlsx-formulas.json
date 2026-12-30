@@ -1,0 +1,12 @@
+{
+  "skill": "xlsx-formulas",
+  "entry": "xlsx_formulas.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "e6328c0344b4b84fcd747209c0da2f421ec0ac6fdc0d1f5fd866c5372348311e",
+  "expect_stdout_lines": 1,
+  "expect_stderr_empty": true,
+  "snapshot": "Книга записана: book.xlsx"
+}

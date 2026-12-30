@@ -14,7 +14,7 @@
 ## Установка
 
 ```bash
-cp -r json-schema-gen ~/.spru/skills/
+cp -r json-schema-gen ~/.agents/skills/
 python3 json-schema-gen/scripts/json_schema_gen.py --self-test
 ```
 

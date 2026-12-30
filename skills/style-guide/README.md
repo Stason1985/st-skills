@@ -15,7 +15,7 @@
 ## Установка
 
 ```bash
-cp -r style-guide ~/.spru/skills/
+cp -r style-guide ~/.agents/skills/
 python3 style-guide/scripts/style_guide.py --self-test
 ```
 

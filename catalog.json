@@ -1,0 +1,4940 @@
+{
+  "version": "1.1.0",
+  "generated": "auto",
+  "count": 86,
+  "skills": [
+    {
+      "name": "ad-copy",
+      "slug": "ad-copy",
+      "task": "Ad Copy — тексты объявлений",
+      "description": "Собирает текст из данных объекта: цена, площадь, адрес, особенности, телефон, домен. Применяй, когда написать объявление под конкретную площадку. Keywords: объявление, рекламный текст, avito, telegram, пост.",
+      "triggers": [
+        "написать объявление под конкретную площадку",
+        "получить несколько вариантов текста",
+        "проверить текст на запрещённые формулировки"
+      ],
+      "capabilities": [
+        "Пять форматов: telegram, avito, instagram, short, call",
+        "Собирает текст из данных объекта: цена, площадь, адрес, особенности, телефон, домен",
+        "Соблюдает лимит длины для каждого формата",
+        "Проверяет запрещённые слова и личные местоимения в тексте",
+        "Код выхода 2, если в варианте есть нарушения"
+      ],
+      "block": "content",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "ad-copy-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/ad-copy/mcp",
+        "page": "https://st-skills.ru/skills/ad-copy/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/ad-copy"
+      }
+    },
+    {
+      "name": "anomaly-scan",
+      "slug": "anomaly-scan",
+      "task": "Сканер аномалий (anomaly-scan)",
+      "description": "Ищет аномалии в CSV: выбросы в числовых колонках, редкие значения, пропуски, дубликаты строк и несогласованные форматы. Используй, когда выгрузка из CRM или кабинета содержит мусор и выбросы. Keywords: аномалии, выбросы, csv, дубликаты, пропуски.…",
+      "triggers": [
+        "выгрузка из CRM или кабинета содержит мусор и выбросы",
+        "нужно понять, какие строки требуют ручной проверки",
+        "подготовка данных к загрузке или анализу"
+      ],
+      "capabilities": [],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "anomaly-scan-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/anomaly-scan/mcp",
+        "page": "https://st-skills.ru/skills/anomaly-scan/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/anomaly-scan"
+      }
+    },
+    {
+      "name": "api-client-gen",
+      "slug": "api-client-gen",
+      "task": "API Client Gen — генератор клиента",
+      "description": "Читает OpenAPI 3 в JSON и собирает операции с параметрами. Применяй, когда получить клиент по готовой спецификации. Keywords: openapi, клиент api, python, эндпоинты.",
+      "triggers": [
+        "получить клиент по готовой спецификации",
+        "посмотреть список эндпоинтов API",
+        "заменить рукописный HTTP-клиент"
+      ],
+      "capabilities": [
+        "Читает OpenAPI 3 в JSON и собирает операции с параметрами",
+        "Переводит имена операций в snake_case для имён методов",
+        "Печатает список эндпоинтов без генерации кода",
+        "Создаёт модуль или пакет с клиентом на urllib.request",
+        "Код генерируется без внешних зависимостей"
+      ],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "api-client-gen-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/api-client-gen/mcp",
+        "page": "https://st-skills.ru/skills/api-client-gen/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/api-client-gen"
+      }
+    },
+    {
+      "name": "blog-outline",
+      "slug": "blog-outline",
+      "task": "Blog Outline — каркас статьи",
+      "description": "Собирает каркас статьи: заголовки, подпункты и распределение слов по блокам. Keywords: структура статьи, оглавление, seo, план текста.",
+      "triggers": [
+        "собирает структуру статьи: заголовки, подпункты и распределение слов по блокам на основе темы и ключевых слов."
+      ],
+      "capabilities": [
+        "`-h, --help show this help message and exit`",
+        "`--topic TOPIC тема статьи`",
+        "`--keywords KEYWORDS ключевые слова через запятую`",
+        "`--sections SECTIONS число разделов (3-7)`",
+        "`--total-words TOTAL_WORDS`",
+        "`--input INPUT JSON-файл с полями topic, keywords, sections,`"
+      ],
+      "block": "web",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "blog-outline-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/blog-outline/mcp",
+        "page": "https://st-skills.ru/skills/blog-outline/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/blog-outline"
+      }
+    },
+    {
+      "name": "brand-system",
+      "slug": "brand-system",
+      "task": "Brand System — дизайн-токены бренда",
+      "description": "Собирает из референсов набор дизайн-токенов: палитра с выбором основного цвета по контрасту, типографическая шкала, шаг отступов, радиусы, тени. Keywords: design tokens, brand system, палитра, типографика, css variables.",
+      "triggers": [],
+      "capabilities": [],
+      "block": "design",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "brand-system-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/brand-system/mcp",
+        "page": "https://st-skills.ru/skills/brand-system/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/brand-system"
+      }
+    },
+    {
+      "name": "browser-check",
+      "slug": "browser-check",
+      "task": "Browser Check — проверка веб-флоу по снапшотам",
+      "description": "Проверяет пользовательский сценарий по локальным HTML-снапшотам: текст, селектор, отсутствие элемента, поля формы. Keywords: browser, flow, test, snapshot, smoke, проверка. Keywords: browser, flow, test, snapshot, smoke.",
+      "triggers": [],
+      "capabilities": [],
+      "block": "video",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "browser-check-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/browser-check/mcp",
+        "page": "https://st-skills.ru/skills/browser-check/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/browser-check"
+      }
+    },
+    {
+      "name": "budget-check",
+      "slug": "budget-check",
+      "task": "Budget Check — сверка бюджета",
+      "description": "Сравнивает план и факт по бюджету из CSV: отклонения, итоги, перерасход. Keywords: бюджет, план-факт, csv, отчёт.",
+      "triggers": [
+        "сравнивает план и факт по бюджету из CSV: отклонения по статьям, итоги, перерасход и недобор, отчёт в Markdown."
+      ],
+      "capabilities": [
+        "`-h, --help show this help message and exit`",
+        "`--input INPUT, -i INPUT`",
+        "`--tolerance TOLERANCE, -t TOLERANCE`",
+        "`--json`",
+        "`--out OUT файл для отчёта`",
+        "`--demo`"
+      ],
+      "block": "ops",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "budget-check-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/budget-check/mcp",
+        "page": "https://st-skills.ru/skills/budget-check/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/budget-check"
+      }
+    },
+    {
+      "name": "cohort-lite",
+      "slug": "cohort-lite",
+      "task": "Когорты (лайт) (cohort-lite)",
+      "description": "Считает когорты по дате регистрации и удержание по периодам: таблица «месяц когорты × период» с долями активных. Используй, когда есть выгрузка с датой регистрации и датой активности. Keywords: когорты, удержание, retention, когортный анализ.…",
+      "triggers": [
+        "есть выгрузка с датой регистрации и датой активности",
+        "нужно понять, удерживаются ли новые пользователи после первого месяца",
+        "готовится короткий раздел отчёта по удержанию"
+      ],
+      "capabilities": [],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "cohort-lite-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/cohort-lite/mcp",
+        "page": "https://st-skills.ru/skills/cohort-lite/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/cohort-lite"
+      }
+    },
+    {
+      "name": "cold-call-script",
+      "slug": "cold-call-script",
+      "task": "Скрипт холодного звонка (cold-call-script)",
+      "description": "Генерирует скрипт холодного звонка под сегмент: структура разговора, вопросы, ветки от возражений и follow-up-касания. Используй, когда нужно выполнить задачу из блока «Лиды и продажи». Keywords: скрипт звонка, холодные звонки, продажи. Keywords:…",
+      "triggers": [
+        "нужен скрипт для обзвона базы",
+        "звонящий теряется на возражении «дорого» или «не интересно»",
+        "нужен план follow-up после первого касания"
+      ],
+      "capabilities": [],
+      "block": "lead",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "cold-call-script-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/cold-call-script/mcp",
+        "page": "https://st-skills.ru/skills/cold-call-script/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/cold-call-script"
+      }
+    },
+    {
+      "name": "cold-email",
+      "slug": "cold-email",
+      "task": "Холодная рассылка RU",
+      "description": "Cold email outreach copy in Russian: three variants of one email. Применяй, когда просят написать холодное письмо, письмо незнакомому клиенту, аутрич или follow-up. Keywords: cold email, cold outreach, prospecting, lead email, first contact.",
+      "triggers": [
+        "Просят написать холодное письмо, письмо незнакомому клиенту, аутрич или follow-up.",
+        "Нужно три варианта одного письма: короткое, среднее и с мягким CTA.",
+        "Проверяют черновик перед рассылкой: CTA, стоп-фразы, спам-маркеры.",
+        "В данных не хватает фактов (цена, имя, кейс) — нужны плейсхолдеры, а не выдумки."
+      ],
+      "capabilities": [],
+      "block": "lead",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "cold-email-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/cold-email/mcp",
+        "page": "https://st-skills.ru/skills/cold-email/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/cold-email"
+      }
+    },
+    {
+      "name": "competitor-deep-dive",
+      "slug": "competitor-deep-dive",
+      "task": "Competitor Deep Dive — углублённый разбор конкурентов",
+      "description": "Единая нормализация входа: CSV (длинный формат). Применяй, когда нужно разобрать конкурентов в цифрах, а не в общих словах. Keywords: конкуренты, сравнение, excel, цены, доля рынка.",
+      "triggers": [
+        "нужно разобрать конкурентов в цифрах, а не в общих словах;",
+        "готовится сводка для партнёра, инвестора или внутреннего решения;",
+        "цифры должны быть в таблице, которую можно открыть в Excel и проверить;",
+        "нужно сначала снять цифры, а потом делать выводы — скрипт не придумывает данных."
+      ],
+      "capabilities": [
+        "Единая нормализация входа: CSV (длинный формат) и JSON",
+        "Сводная таблица: выручка, рост, цена, ценовой индекс, объём, доля",
+        "Динамика по периодам с ростом к предыдущему периоду и индексом к первому",
+        "Отклонения от медианы рынка: выручка, цена, объём, доля в п.п.",
+        "Ценовой индекс (медиана = 100) и автоматические ценовые ниши",
+        "TSV-таблицы: числа в колонках, открываются в Excel без настроек"
+      ],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "competitor-deep-dive-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/competitor-deep-dive/mcp",
+        "page": "https://st-skills.ru/skills/competitor-deep-dive/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/competitor-deep-dive"
+      }
+    },
+    {
+      "name": "correlation-scan",
+      "slug": "correlation-scan",
+      "task": "Correlation Scan — корреляции в CSV",
+      "description": "Определяет числовые колонки и отбрасывает текстовые. Применяй, когда найти взаимосвязанные показатели в выгрузке. Keywords: корреляция, csv, статистика, признаки.",
+      "triggers": [
+        "найти взаимосвязанные показатели в выгрузке",
+        "проверить, влияет ли один столбец на другой",
+        "подготовить отчёт по корреляциям"
+      ],
+      "capabilities": [
+        "Определяет числовые колонки и отбрасывает текстовые",
+        "Считает коэффициент Пирсона для каждой пары числовых колонок",
+        "Ранжирует пары по модулю корреляции",
+        "Применяет порог сильной связи и минимальное число строк",
+        "Выводит Markdown-таблицу или JSON"
+      ],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "correlation-scan-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/correlation-scan/mcp",
+        "page": "https://st-skills.ru/skills/correlation-scan/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/correlation-scan"
+      }
+    },
+    {
+      "name": "data-dictionary",
+      "slug": "data-dictionary",
+      "task": "Словарь данных",
+      "description": "определение типа колонки: int, float, money, date, bool, text. Применяй, когда задача из блока «Данные и аналитика»: словарь данных. Keywords: словарь данных, описание полей, схема.",
+      "triggers": [
+        "задача из блока «Данные и аналитика»: словарь данных;",
+        "вход — локальный файл, сеть и API-ключи не нужны;",
+        "нужно понятное объяснение и код выхода, а не «магия» без отчёта."
+      ],
+      "capabilities": [
+        "определение типа колонки: int, float, money, date, bool, text",
+        "минимум, максимум, среднее по числовым колонкам",
+        "доля и количество пропусков, число уникальных значений",
+        "частые значения и список пустых колонок",
+        "вывод в JSON и запись в файл"
+      ],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "data-dictionary-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/data-dictionary/mcp",
+        "page": "https://st-skills.ru/skills/data-dictionary/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/data-dictionary"
+      }
+    },
+    {
+      "name": "decision-log",
+      "slug": "decision-log",
+      "task": "Decision Log — журнал решений",
+      "description": "Ведёт журнал решений в JSONL: контекст, варианты, решение, владелец, дата. Keywords: журнал решений, jsonl, история.",
+      "triggers": [
+        "ведёт журнал решений в JSONL: контекст, варианты, решение, владелец и дата; показывает историю по ключу и находит конфликтующие записи."
+      ],
+      "capabilities": [
+        "`-h, --help show this help message and exit`",
+        "`--log LOG, -l LOG файл журнала`",
+        "`--key KEY, -k KEY ключ решения`",
+        "`--context CONTEXT контекст`",
+        "`--option OPTION вариант (можно повторять)`",
+        "`--decision DECISION, -d DECISION`"
+      ],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "decision-log-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/decision-log/mcp",
+        "page": "https://st-skills.ru/skills/decision-log/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/decision-log"
+      }
+    },
+    {
+      "name": "deliverability",
+      "slug": "deliverability",
+      "task": "Deliverability — SPF, DKIM, DMARC и риск баунса",
+      "description": "Офлайн-аудит почтовой доставляемости: разбор SPF/DKIM/DMARC, оценка риска баунса, план исправлений. Keywords: email, spf, dkim, dmarc, bounce, доставляемость. Keywords: email, spf, dkim, dmarc, bounce.",
+      "triggers": [],
+      "capabilities": [],
+      "block": "design",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "deliverability-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/deliverability/mcp",
+        "page": "https://st-skills.ru/skills/deliverability/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/deliverability"
+      }
+    },
+    {
+      "name": "demand-trends",
+      "slug": "demand-trends",
+      "task": "Demand Trends — спрос, тренд, прогноз",
+      "description": "Тренд по методу наименьших квадратов с наклоном за период. Применяй, когда нужно понять, как меняется спрос: тренд, сезонность, отклонения и прогноз. Keywords: спрос, тренды, сезонность, прогноз спроса.",
+      "triggers": [
+        "нужно понять, как меняется спрос: тренд, сезонность, отклонения и прогноз;",
+        "готовится план продаж или производства и нужна ожидаемая кривая спроса;",
+        "есть помесячная выгрузка продаж или активности, и её надо разложить по частям;",
+        "нужно честно сказать, где рост, где спад и когда ждать пик."
+      ],
+      "capabilities": [
+        "Тренд по методу наименьших квадратов с наклоном за период",
+        "Сезонность: среднее отклонение по позиции внутри цикла (длина настраивается)",
+        "Отклонение факта от тренда в абсолюте и в процентах",
+        "Индекс к среднему и сезонный индекс по каждому периоду",
+        "Волатильность и среднее абсолютное отклонение",
+        "Прогноз на N периодов: тренд + сезонная поправка"
+      ],
+      "block": "market",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "demand-trends-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/demand-trends/mcp",
+        "page": "https://st-skills.ru/skills/demand-trends/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/demand-trends"
+      }
+    },
+    {
+      "name": "design-audit",
+      "slug": "design-audit",
+      "task": "Design Audit — ревью вёрстки на «AI-паттерны»",
+      "description": "Находит в HTML/CSS типичные признаки сгенерированного дизайна: градиентный текст, glassmorphism, пустые секции, одинаковые CTA, стены одинаковых карточек, теневой спам. Keywords: design audit, html linter, ui review, вёрстка, проверка лендинга.",
+      "triggers": [],
+      "capabilities": [],
+      "block": "web",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "design-audit-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/design-audit/mcp",
+        "page": "https://st-skills.ru/skills/design-audit/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/design-audit"
+      }
+    },
+    {
+      "name": "doc-extract",
+      "slug": "doc-extract",
+      "task": "Doc Extract — документы в markdown + оценка токенов",
+      "description": "Извлекает текст и структуру из PDF, DOCX, XLSX, PPTX, TXT, MD и HTML (только стандартная библиотека), отдаёт markdown и детерминированную оценку. Keywords: pdf to markdown, docx extract, document parsing, токены, контекст.",
+      "triggers": [],
+      "capabilities": [],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "doc-extract-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/doc-extract/mcp",
+        "page": "https://st-skills.ru/skills/doc-extract/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/doc-extract"
+      }
+    },
+    {
+      "name": "docx-writer",
+      "slug": "docx-writer",
+      "task": "DOCX Writer — сборка документа",
+      "description": "Распознаёт заголовки, абзацы, маркированные списки, цитаты и блоки кода. Применяй, когда собрать DOCX из готового текста. Keywords: docx, word, документ, отчёт docx.",
+      "triggers": [
+        "собрать DOCX из готового текста",
+        "проверить структуру документа перед сборкой",
+        "оформить КП или отчёт в Word"
+      ],
+      "capabilities": [
+        "Распознаёт заголовки, абзацы, маркированные списки, цитаты и блоки кода",
+        "Собирает валидный .docx через zipfile и XML без сторонних библиотек",
+        "Печатает структуру документа и выходит, не создавая файл",
+        "Задаёт заголовок документа отдельным параметром",
+        "Проверяет, что результат открывается как zip-архив с нужными частями"
+      ],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "docx-writer-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/docx-writer/mcp",
+        "page": "https://st-skills.ru/skills/docx-writer/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/docx-writer"
+      }
+    },
+    {
+      "name": "expense-categorize",
+      "slug": "expense-categorize",
+      "task": "Expense Categorize — разбор расходов",
+      "description": "Разносит расходы из CSV по категориям, суммирует, отмечает нераспознанные. Keywords: расходы, csv, категории, отчёт.",
+      "triggers": [
+        "разносит расходы из CSV по категориям по правилам-ключам, суммирует по категориям, отмечает нераспознанные строки и даёт отчёт."
+      ],
+      "capabilities": [
+        "`-h, --help show this help message and exit`",
+        "`--input INPUT, -i INPUT`",
+        "`--rules RULES JSON с правилами категорий`",
+        "`--out OUT файл для отчёта`",
+        "`--json`",
+        "`--demo`"
+      ],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "expense-categorize-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/expense-categorize/mcp",
+        "page": "https://st-skills.ru/skills/expense-categorize/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/expense-categorize"
+      }
+    },
+    {
+      "name": "fact-check-lite",
+      "slug": "fact-check-lite",
+      "task": "Fact Check Lite — проверка фактов",
+      "description": "Извлекает факты с числами и единицами измерения, распознаёт сокращения млн, тыс, %. Применяй, когда проверить текст перед публикацией. Keywords: проверка фактов, фактчекинг, цифры в тексте.",
+      "triggers": [
+        "проверить текст перед публикацией",
+        "сверить числа в тексте с источником",
+        "найти абсолютные формулировки"
+      ],
+      "capabilities": [
+        "Извлекает факты с числами и единицами измерения, распознаёт сокращения млн, тыс, %",
+        "Ищет абсолютные формулировки: «гарантированно», «лучший», «самый», «100 %»",
+        "Сравнивает значения фактов с числами из локального файла-источника",
+        "Помечает числа без единицы и ссылки без указания источника",
+        "Выводит отчёт в Markdown или JSON, код выхода 2 при найденных замечаниях"
+      ],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "fact-check-lite-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/fact-check-lite/mcp",
+        "page": "https://st-skills.ru/skills/fact-check-lite/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/fact-check-lite"
+      }
+    },
+    {
+      "name": "ffmpeg-recipe",
+      "slug": "ffmpeg-recipe",
+      "task": "Команды ffmpeg",
+      "description": "задачи: scale, crop, concat, audio, thumbnail, watermark, subtitles, web, gif, reels, trim. Применяй, когда задача из блока «Видео и монтаж»: команды ffmpeg. Keywords: ffmpeg, монтаж, склейка, конвертация видео.",
+      "triggers": [
+        "задача из блока «Видео и монтаж»: команды ffmpeg;",
+        "вход — локальный файл, сеть и API-ключи не нужны;",
+        "нужно понятное объяснение и код выхода, а не «магия» без отчёта."
+      ],
+      "capabilities": [
+        "задачи: scale, crop, concat, audio, thumbnail, watermark, subtitles, web, gif, reels, trim",
+        "экранирование путей и аргументов",
+        "готовый JSON с командой и параметрами",
+        "вывод команды в stdout или запись в файл"
+      ],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "ffmpeg-recipe-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/ffmpeg-recipe/mcp",
+        "page": "https://st-skills.ru/skills/ffmpeg-recipe/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/ffmpeg-recipe"
+      }
+    },
+    {
+      "name": "forecast-simple",
+      "slug": "forecast-simple",
+      "task": "Простой прогноз ряда",
+      "description": "методы: linear (МНК), moving (скользящее среднее), exp (сглаживание). Применяй, когда задача из блока «Данные и аналитика»: простой прогноз ряда. Keywords: прогноз, forecast, сценарии, выручка.",
+      "triggers": [
+        "задача из блока «Данные и аналитика»: простой прогноз ряда;",
+        "вход — локальный файл, сеть и API-ключи не нужны;",
+        "нужно понятное объяснение и код выхода, а не «магия» без отчёта."
+      ],
+      "capabilities": [
+        "методы: linear (МНК), moving (скользящее среднее), exp (сглаживание)",
+        "доверительный интервал для линейного тренда",
+        "MAPE на отложенной выборке (последние две точки)",
+        "вывод в JSON и запись в файл"
+      ],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "forecast-simple-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/forecast-simple/mcp",
+        "page": "https://st-skills.ru/skills/forecast-simple/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/forecast-simple"
+      }
+    },
+    {
+      "name": "frontend-ui",
+      "slug": "frontend-ui",
+      "task": "Frontend UI — разбор интерфейса и доступность",
+      "description": "--strict — ненулевой код возврата при критичных находках. Keywords: frontend, accessibility, a11y, html, css.",
+      "triggers": [],
+      "capabilities": [
+        "`--strict` — ненулевой код возврата при критичных находках.",
+        "`--json` — машинный отчёт.",
+        "`--demo` — оффлайн-пример на встроенном HTML."
+      ],
+      "block": "web",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "frontend-ui-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/frontend-ui/mcp",
+        "page": "https://st-skills.ru/skills/frontend-ui/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/frontend-ui"
+      }
+    },
+    {
+      "name": "glossary",
+      "slug": "glossary",
+      "task": "Glossary — глоссарий терминов",
+      "description": "Находит аббревиатуры вида «ДДУ» и термины из списка пользователя. Применяй, когда расшифровать сокращения в документе. Keywords: глоссарий, термины, определения, словарь.",
+      "triggers": [
+        "расшифровать сокращения в документе",
+        "собрать словарь терминов по тексту",
+        "найти термины без определений"
+      ],
+      "capabilities": [
+        "Находит аббревиатуры вида «ДДУ» и термины из списка пользователя",
+        "Считает частоту без учёта регистра",
+        "Ищет определения рядом: «Термин: определение» и в скобках",
+        "Отсеивает термины с частотой ниже --min-count",
+        "Выводит Markdown-таблицу или JSON"
+      ],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "glossary-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/glossary/mcp",
+        "page": "https://st-skills.ru/skills/glossary/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/glossary"
+      }
+    },
+    {
+      "name": "growth-plan-fast",
+      "slug": "growth-plan-fast",
+      "task": "Growth Plan Fast — план достижения цели за минимальный срок",
+      "description": "Разрыв с целью и текущая недельная выручка. Применяй, когда нужен план достижения целевых цифр за минимальный срок. Keywords: план роста, продвижение, romi, ltv, цель.",
+      "triggers": [
+        "нужен план достижения целевых цифр за минимальный срок;",
+        "есть бюджет по каналам и текущая выручка, а цель не закрывается;",
+        "нужно посчитать недельный прогноз, разрыв с целью, CAC, ROMI, LTV и окупаемость;",
+        "нужно понять, в какой канал вложить деньги первым и когда цель будет достигнута."
+      ],
+      "capabilities": [
+        "Разрыв с целью и текущая недельная выручка",
+        "Распределение бюджета по каналам по убыванию отдачи (ROMI)",
+        "Насыщение канала: потолок лидов и затухание отдачи при росте бюджета",
+        "Понедельный прогноз: бюджет, лиды, сделки, выручка, накопление, разрыв",
+        "Экономика: CAC, ROMI, LTV, LTV/CAC, окупаемость CAC",
+        "Риски: недостижимость цели, перебор бюджета, низкий ROMI, слабый LTV/CAC"
+      ],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "growth-plan-fast-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/growth-plan-fast/mcp",
+        "page": "https://st-skills.ru/skills/growth-plan-fast/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/growth-plan-fast"
+      }
+    },
+    {
+      "name": "interview-notes",
+      "slug": "interview-notes",
+      "task": "Interview Notes — конспект интервью",
+      "description": "Разбирает запись интервью на вопросы и ответы, выделяет цитаты и задачи. Keywords: интервью, заметки, цитаты, задачи.",
+      "triggers": [
+        "разбирает сырую запись интервью на вопросы и ответы, выделяет цитаты, договорённости и задачи, собирает список уточняющих вопросов."
+      ],
+      "capabilities": [
+        "`-h, --help show this help message and exit`",
+        "`--text TEXT файл с расшифровкой`",
+        "`--input INPUT синоним --text`",
+        "`--out OUT файл с конспектом`",
+        "`--json`",
+        "`--demo`"
+      ],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "interview-notes-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/interview-notes/mcp",
+        "page": "https://st-skills.ru/skills/interview-notes/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/interview-notes"
+      }
+    },
+    {
+      "name": "invoice-gen",
+      "slug": "invoice-gen",
+      "task": "Генератор счёта (invoice-gen)",
+      "description": "Формирует счёт и КП по позициям: нумерация строк, суммы, НДС, итог, реквизиты — в Markdown, HTML и JSON. Используй, когда нужен счёт или коммерческое предложение по списку услуг. Keywords: счёт, invoice, акт, шаблон документа. Keywords: счёт,…",
+      "triggers": [
+        "нужен счёт или коммерческое предложение по списку услуг",
+        "позиции приходят из таблицы или CSV",
+        "надо проверить арифметику итогов до отправки"
+      ],
+      "capabilities": [],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "invoice-gen-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/invoice-gen/mcp",
+        "page": "https://st-skills.ru/skills/invoice-gen/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/invoice-gen"
+      }
+    },
+    {
+      "name": "json-schema-gen",
+      "slug": "json-schema-gen",
+      "task": "Генератор JSON Schema (json-schema-gen)",
+      "description": "Строит JSON Schema из примера JSON или из шапки CSV и проверяет данные по этой схеме, подсвечивая несовпадения типов и обязательность полей. Используй, когда нужно выполнить задачу из блока «Разработка». Keywords: json schema, схема json,…",
+      "triggers": [
+        "нужно описать формат ответа API или выгрузки",
+        "есть CSV с шапкой, а нужен контракт по полям",
+        "данные надо проверить по схеме до загрузки"
+      ],
+      "capabilities": [],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "json-schema-gen-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/json-schema-gen/mcp",
+        "page": "https://st-skills.ru/skills/json-schema-gen/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/json-schema-gen"
+      }
+    },
+    {
+      "name": "keyword-density",
+      "slug": "keyword-density",
+      "task": "Плотность ключевых слов (keyword-density)",
+      "description": "Считает плотность ключевых слов и фраз в тексте: частотность, число употреблений, переспам и разброс по тексту. Используй, когда нужно выполнить задачу из блока «Сайт и SEO». Keywords: плотность ключевых слов, seo, семантика. Keywords: плотность…",
+      "triggers": [
+        "нужно проверить SEO-текст на переспам ключевыми словами",
+        "считать плотность фраз из нескольких слов",
+        "найти места, где ключ сбивается в кучу"
+      ],
+      "capabilities": [],
+      "block": "web",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "keyword-density-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/keyword-density/mcp",
+        "page": "https://st-skills.ru/skills/keyword-density/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/keyword-density"
+      }
+    },
+    {
+      "name": "landing-composer",
+      "slug": "landing-composer",
+      "task": "Landing Composer — сборка лендинга из брифа",
+      "description": "Собирает одностраничный лендинг из брифа (ключ: значение): hero → обещание → доказательства → как работает → что входит → тарифы → FAQ → форма с одним полем. Keywords: landing page generator, лендинг, посадочная страница, бриф, html. Keywords:…",
+      "triggers": [],
+      "capabilities": [],
+      "block": "web",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "landing-composer-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/landing-composer/mcp",
+        "page": "https://st-skills.ru/skills/landing-composer/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/landing-composer"
+      }
+    },
+    {
+      "name": "lead-qualifier",
+      "slug": "lead-qualifier",
+      "task": "Lead Qualifier — скоринг и квалификация лидов",
+      "description": "Считает скоринг лида по бюджету, сроку и потребности, раскладывает по приоритету, даёт причины и шаблоны первого ответа. Телефоны выводятся только маской. Keywords: lead scoring, qualification, заявки, скоринг, лиды, воронка. Keywords: lead…",
+      "triggers": [],
+      "capabilities": [],
+      "block": "lead",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "lead-qualifier-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/lead-qualifier/mcp",
+        "page": "https://st-skills.ru/skills/lead-qualifier/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/lead-qualifier"
+      }
+    },
+    {
+      "name": "lead-score",
+      "slug": "lead-score",
+      "task": "Lead Score — оценка лидов",
+      "description": "Определяет уровень лида: горячий от 70, тёплый от 40. Применяй, когда понять, кого звать первым. Keywords: лиды, скоринг лидов, приоритет заявок, горячие лиды.",
+      "triggers": [
+        "понять, кого звать первым",
+        "отсортировать входящие заявки",
+        "объяснить, почему лид получил такой балл"
+      ],
+      "capabilities": [
+        "Шесть правил начисления с весами: бюджет, объект, контакт, полнота, свежесть, источник",
+        "Определяет уровень лида: горячий от 70, тёплый от 40",
+        "Ранжирует лидов по убыванию балла",
+        "Показывает разбор: за какое правило сколько баллов начислено",
+        "Код выхода 2, если есть горячие лиды, которыми надо заняться"
+      ],
+      "block": "lead",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "lead-score-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/lead-score/mcp",
+        "page": "https://st-skills.ru/skills/lead-score/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/lead-score"
+      }
+    },
+    {
+      "name": "log-parser",
+      "slug": "log-parser",
+      "task": "Разбор логов",
+      "description": "извлечение времени и уровня из строки лога. Применяй, когда задача из блока «Данные и аналитика»: разбор логов. Keywords: логи, парсер логов, анализ логов.",
+      "triggers": [
+        "задача из блока «Данные и аналитика»: разбор логов;",
+        "вход — локальный файл, сеть и API-ключи не нужны;",
+        "нужно понятное объяснение и код выхода, а не «магия» без отчёта."
+      ],
+      "capabilities": [
+        "извлечение времени и уровня из строки лога",
+        "подсчёт строк по уровням, отдельно считаются ERROR и FATAL",
+        "частые сообщения с нормализацией чисел и id",
+        "таймлайн по часам или по дням",
+        "фильтры: по уровню, по подстроке, только ошибки"
+      ],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "log-parser-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/log-parser/mcp",
+        "page": "https://st-skills.ru/skills/log-parser/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/log-parser"
+      }
+    },
+    {
+      "name": "markdown-toc",
+      "slug": "markdown-toc",
+      "task": "Оглавление Markdown (markdown-toc)",
+      "description": "Строит оглавление для Markdown-файла или папки документов: заголовки, якоря, уровни вложенности, вставка между маркерами. Используй, когда нужно выполнить задачу из блока «Операционка». Keywords: markdown, оглавление, toc, структура документа.…",
+      "triggers": [
+        "у документа появились разделы и нужен кликабельный оглавление",
+        "надо собрать оглавление по папке с документацией",
+        "нужно проверить, что якоря совпадают с заголовками"
+      ],
+      "capabilities": [],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "markdown-toc-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/markdown-toc/mcp",
+        "page": "https://st-skills.ru/skills/markdown-toc/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/markdown-toc"
+      }
+    },
+    {
+      "name": "market-report",
+      "slug": "market-report",
+      "task": "Market Report — итоговый отчёт по рынку",
+      "description": "Сводная таблица показателей с указанием источника по каждой строке. Применяй, когда нужен сводный отчёт по рынку из готовых выгрузок: таблицы, выводы, рекомендации. Keywords: рынок, отчёт по рынку, сводка, выводы.",
+      "triggers": [
+        "нужен сводный отчёт по рынку из готовых выгрузок: таблицы, выводы, рекомендации;",
+        "выгрузки конкурентов, спроса и цен уже собраны, а нужен один документ;",
+        "готовится материал для партнёра, инвестора или внутреннего решения;",
+        "нужно видеть источник каждой строки, чтобы цифры можно было проверить."
+      ],
+      "capabilities": [
+        "Сводная таблица показателей с указанием источника по каждой строке",
+        "Сквозные выводы: доля рынка против медианы игрока, тренд, ценовая позиция, срок достижения цели",
+        "Рекомендации с приоритетом и объяснением «почему»",
+        "Блок рисков: из плана плюс собственные проверки (разброс цен, волатильность, отсутствие расчёта объёма)",
+        "Любой блок можно не передавать — отчёт соберётся по тому, что есть",
+        "Markdown-отчёт, готовый к конвертации в PDF, плюс TSV-сводки"
+      ],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "market-report-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/market-report/mcp",
+        "page": "https://st-skills.ru/skills/market-report/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/market-report"
+      }
+    },
+    {
+      "name": "market-sizing",
+      "slug": "market-sizing",
+      "task": "Market Sizing — оценка объёма рынка",
+      "description": "TAM по числу клиентов, среднему чеку и частоте покупок. Применяй, когда оценить объём рынка: TAM, SAM, SOM в деньгах и штуках. Keywords: объём рынка, tam, sam, som.",
+      "triggers": [
+        "оценить объём рынка: TAM, SAM, SOM в деньгах и штуках;",
+        "нужно показать инвестору или партнёру, сколько стоит этот рынок и какая доля доступна;",
+        "есть выгрузка по сегментам, каналам и периодам, а вывод нужен с цифрами и допущениями;",
+        "требуется посчитать рынок сверху (по объёму) и снизу (по доле в выручке) и сравнить."
+      ],
+      "capabilities": [
+        "TAM по числу клиентов, среднему чеку и частоте покупок",
+        "SAM по достижимому пулу клиентов",
+        "SOM по целевой доле в SAM",
+        "Пошаговая таблица расчёта: формула и значение каждого шага",
+        "Разбивка SOM по каналам: доля, год, месяц, нужное число клиентов",
+        "Помесячная разбивка плана с накоплением"
+      ],
+      "block": "market",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "market-sizing-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/market-sizing/mcp",
+        "page": "https://st-skills.ru/skills/market-sizing/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/market-sizing"
+      }
+    },
+    {
+      "name": "meeting-agenda",
+      "slug": "meeting-agenda",
+      "task": "Meeting Agenda — повестка встречи",
+      "description": "Собирает таймингованную повестку встречи: пункты, минуты, перерывы, бюджет времени. Keywords: повестка, тайминг, минуты, встреча.",
+      "triggers": [
+        "собирает таймингованную повестку встречи: пункты, минуты на каждый, вставки перерывов, общий бюджет времени и проверка переполнения."
+      ],
+      "capabilities": [
+        "`-h, --help show this help message and exit`",
+        "`--input INPUT, -i INPUT`",
+        "`--start START время начала ЧЧ:ММ`",
+        "`--break-after BREAK_AFTER`",
+        "`--break-minutes BREAK_MINUTES`",
+        "`--limit LIMIT лимит общего времени, мин`"
+      ],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "meeting-agenda-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/meeting-agenda/mcp",
+        "page": "https://st-skills.ru/skills/meeting-agenda/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/meeting-agenda"
+      }
+    },
+    {
+      "name": "meeting-notes",
+      "slug": "meeting-notes",
+      "task": "Конспекты встреч RU",
+      "description": "Meeting notes, transcript and action items from a Russian meeting. Применяй, когда прислали запись или расшифровку встречи, созвона, планёрки, совещания. Keywords: meeting notes, minutes, transcript, action items, decisions.",
+      "triggers": [
+        "Прислали запись или расшифровку встречи, созвона, планёрки, совещания.",
+        "Просят: «сделай конспект», «что решили», «кто что должен и к какому сроку»,",
+        "Прислали аудио (ogg, mp3, m4a, wav) встречи на русском.",
+        "Нужно завести задачи из разговора в трекер или в CRM."
+      ],
+      "capabilities": [],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "meeting-notes-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/meeting-notes/mcp",
+        "page": "https://st-skills.ru/skills/meeting-notes/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/meeting-notes"
+      }
+    },
+    {
+      "name": "metric-defs",
+      "slug": "metric-defs",
+      "task": "Metric Defs — словарь метрик",
+      "description": "Считает пропуски, уникальные значения, минимум, максимум. Применяй, когда описать метрики таблицы перед отчётом. Keywords: метрики, определения, kpi, справочник.",
+      "triggers": [
+        "описать метрики таблицы перед отчётом",
+        "найти колонки с неверным типом данных",
+        "получить черновик дашборда"
+      ],
+      "capabilities": [
+        "Классифицирует колонки: даты, деньги, проценты, числа, флаги, идентификаторы, текст",
+        "Считает пропуски, уникальные значения, минимум, максимум и среднее",
+        "Предлагает имя метрики, агрегацию (сумма, среднее, максимум) и формулу",
+        "Отмечает колонки, где тип данных стоит проверить",
+        "Выводит Markdown-словарь или JSON"
+      ],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "metric-defs-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/metric-defs/mcp",
+        "page": "https://st-skills.ru/skills/metric-defs/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/metric-defs"
+      }
+    },
+    {
+      "name": "minimal-code",
+      "slug": "minimal-code",
+      "task": "Minimal Code — ревью лишнего кода",
+      "description": "Ищет лишний код: дублирующиеся блоки, повторяющиеся литералы, возможно неиспользуемые файлы, TODO/FIXME. Используй, когда код разросся, а задачи всё те же — пора ужать. Keywords: minimal code, dead code, duplicates, рефакторинг, чистка кода.…",
+      "triggers": [
+        "Код разросся, а задачи всё те же — пора ужать.",
+        "Рефакторинг перед релизом: найти копипаст, который разъехался по файлам.",
+        "Проверка, не осталось ли файлов, которые никто не импортирует.",
+        "Обзор TODO/FIXME перед сдачей работы."
+      ],
+      "capabilities": [],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "minimal-code-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/minimal-code/mcp",
+        "page": "https://st-skills.ru/skills/minimal-code/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/minimal-code"
+      }
+    },
+    {
+      "name": "model-router",
+      "slug": "model-router",
+      "task": "Model Router — выбор модели и резервная маршрутизация",
+      "description": "Выбирает модель и резерв по лимитам, цене и качеству, когда годовая подписка исчерпана: считает запас. Применяй, когда годовая подписка упёрлась в лимит, а задачу надо продолжать. Keywords: model router, fallback, rate limit, маршрутизация моделей.",
+      "triggers": [
+        "Годовая подписка упёрлась в лимит, а задачу надо продолжать.",
+        "Нужна цепочка резервов: основной → платный API → дешёвый резерв.",
+        "Считаем, чем жертвовать: качество, деньги или скорость.",
+        "Проверяем конфиг провайдеров перед боевым прогоном."
+      ],
+      "capabilities": [],
+      "block": "web",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "model-router-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/model-router/mcp",
+        "page": "https://st-skills.ru/skills/model-router/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/model-router"
+      }
+    },
+    {
+      "name": "motion-rules",
+      "slug": "motion-rules",
+      "task": "Motion Rules — токены и правила анимации",
+      "description": "Выдаёт CSS-переменные длительностей и easing-кривых плюс правила движения для hover, карточек, списков, модалок и счётчиков, с учётом. Keywords: animation tokens, motion design, css variables, easing, анимация.",
+      "triggers": [],
+      "capabilities": [],
+      "block": "video",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "motion-rules-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/motion-rules/mcp",
+        "page": "https://st-skills.ru/skills/motion-rules/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/motion-rules"
+      }
+    },
+    {
+      "name": "newsletter-draft",
+      "slug": "newsletter-draft",
+      "task": "Черновик рассылки (newsletter-draft)",
+      "description": "Собирает черновик email-рассылки или дайджеста из структурированного JSON: тема, преамбула, блоки новостей, финальный призыв. Используй, когда нужно выполнить задачу из блока «Контент и текст». Keywords: рассылка, письмо, дайджест, email.…",
+      "triggers": [
+        "есть список материалов недели, надо оформить рассылку",
+        "нужен черновик письма с блоками и CTA в двух форматах (Markdown и HTML)",
+        "проверка готовности письма: длина темы, наличие CTA, ссылок"
+      ],
+      "capabilities": [],
+      "block": "content",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "newsletter-draft-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/newsletter-draft/mcp",
+        "page": "https://st-skills.ru/skills/newsletter-draft/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/newsletter-draft"
+      }
+    },
+    {
+      "name": "office-docs",
+      "slug": "office-docs",
+      "task": "Office Docs — DOCX и PPTX без библиотек",
+      "description": "build-docx — абзацы и заголовки из CLI или JSON-файла. Keywords: docx, pptx, ooxml, office, документы.",
+      "triggers": [],
+      "capabilities": [
+        "`build-docx` — абзацы и заголовки из CLI или JSON-файла.",
+        "`build-pptx` — слайды с заголовком и тезисами.",
+        "`read` — достаёт текст из docx/pptx.",
+        "`inspect` — состав пакета: части, связи, слайды."
+      ],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "office-docs-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/office-docs/mcp",
+        "page": "https://st-skills.ru/skills/office-docs/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/office-docs"
+      }
+    },
+    {
+      "name": "okr-draft",
+      "slug": "okr-draft",
+      "task": "Черновик OKR (okr-draft)",
+      "description": "Собирает черновик OKR из целей и ключевых результатов, оценивает измеримость формулировок, считает средний уровень уверенности и делает сводку. Используй, когда нужно выполнить задачу из блока «Операционка». Keywords: okr, цели, ключевые…",
+      "triggers": [
+        "нужно сформулировать OKR на квартал",
+        "формулировки результатов размыты — «улучшить работу»",
+        "нужна сводка по нескольким целям и их уверенности"
+      ],
+      "capabilities": [],
+      "block": "ops",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "okr-draft-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/okr-draft/mcp",
+        "page": "https://st-skills.ru/skills/okr-draft/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/okr-draft"
+      }
+    },
+    {
+      "name": "page-anatomy",
+      "slug": "page-anatomy",
+      "task": "Page Anatomy — карта страницы и чек-лист",
+      "description": "Даёт структуру страницы под задачу с лимитами слов, набор мета-тегов и чек-лист из 14 пунктов перед публикацией: SEO, доступность, производительность, форма. Keywords: page structure, seo checklist, content outline, структура страницы, чек-лист.",
+      "triggers": [],
+      "capabilities": [],
+      "block": "web",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "page-anatomy-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/page-anatomy/mcp",
+        "page": "https://st-skills.ru/skills/page-anatomy/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/page-anatomy"
+      }
+    },
+    {
+      "name": "page-speed-checklist",
+      "slug": "page-speed-checklist",
+      "task": "Page Speed Checklist — чек-лист скорости",
+      "description": "Проверяет размер HTML и количество ресурсов на странице. Применяй, когда проверить лендинг перед публикацией. Keywords: скорость сайта, lighthouse, чек-лист оптимизации.",
+      "triggers": [
+        "проверить лендинг перед публикацией",
+        "найти тяжёлые картинки и лишние скрипты",
+        "получить чек-лист правок"
+      ],
+      "capabilities": [
+        "Проверяет размер HTML и количество ресурсов на странице",
+        "Ищет картинки без loading=lazy, без alt и без width/height",
+        "Проверяет наличие meta description и viewport",
+        "Считает скрипты, CSS-файлы, веб-шрифты и инлайн-стили",
+        "Разделяет критичные замечания и предупреждения, код выхода 2 при критичных"
+      ],
+      "block": "web",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "page-speed-checklist-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/page-speed-checklist/mcp",
+        "page": "https://st-skills.ru/skills/page-speed-checklist/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/page-speed-checklist"
+      }
+    },
+    {
+      "name": "palette-from-image",
+      "slug": "palette-from-image",
+      "task": "Палитра из картинки",
+      "description": "собственный декодер PNG (чанки IHDR/IDAT, zlib, фильтры) без внешних библиотек. Применяй, когда задача из блока «Дизайн и креативы»: палитра из картинки. Keywords: палитра, цвета с картинки, дизайн.",
+      "triggers": [
+        "задача из блока «Дизайн и креативы»: палитра из картинки;",
+        "вход — локальный файл, сеть и API-ключи не нужны;",
+        "нужно понятное объяснение и код выхода, а не «магия» без отчёта."
+      ],
+      "capabilities": [
+        "собственный декодер PNG (чанки IHDR/IDAT, zlib, фильтры) без внешних библиотек",
+        "квантование цветов и выборка характерных оттенков",
+        "доля каждого цвета в кадре",
+        "вывод в JSON и запись в файл"
+      ],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "palette-from-image-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/palette-from-image/mcp",
+        "page": "https://st-skills.ru/skills/palette-from-image/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/palette-from-image"
+      }
+    },
+    {
+      "name": "pdf-report",
+      "slug": "pdf-report",
+      "task": "PDF Report — отчёт в PDF из Markdown/CSV/JSON",
+      "description": "Верстает PDF-отчёт из Markdown, CSV или JSON: A4, встроенный шрифт с кириллицей, заголовки, списки, таблицы, многостраничная вёрстка. Только стандартная библиотека. Keywords: pdf report, markdown to pdf, отчёт pdf, вёрстка pdf. Keywords: pdf…",
+      "triggers": [],
+      "capabilities": [],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "pdf-report-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/pdf-report/mcp",
+        "page": "https://st-skills.ru/skills/pdf-report/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/pdf-report"
+      }
+    },
+    {
+      "name": "pii-redactor",
+      "slug": "pii-redactor",
+      "task": "Маскировка персональных данных (pii-redactor)",
+      "description": "Находит и маскирует персональные данные в тексте и выгрузках: телефоны, e-mail, паспортные данные, карты, СНИЛС, ИНН и адреса. Используй, когда нужно выполнить задачу из блока «Разработка». Keywords: персональные данные, пдн, маскирование.…",
+      "triggers": [
+        "текст или выгрузка идёт клиенту или вовне компании",
+        "нужно проверить, не осталось ли личных данных в документе",
+        "логи или переписку надо обезличить перед передачей"
+      ],
+      "capabilities": [],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "pii-redactor-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/pii-redactor/mcp",
+        "page": "https://st-skills.ru/skills/pii-redactor/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/pii-redactor"
+      }
+    },
+    {
+      "name": "pivot-lite",
+      "slug": "pivot-lite",
+      "task": "Сводная таблица из CSV",
+      "description": "агрегации: sum, count, avg, min, max. Применяй, когда задача из блока «Данные и аналитика»: сводная таблица из csv. Keywords: сводная таблица, pivot, excel, агрегация.",
+      "triggers": [
+        "задача из блока «Данные и аналитика»: сводная таблица из csv;",
+        "вход — локальный файл, сеть и API-ключи не нужны;",
+        "нужно понятное объяснение и код выхода, а не «магия» без отчёта."
+      ],
+      "capabilities": [
+        "агрегации: sum, count, avg, min, max",
+        "строки и столбцы задаются любыми колонками CSV",
+        "итоги по строкам, по столбцам и общий итог",
+        "top-N строк по итогу",
+        "вывод в JSON"
+      ],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "pivot-lite-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/pivot-lite/mcp",
+        "page": "https://st-skills.ru/skills/pivot-lite/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/pivot-lite"
+      }
+    },
+    {
+      "name": "plain-translate",
+      "slug": "plain-translate",
+      "task": "Plain Translate — простым языком",
+      "description": "Переписывает текст простым языком: сложные слова, длинные предложения, обороты. Keywords: простой язык, читаемость, текст.",
+      "triggers": [
+        "переписывает текст простым языком: заменяет сложные слова на понятные, делит длинные предложения, убирает канцелярские обороты."
+      ],
+      "capabilities": [
+        "`-h, --help show this help message and exit`",
+        "`--text TEXT файл с исходным текстом`",
+        "`--level {1,2,3} глубина упрощения (1-3)`",
+        "`--max-sentence MAX_SENTENCE`",
+        "`--out OUT файл для упрощённого текста`",
+        "`--json`"
+      ],
+      "block": "content",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "plain-translate-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/plain-translate/mcp",
+        "page": "https://st-skills.ru/skills/plain-translate/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/plain-translate"
+      }
+    },
+    {
+      "name": "plan-verify",
+      "slug": "plan-verify",
+      "task": "Plan Verify — планирование с проверкой",
+      "description": "Разбирает бриф на требования, строит план задач и критерии приёмки, показывает расхождения между требованиями и проверками. Keywords: plan, requirements, acceptance criteria, план, требования, критерии приёмки. Keywords: plan, requirements,…",
+      "triggers": [
+        "Есть бриф, а начинать страшно: непонятно, что вообще делать.",
+        "Нужно разложить задачу на проверяемые куски и не забыть часть.",
+        "Перед сдачей: показать, что у каждого требования есть критерий приёмки.",
+        "Скиллы планирования надо связать с проверкой результата, а не списать список дел."
+      ],
+      "capabilities": [],
+      "block": "ops",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "plan-verify-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/plan-verify/mcp",
+        "page": "https://st-skills.ru/skills/plan-verify/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/plan-verify"
+      }
+    },
+    {
+      "name": "pr-description",
+      "slug": "pr-description",
+      "task": "Описание проекта (pr-description)",
+      "description": "Собирает описание проекта по шаблону: назначение, ключевые возможности, установка, использование, ограничения. Применяй, когда нужно написать описание своего проекта или пакета. Keywords: press release, пресс-релиз, описание релиза.",
+      "triggers": [
+        "нужно написать описание своего проекта или пакета",
+        "проверка описания перед публикацией: есть все разделы, нет лишних слов",
+        "генерация разделов из структуры проекта (файлы и команды)"
+      ],
+      "capabilities": [],
+      "block": "ops",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "pr-description-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/pr-description/mcp",
+        "page": "https://st-skills.ru/skills/pr-description/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/pr-description"
+      }
+    },
+    {
+      "name": "price-positioning",
+      "slug": "price-positioning",
+      "task": "Price Positioning — позиционирование по цене",
+      "description": "Квартили рынка и четыре ценовые ниши: бюджетная, средняя, верхняя средняя, премиум. Применяй, когда нужно понять, где sits цена относительно конкурентов и какой коридор рынка. Keywords: цены, ценовое позиционирование, конкуренты, скидка.",
+      "triggers": [
+        "нужно понять, где sits цена относительно конкурентов и какой коридор рынка;",
+        "готовится пересмотр прайса: повышение, скидка или новый тариф;",
+        "есть выгрузка цен конкурентов и своих затрат, а нужен вывод по цифрам;",
+        "нужно проверить, не продешевили ли мы, и посчитать рекомендованную цену и скидку."
+      ],
+      "capabilities": [
+        "Квартили рынка и четыре ценовые ниши: бюджетная, средняя, верхняя средняя, премиум",
+        "Ценовой индекс каждого конкурента (медиана = 100) и отклонение в процентах",
+        "Наша цена: ниша, индекс, маржа, ближайшие конкуренты сверху и снизу",
+        "Рекомендуемая цена от себестоимости и целевой маржи",
+        "Таблица вариантов со скидкой 0/5/10/15/20%: цена, маржа, прибыль, позиция к рынку",
+        "Ценовые дыры — интервалы, где конкурентов нет"
+      ],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "price-positioning-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/price-positioning/mcp",
+        "page": "https://st-skills.ru/skills/price-positioning/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/price-positioning"
+      }
+    },
+    {
+      "name": "price-tracker",
+      "slug": "price-tracker",
+      "task": "Price Tracker — мониторинг цен",
+      "description": "Ведёт историю цен по ссылкам, считает изменение в процентах, минимум и максимум, флагирует скачки, умеет выгружать CSV. Сеть используется только по флагу --check. Keywords: price tracking, price history, мониторинг цен, изменение цены. Keywords:…",
+      "triggers": [],
+      "capabilities": [],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": true,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "price-tracker-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/price-tracker/mcp",
+        "page": "https://st-skills.ru/skills/price-tracker/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/price-tracker"
+      }
+    },
+    {
+      "name": "pricing-copy",
+      "slug": "pricing-copy",
+      "task": "Тексты о цене (pricing-copy)",
+      "description": "Готовит варианты текстов о стоимости под канал (пост, лендинг, скрипт, КП) с оговорками, якорем цены и призывом к действию. Используй, когда нужно выполнить задачу из блока «Лиды и продажи». Keywords: текст для прайса, цены, описание тарифа.…",
+      "triggers": [
+        "нужно объяснить цену клиенту или на лендинге",
+        "цена выглядит непонятно и отпугивает",
+        "нужно несколько версий одного текста под разные каналы"
+      ],
+      "capabilities": [],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "pricing-copy-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/pricing-copy/mcp",
+        "page": "https://st-skills.ru/skills/pricing-copy/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/pricing-copy"
+      }
+    },
+    {
+      "name": "project-map",
+      "slug": "project-map",
+      "task": "Project Map — карта проекта",
+      "description": "Строит карту проекта по папке: языки и строки, модули, связи импортов, циклы импортов, веса каталогов. Используй, когда разбираешься в чужом репозитории перед правками. Keywords: project map, structure, import cycles, карта проекта, архитектура.…",
+      "triggers": [
+        "Разбираешься в чужом репозитории перед правками.",
+        "Нужно показать структуру проекта человеку или описать её в отчёте.",
+        "Ищешь циклы импортов — они ломают тесты и порядок инициализации.",
+        "Считаешь объём проекта по языкам и строкам."
+      ],
+      "capabilities": [],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "project-map-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/project-map/mcp",
+        "page": "https://st-skills.ru/skills/project-map/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/project-map"
+      }
+    },
+    {
+      "name": "prompt-template",
+      "slug": "prompt-template",
+      "task": "Prompt Template — шаблоны промптов",
+      "description": "Читает блоки: роль, задача, контекст, формат ответа, шаги, примеры, ограничения. Применяй, когда оформить повторяемый промпт. Keywords: шаблон промпта, prompt template, промпт.",
+      "triggers": [
+        "оформить повторяемый промпт",
+        "подставить переменные в шаблон",
+        "проверить, что в шаблоне есть роль и формат ответа"
+      ],
+      "capabilities": [
+        "Читает блоки: роль, задача, контекст, формат ответа, шаги, примеры, ограничения",
+        "Находит переменные в фигурных скобках и объявленные в vars",
+        "Подставляет значения и показывает незакрытые переменные",
+        "Проверяет полноту шаблона и выдаёт ошибки и предупреждения",
+        "Собирает готовый промпт в Markdown-файл"
+      ],
+      "block": "content",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "prompt-template-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/prompt-template/mcp",
+        "page": "https://st-skills.ru/skills/prompt-template/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/prompt-template"
+      }
+    },
+    {
+      "name": "quote-calc",
+      "slug": "quote-calc",
+      "task": "Quote Calc — смета по прайсу",
+      "description": "Читает прайс и заказ из JSON, заказ принимается и текстом «код: количество». Применяй, когда посчитать КП по прайсу за минуту. Keywords: расчёт цены, смета, калькулятор цены.",
+      "triggers": [
+        "посчитать КП по прайсу за минуту",
+        "применить скидку и НДС к заказу",
+        "собрать предложение по списку позиций"
+      ],
+      "capabilities": [
+        "Читает прайс и заказ из JSON, заказ принимается и текстом «код: количество»",
+        "Считает суммы по позициям, общую сумму, скидку в процентах и НДС",
+        "Отмечает позиции, которых нет в прайсе, и не добавляет их в итог",
+        "Печатает таблицу позиций и сохраняет Markdown-предложение",
+        "Код выхода 2, если часть позиций не найдена в прайсе"
+      ],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "quote-calc-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/quote-calc/mcp",
+        "page": "https://st-skills.ru/skills/quote-calc/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/quote-calc"
+      }
+    },
+    {
+      "name": "quote-card",
+      "slug": "quote-card",
+      "task": "Quote Card — карточка цитаты",
+      "description": "Готовит разметку карточки с цитатой: переносы, кегль, контраст, JSON. Keywords: цитата, карточка, разметка, json.",
+      "triggers": [
+        "готовит разметку карточки с цитатой: перенос строк под заданную ширину, подбор кегля, контрастная палитра и служебный JSON для рендера."
+      ],
+      "capabilities": [
+        "`-h, --help show this help message and exit`",
+        "`--text TEXT файл с текстом цитаты`",
+        "`--width WIDTH ширина в символах`",
+        "`--font-size FONT_SIZE`",
+        "`--max-lines MAX_LINES`",
+        "`--palette {light,dark,yellow}`"
+      ],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "quote-card-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/quote-card/mcp",
+        "page": "https://st-skills.ru/skills/quote-card/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/quote-card"
+      }
+    },
+    {
+      "name": "readability",
+      "slug": "readability",
+      "task": "Readability — читаемость",
+      "description": "Считает метрики читаемости русского текста: сложные слова, индекс в трудности. Keywords: читаемость, сложность, текст.",
+      "triggers": [
+        "считает метрики читаемости русского текста: слова, предложения, сложные слова, средняя длина предложения и слогов, индекс в трудности и список сложных мест."
+      ],
+      "capabilities": [
+        "`-h, --help show this help message and exit`",
+        "`--text TEXT файл с текстом`",
+        "`--max-score MAX_SCORE`",
+        "`--json`",
+        "`--demo`",
+        "`--self-test`"
+      ],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "readability-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/readability/mcp",
+        "page": "https://st-skills.ru/skills/readability/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/readability"
+      }
+    },
+    {
+      "name": "redirect-map",
+      "slug": "redirect-map",
+      "task": "Redirect Map — карта редиректов",
+      "description": "Проверяет дубли источников и пустые адреса. Применяй, когда настроить редиректы при переезде страниц. Keywords: редиректы, карта редиректов, 301, 302.",
+      "triggers": [
+        "настроить редиректы при переезде страниц",
+        "найти циклы в правилах редиректов",
+        "выгрузить правила в .htaccess"
+      ],
+      "capabilities": [
+        "Проверяет дубли источников и пустые адреса",
+        "Находит циклы и строит цепочки редиректов",
+        "Проверяет код ответа: 301, 302, 307, 308",
+        "Отмечает редирект на самого себя",
+        "Генерирует файл .htaccess с правилами Redirect"
+      ],
+      "block": "web",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "redirect-map-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/redirect-map/mcp",
+        "page": "https://st-skills.ru/skills/redirect-map/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/redirect-map"
+      }
+    },
+    {
+      "name": "research-brief",
+      "slug": "research-brief",
+      "task": "Research Brief — досье с перекрёстной проверкой",
+      "description": "Собирает досье по теме, компании или объекту: структура, таблица источников, ключевые факты, расчёты, риски. Keywords: research brief, due diligence, fact check, досье, проверка фактов. Keywords: research brief, due diligence, fact check.",
+      "triggers": [],
+      "capabilities": [],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "research-brief-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/research-brief/mcp",
+        "page": "https://st-skills.ru/skills/research-brief/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/research-brief"
+      }
+    },
+    {
+      "name": "robots-gen",
+      "slug": "robots-gen",
+      "task": "Генератор robots.txt (robots-gen)",
+      "description": "Генерирует robots.txt с правилами Allow/Disallow, запретом служебных путей и ссылкой на sitemap, а также проверяет существующий файл. Используй, когда нужно выполнить задачу из блока «Сайт и SEO». Keywords: robots.txt, индексация, краулеры.…",
+      "triggers": [
+        "нужно настроить robots.txt для нового сайта или лендинга",
+        "проверить, что служебные и лид-страницы закрыты от индексации",
+        "robots.txt есть, но непонятно, что он закрывает"
+      ],
+      "capabilities": [],
+      "block": "web",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "robots-gen-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/robots-gen/mcp",
+        "page": "https://st-skills.ru/skills/robots-gen/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/robots-gen"
+      }
+    },
+    {
+      "name": "secrets-scan",
+      "slug": "secrets-scan",
+      "task": "Secrets Scan — поиск секретов",
+      "description": "Показывает совпадения в замаскированном виде, секрет не печатается целиком. Применяй, когда проверить репозиторий перед коммитом. Keywords: секреты, api ключи, утечка, сканирование кода.",
+      "triggers": [
+        "проверить репозиторий перед коммитом",
+        "найти пароли в коде и конфигах",
+        "подготовить отчёт по утечкам секретов"
+      ],
+      "capabilities": [
+        "Девять типов правил: приватные ключи, ключи облаков, токены, JWT, пароли, строки подключения",
+        "Показывает совпадения в замаскированном виде, секрет не печатается целиком",
+        "Присваивает уровень критичности каждой находке",
+        "Пропускает служебные папки и бинарные файлы",
+        "Пишет JSON-отчёт и возвращает код выхода 2 при критичных находках"
+      ],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "secrets-scan-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/secrets-scan/mcp",
+        "page": "https://st-skills.ru/skills/secrets-scan/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/secrets-scan"
+      }
+    },
+    {
+      "name": "semver-check",
+      "slug": "semver-check",
+      "task": "SemVer Check — проверка версий",
+      "description": "Разбирает версию на major, minor, patch и пре-релизную часть. Применяй, когда проверить версии перед релизом. Keywords: semver, версия, версионирование.",
+      "triggers": [
+        "проверить версии перед релизом",
+        "сравнить две версии SemVer",
+        "посчитать следующий bump"
+      ],
+      "capabilities": [
+        "Разбирает версию на major, minor, patch и пре-релизную часть",
+        "Сравнивает версии с корректным порядком (pre-release ниже релизной)",
+        "Проверяет диапазоны с операторами >, >=, <, <=, =",
+        "Находит дубли и некорректные версии в списке",
+        "Считает следующий bump: major, minor, patch"
+      ],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "semver-check-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/semver-check/mcp",
+        "page": "https://st-skills.ru/skills/semver-check/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/semver-check"
+      }
+    },
+    {
+      "name": "sitemap-gen",
+      "slug": "sitemap-gen",
+      "task": "Sitemap Gen — карта сайта",
+      "description": "Читает <title> и meta description каждой страницы. Применяй, когда собрать sitemap.xml для сайта. Keywords: sitemap.xml, карта сайта, seo.",
+      "triggers": [
+        "собрать sitemap.xml для сайта",
+        "найти битые внутренние ссылки",
+        "проверить заголовки страниц"
+      ],
+      "capabilities": [
+        "Обходит папку рекурсивно и собирает все .html-страницы",
+        "Читает <title> и meta description каждой страницы",
+        "Проставляет <changefreq> и <priority> по глубине пути",
+        "Ищет дубли URL, пустые title и отсутствие description",
+        "Проверяет внутренние ссылки на несуществующие файлы"
+      ],
+      "block": "web",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "sitemap-gen-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/sitemap-gen/mcp",
+        "page": "https://st-skills.ru/skills/sitemap-gen/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/sitemap-gen"
+      }
+    },
+    {
+      "name": "skill-mcp-builder",
+      "slug": "skill-mcp-builder",
+      "task": "Skill MCP Builder — генератор скилла и MCP-сервера",
+      "description": "Генерирует готовый MIT-пакет скилла и stdio JSON-RPC MCP-сервер из описания задачи. Keywords: mcp, generator, skill, scaffold, json-rpc, генератор. Keywords: mcp, generator, skill, scaffold, json-rpc.",
+      "triggers": [],
+      "capabilities": [],
+      "block": "ops",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "skill-mcp-builder-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/skill-mcp-builder/mcp",
+        "page": "https://st-skills.ru/skills/skill-mcp-builder/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/skill-mcp-builder"
+      }
+    },
+    {
+      "name": "spreadsheet-insights",
+      "slug": "spreadsheet-insights",
+      "task": "Spreadsheet Insights — анализ CSV/XLSX без pandas",
+      "description": "Читает CSV и XLSX (zip+xml, без openpyxl), нормализует значения, считает сводку по колонкам, находит дубли и выбросы по IQR, пишет report.md, report.json и. Keywords: csv analysis, xlsx analysis, data cleaning, excel, таблица.",
+      "triggers": [],
+      "capabilities": [],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "spreadsheet-insights-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/spreadsheet-insights/mcp",
+        "page": "https://st-skills.ru/skills/spreadsheet-insights/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/spreadsheet-insights"
+      }
+    },
+    {
+      "name": "sql-assistant",
+      "slug": "sql-assistant",
+      "task": "SQL-ассистент",
+      "description": "Read-only SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite.",
+      "triggers": [
+        "Есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам».",
+        "Нужно проверить, что запрос к неизвестной БД ничего не меняет.",
+        "Агент собирается сделать `UPDATE`/`DELETE`/`DROP` по чужой таблице — сначала сгенерируй read-only SELECT."
+      ],
+      "capabilities": [],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "sql-assistant-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/sql-assistant/mcp",
+        "page": "https://st-skills.ru/skills/sql-assistant/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/sql-assistant"
+      }
+    },
+    {
+      "name": "storyboard-cards",
+      "slug": "storyboard-cards",
+      "task": "Карточки раскадровки (storyboard-cards)",
+      "description": "Разбирает сценарий на карточки раскадровки: тайминг, текст на экране, тип кадра, длительность и общий хронометраж ролика. Используй, когда нужно выполнить задачу из блока «Видео и виал». Keywords: раскадровка, сцены, сториборд, видео. Keywords:…",
+      "triggers": [
+        "есть сценарий ролика, нужно разложить его по кадрам",
+        "нужно проверить, что хронометраж укладывается в формат",
+        "нужен список карточек для монтажа"
+      ],
+      "capabilities": [],
+      "block": "video",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "storyboard-cards-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/storyboard-cards/mcp",
+        "page": "https://st-skills.ru/skills/storyboard-cards/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/storyboard-cards"
+      }
+    },
+    {
+      "name": "style-guide",
+      "slug": "style-guide",
+      "task": "Гайд по стилю (style-guide)",
+      "description": "Собирает гайд по стилю бренда из правил в JSON/YAML-подобном виде и проверяет тексты на соответствие этому гайду. Используй, когда нужно выполнить задачу из блока «Контент и текст». Keywords: стильгайд, tone of voice, стиль текста. Keywords:…",
+      "triggers": [
+        "нужно зафиксировать правила письма бренда в одном файле",
+        "проверка готового текста: запрещённые слова, длина абзаца, цифры вместо слов",
+        "передача правил подрядчику или копирайтеру"
+      ],
+      "capabilities": [],
+      "block": "content",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "style-guide-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/style-guide/mcp",
+        "page": "https://st-skills.ru/skills/style-guide/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/style-guide"
+      }
+    },
+    {
+      "name": "subtitle-srt",
+      "slug": "subtitle-srt",
+      "task": "Субтитры SRT",
+      "description": "разбор SRT: номера, таймкоды, текст реплики. Применяй, когда задача из блока «Видео и монтаж»: субтитры srt. Keywords: субтитры, srt, vtt, субтит.",
+      "triggers": [
+        "задача из блока «Видео и монтаж»: субтитры srt;",
+        "вход — локальный файл, сеть и API-ключи не нужны;",
+        "нужно понятное объяснение и код выхода, а не «магия» без отчёта."
+      ],
+      "capabilities": [
+        "разбор SRT: номера, таймкоды, текст реплики",
+        "проверка: пустые реплики, перекрытия, паузы, длина текста и скорость чтения",
+        "сдвиг таймкодов на любое число секунд",
+        "разбивка длинных реплик по словам с ограничением по длительности",
+        "конвертация в WebVTT и выгрузка в файл"
+      ],
+      "block": "video",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "subtitle-srt-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/subtitle-srt/mcp",
+        "page": "https://st-skills.ru/skills/subtitle-srt/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/subtitle-srt"
+      }
+    },
+    {
+      "name": "summarize",
+      "slug": "summarize",
+      "task": "Summarize — выжимка текста",
+      "description": "Считает частотность значимых слов и ранжирует предложения. Применяй, когда сжать длинный документ до тезисов. Keywords: суммаризация, краткое содержание, конспект.",
+      "triggers": [
+        "сжать длинный документ до тезисов",
+        "получить оглавление по заголовкам",
+        "подготовить краткое описание для поста"
+      ],
+      "capabilities": [
+        "Делит текст на предложения и отсекает стоп-слова (в том числе английские)",
+        "Считает частотность значимых слов и ранжирует предложения",
+        "Учитывает позицию предложения: первые и последние строки весят больше",
+        "Выбирает заданное число тезисов и сохраняет их порядок",
+        "Собирает оглавление по заголовкам Markdown"
+      ],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "summarize-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/summarize/mcp",
+        "page": "https://st-skills.ru/skills/summarize/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/summarize"
+      }
+    },
+    {
+      "name": "survey-parse",
+      "slug": "survey-parse",
+      "task": "Разбор анкет (survey-parse)",
+      "description": "Разбирает анкеты из CSV или JSONL: нормализует ответы (да/нет, 1/0, свободный текст), считает доли ответов и собирает сводку по. Применяй, когда после сбора заявок или опроса есть сырой файл ответов. Keywords: опрос, анкета, разбор ответов, csv.",
+      "triggers": [
+        "после сбора заявок или опроса есть сырой файл ответов",
+        "нужно посчитать доли «да/нет» и собрать сводку по вопросам",
+        "ответы приходят с разными вариантами записи одного значения"
+      ],
+      "capabilities": [],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "survey-parse-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/survey-parse/mcp",
+        "page": "https://st-skills.ru/skills/survey-parse/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/survey-parse"
+      }
+    },
+    {
+      "name": "svg-icon-gen",
+      "slug": "svg-icon-gen",
+      "task": "Генератор SVG-иконок",
+      "description": "размер иконки, viewBox, заливка, обводка и её толщина. Применяй, когда задача из блока «Дизайн и креативы»: генератор svg-иконок. Keywords: иконки, svg, иконка, генерация.",
+      "triggers": [
+        "задача из блока «Дизайн и креативы»: генератор svg-иконок;",
+        "вход — локальный файл, сеть и API-ключи не нужны;",
+        "нужно понятное объяснение и код выхода, а не «магия» без отчёта."
+      ],
+      "capabilities": [
+        "8 базовых фигур",
+        "размер иконки, viewBox, заливка, обводка и её толщина",
+        "скругление углов и необязательный фон",
+        "проверка результата парсером XML",
+        "вывод в stdout или запись в файл"
+      ],
+      "block": "dev",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "svg-icon-gen-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/svg-icon-gen/mcp",
+        "page": "https://st-skills.ru/skills/svg-icon-gen/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/svg-icon-gen"
+      }
+    },
+    {
+      "name": "text-humanizer",
+      "slug": "text-humanizer",
+      "task": "Text Humanizer — чистка текста от AI-примет",
+      "description": "Чистит текст от AI-примет (RU/EN): пустые вводные, канцелярит, эмодзи, мёртвые лейблы, ровные абзацы. Отчёт: что и почему изменено, токены до/после. Keywords: text humanizer, ai text cleanup, редактура, текст для людей. Keywords: text humanizer,…",
+      "triggers": [
+        "Текст смотрится сгенерированным: «В заключение», «в современном мире», «является», «осуществляется».",
+        "Нужно сократить текст без потери фактов и цифр.",
+        "Готовится письмо, пост, КП, скрипт продаж, описание карточки товара.",
+        "Перед публикацией важно, чтобы текст звучал как написанный человеком."
+      ],
+      "capabilities": [],
+      "block": "content",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "text-humanizer-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/text-humanizer/mcp",
+        "page": "https://st-skills.ru/skills/text-humanizer/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/text-humanizer"
+      }
+    },
+    {
+      "name": "thumbnail-plan",
+      "slug": "thumbnail-plan",
+      "task": "Thumbnail Plan — план обложек",
+      "description": "Проверяет наличие хука в первом кадре и призыва в последнем. Применяй, когда подготовить обложку перед рендером. Keywords: превью, thumbnail, обложка, ютуб.",
+      "triggers": [
+        "подготовить обложку перед рендером",
+        "проверить тайминг кадров ролика",
+        "убедиться, что есть хук и призыв"
+      ],
+      "capabilities": [
+        "Три варианта обложки: цена или площадь, название объекта, заголовок ролика",
+        "Требования к холсту 1080x1920, 30 fps и безопасным зонам",
+        "Таблица кадров с таймингом и текстом",
+        "Проверки: длина текста, пересечение кадров, выход за длительность",
+        "Проверяет наличие хука в первом кадре и призыва в последнем"
+      ],
+      "block": "video",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "thumbnail-plan-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/thumbnail-plan/mcp",
+        "page": "https://st-skills.ru/skills/thumbnail-plan/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/thumbnail-plan"
+      }
+    },
+    {
+      "name": "tone-editor",
+      "slug": "tone-editor",
+      "task": "Редактор тона (tone-editor)",
+      "description": "Проверяет и правит тон текста: убирает канцелярит, штампы и эвфемизмы, подсвечивает пассивные формулировки и слишком сложные. Keywords: тон, tone, стиль подачи.",
+      "triggers": [
+        "черновик поста или письма написан слишком официально и не цепляет",
+        "нужно привести текст к дружескому прямому тону бренда",
+        "проверка текста перед публикацией: слишком длинные предложения, пассивный залог, штампы"
+      ],
+      "capabilities": [],
+      "block": "content",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "tone-editor-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/tone-editor/mcp",
+        "page": "https://st-skills.ru/skills/tone-editor/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/tone-editor"
+      }
+    },
+    {
+      "name": "top-n-report",
+      "slug": "top-n-report",
+      "task": "Отчёт топ-N",
+      "description": "суммирование метрики по группам. Применяй, когда задача из блока «Данные и аналитика»: отчёт топ-n. Keywords: топ, рейтинг, отчёт, выборка лучших.",
+      "triggers": [
+        "задача из блока «Данные и аналитика»: отчёт топ-n;",
+        "вход — локальный файл, сеть и API-ключи не нужны;",
+        "нужно понятное объяснение и код выхода, а не «магия» без отчёта."
+      ],
+      "capabilities": [
+        "суммирование метрики по группам",
+        "доля и накопительная доля по каждой позиции",
+        "сумма и доля вне топа",
+        "учёт строк без числового значения",
+        "вывод в JSON и запись в файл"
+      ],
+      "block": "docs",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "top-n-report-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/top-n-report/mcp",
+        "page": "https://st-skills.ru/skills/top-n-report/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/top-n-report"
+      }
+    },
+    {
+      "name": "trust-check",
+      "slug": "trust-check",
+      "task": "Trust Check — проверка перед отправкой",
+      "description": "Сверяет цены, площади, даты, телефоны и ссылки в готовом тексте с исходными источниками. Применяй, когда объявление, пост или КП готовы, но в тексте есть цены, площади, даты и контакты. Keywords: проверка фактов, цифры, цены, перед публикацией.",
+      "triggers": [
+        "объявление, пост или КП готовы, но в тексте есть цены, площади, даты и контакты;",
+        "текст писал ИИ или переписывал человек — риск чужой цифры;",
+        "перед отправкой ссылки или файла: сначала проверь, что в тексте нет расхождений с источником;",
+        "нужно понять, что конкретно «не готово» к публикации."
+      ],
+      "capabilities": [],
+      "block": "content",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "trust-check-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/trust-check/mcp",
+        "page": "https://st-skills.ru/skills/trust-check/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/trust-check"
+      }
+    },
+    {
+      "name": "unit-economics",
+      "slug": "unit-economics",
+      "task": "Unit Economics — юнит-экономика",
+      "description": "Считает валовую прибыль, валовую и чистую маржу. Применяй, когда посчитать маржу и окупаемость по объекту. Keywords: юнит-экономика, маржа, ltv, cac, окупаемость.",
+      "triggers": [
+        "посчитать маржу и окупаемость по объекту",
+        "подготовить расчёт для переговоров",
+        "сравнить два сценария сделки"
+      ],
+      "capabilities": [
+        "Считает валовую прибыль, валовую и чистую маржу",
+        "Учитывает комиссию агента, маркетинг и налог в процентах",
+        "Считает постоянные расходы за горизонт и прибыль после них",
+        "Считает срок окупаемости постоянных расходов и LTV/CAC",
+        "Проверяет вводные и отказывается считать при отрицательных значениях"
+      ],
+      "block": "ops",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 990,
+      "agent_price_rub": 3,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "unit-economics-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/unit-economics/mcp",
+        "page": "https://st-skills.ru/skills/unit-economics/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/unit-economics"
+      }
+    },
+    {
+      "name": "video-studio",
+      "slug": "video-studio",
+      "task": "Видео-студия",
+      "description": "Vertical video studio. Keywords: reels, shorts, vertical video, storyboard, shot list.",
+      "triggers": [],
+      "capabilities": [],
+      "block": "video",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": true,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "video-studio-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/video-studio/mcp",
+        "page": "https://st-skills.ru/skills/video-studio/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/video-studio"
+      }
+    },
+    {
+      "name": "xlsx-formulas",
+      "slug": "xlsx-formulas",
+      "task": "Формулы в XLSX (xlsx-formulas)",
+      "description": "Создаёт XLSX-файл с таблицей, итоговыми строками и формулами без внешних библиотек и проверяет, что формулы в книге. Применяй, когда нужно отдать клиенту файл с живыми формулами, а не готовыми числами. Keywords: excel, xlsx, формулы, таблица.",
+      "triggers": [
+        "нужно отдать клиенту файл с живыми формулами, а не готовыми числами",
+        "хочется проверить логику итогов до отправки",
+        "собирается простая смета или расчёт из CSV"
+      ],
+      "capabilities": [],
+      "block": "data",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "price_rub": 1490,
+      "agent_price_rub": 4,
+      "permissions": {
+        "network": false,
+        "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "xlsx-formulas-spru",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/xlsx-formulas/mcp",
+        "page": "https://st-skills.ru/skills/xlsx-formulas/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/xlsx-formulas"
+      }
+    }
+  ],
+  "eval_avg": 100.0,
+  "eval_perfect": 86
+}

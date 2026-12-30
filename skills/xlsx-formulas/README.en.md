@@ -15,7 +15,7 @@ S.T. skill from the "Документы и отчёты" block (docs).
 ## Install
 
 ```bash
-cp -r xlsx-formulas ~/.spru/skills/
+cp -r xlsx-formulas ~/.agents/skills/
 python3 xlsx-formulas/scripts/xlsx_formulas.py --self-test
 ```
 

@@ -14,7 +14,7 @@
 ## Установка
 
 ```bash
-cp -r cohort-lite ~/.spru/skills/
+cp -r cohort-lite ~/.agents/skills/
 python3 cohort-lite/scripts/cohort_lite.py --self-test
 ```
 

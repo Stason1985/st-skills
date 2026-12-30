@@ -14,7 +14,7 @@
 ## Установка
 
 ```bash
-cp -r newsletter-draft ~/.spru/skills/
+cp -r newsletter-draft ~/.agents/skills/
 python3 newsletter-draft/scripts/newsletter_draft.py --self-test
 ```
 

@@ -1,0 +1,12 @@
+{
+  "skill": "correlation-scan",
+  "entry": "correlation_scan.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "fdd59fb260aea2c057673127995a0a666effa004546905ecd158626bf11358b6",
+  "expect_stdout_lines": 15,
+  "expect_stderr_empty": true,
+  "snapshot": "# Корреляции в таблице\n\nСтрок: 8. Числовых колонок: 4 (price, area, floor, rooms).\nНе числовые: name.\n\n| Пара | r | |r| | Направление | Строк | Надёжность |\n|---|---|---|---|---|---|\n| price ↔ area | 0.9939 | 0.9939 | прямая | 8 | мало данных |\n| price ↔ floor | 0.9881 | 0.9881 | прямая | 8 | мало данных |\n| area ↔ floor | 0.9837 | 0.9837 | прямая | 8 | мало данных |\n| price ↔ rooms | 0.9508 | 0.9508 | прямая | 8 | мало данных |\n| area ↔ rooms | 0.9439 | 0.9439 | прямая | 8 | мало данных |\n| floor ↔ rooms | 0.9335 | 0.9335 | прямая | 8 | мало данных |\n\nСвязей выше порога 0.7 не найдено."
+}

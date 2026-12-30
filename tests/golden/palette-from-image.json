@@ -1,0 +1,12 @@
+{
+  "skill": "palette-from-image",
+  "entry": "palette_from_image.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "38e815964a4a8f1a8dc02c146490b0a532ac575197586b7eca75aa06d84ec35c",
+  "expect_stdout_lines": 7,
+  "expect_stderr_empty": true,
+  "snapshot": "Палитра: palette_from_image_demo.png\nРазмер: 4x2\n\n1. #D01020  rgb(208, 16, 32)  50.0%  текст #FFFFFF\n2. #1020C0  rgb(16, 32, 192)  50.0%  текст #FFFFFF\n\nПревью: [#D01020][#1020C0]"
+}

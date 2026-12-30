@@ -14,7 +14,7 @@
 ## Установка
 
 ```bash
-cp -r markdown-toc ~/.spru/skills/
+cp -r markdown-toc ~/.agents/skills/
 python3 markdown-toc/scripts/markdown_toc.py --self-test
 ```
 

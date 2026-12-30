@@ -1,0 +1,12 @@
+{
+  "skill": "survey-parse",
+  "entry": "survey_parse.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "cb73d2e7fe5e43a9a3ad88861e22dbf3d9fa79cd137dca490d46af0bebdb0356",
+  "expect_stdout_lines": 14,
+  "expect_stderr_empty": true,
+  "snapshot": "# Разбор анкет\n\nОтветов: 4, вопросов: 4\n\n| Вопрос | Тип | Отвечено | Пусто | Доля «да» | Топ-значения |\n|---|---|---|---|---|---|\n| name | text | 4 | 0 | 0.0 | Иван (1), Мария (1), Пётр (1), Ольга (1) |\n| wants_call | bool | 4 | 0 | 0.5 | yes (2), no (2) |\n| budget | text | 3 | 1 | 0.0 | 5 млн (1), 4500000 (1), 6 (1) |\n| comment | text | 4 | 0 | 0.0 | Хочу два варианта (1), Не определился (1), Звоните после 18 (1), Нужен звонок (1) |\n\n## Нераспознанные ответы\n\nНераспознанных ответов нет."
+}

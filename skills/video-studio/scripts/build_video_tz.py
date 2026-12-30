@@ -11,6 +11,12 @@ badge / cta / qc, плюс needs_questions (не больше 3) — если н
 промтов, сборка хука из главной цифры, дефолты 1080×1920 / 17 с / 6 планов.
 """
 from __future__ import annotations
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))
 
 import argparse
 import json
@@ -23,12 +29,6 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 from video_core import (build_tz, dumps, estimate_savings, extract_facts, missing_info,  # noqa: E402
-import sys as _sys
-if "--self-test" in _sys.argv:
-    import os as _os
-    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-    from _selftest import run_self_test
-    raise SystemExit(run_self_test(__file__))
                         strip_fillers, tz_to_markdown, SCENE_LIBRARY)
 
 SQUEEZE_URLS = [

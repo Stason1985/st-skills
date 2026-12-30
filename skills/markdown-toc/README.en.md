@@ -14,7 +14,7 @@ S.T. skill from the "Операционка" block (ops).
 ## Install
 
 ```bash
-cp -r markdown-toc ~/.spru/skills/
+cp -r markdown-toc ~/.agents/skills/
 python3 markdown-toc/scripts/markdown_toc.py --self-test
 ```
 

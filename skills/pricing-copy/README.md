@@ -15,7 +15,7 @@
 ## Установка
 
 ```bash
-cp -r pricing-copy ~/.spru/skills/
+cp -r pricing-copy ~/.agents/skills/
 python3 pricing-copy/scripts/pricing_copy.py --self-test
 ```
 

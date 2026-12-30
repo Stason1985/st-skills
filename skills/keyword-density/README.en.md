@@ -15,7 +15,7 @@ S.T. skill from the "Сайт и SEO" block (web).
 ## Install
 
 ```bash
-cp -r keyword-density ~/.spru/skills/
+cp -r keyword-density ~/.agents/skills/
 python3 keyword-density/scripts/keyword_density.py --self-test
 ```
 

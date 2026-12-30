@@ -1,0 +1,90 @@
+# Changelog S.T. Skills
+
+Формат: SemVer. Версия скилла растёт при изменении поведения.
+
+- **ad-copy** 0.1.0 (beta) — Ad Copy — тексты объявлений
+- **anomaly-scan** 0.1.0 (beta) — Сканер аномалий (anomaly-scan)
+- **api-client-gen** 0.1.0 (beta) — API Client Gen — генератор клиента
+- **blog-outline** 0.1.0 (beta) — Blog Outline — каркас статьи
+- **brand-system** 0.1.0 (beta) — Brand System — дизайн-токены бренда
+- **browser-check** 0.1.0 (beta) — Browser Check — проверка веб-флоу по снапшотам
+- **budget-check** 0.1.0 (beta) — Budget Check — сверка бюджета
+- **cohort-lite** 0.1.0 (beta) — Когорты (лайт) (cohort-lite)
+- **cold-call-script** 0.1.0 (beta) — Скрипт холодного звонка (cold-call-script)
+- **cold-email** 0.1.0 (beta) — Холодная рассылка RU
+- **competitor-deep-dive** 0.1.0 (beta) — Competitor Deep Dive — углублённый разбор конкурентов
+- **correlation-scan** 0.1.0 (beta) — Correlation Scan — корреляции в CSV
+- **data-dictionary** 0.1.0 (beta) — Словарь данных
+- **decision-log** 0.1.0 (beta) — Decision Log — журнал решений
+- **deliverability** 0.1.0 (beta) — Deliverability — SPF, DKIM, DMARC и риск баунса
+- **demand-trends** 0.1.0 (beta) — Demand Trends — спрос, тренд, прогноз
+- **design-audit** 0.1.0 (beta) — Design Audit — ревью вёрстки на «AI-паттерны»
+- **doc-extract** 0.1.0 (beta) — Doc Extract — документы в markdown + оценка токенов
+- **docx-writer** 0.1.0 (beta) — DOCX Writer — сборка документа
+- **expense-categorize** 0.1.0 (beta) — Expense Categorize — разбор расходов
+- **fact-check-lite** 0.1.0 (beta) — Fact Check Lite — проверка фактов
+- **ffmpeg-recipe** 0.1.0 (beta) — Команды ffmpeg
+- **forecast-simple** 0.1.0 (beta) — Простой прогноз ряда
+- **frontend-ui** 0.1.0 (beta) — Frontend UI — разбор интерфейса и доступность
+- **glossary** 0.1.0 (beta) — Glossary — глоссарий терминов
+- **growth-plan-fast** 0.1.0 (beta) — Growth Plan Fast — план достижения цели за минимальный срок
+- **interview-notes** 0.1.0 (beta) — Interview Notes — конспект интервью
+- **invoice-gen** 0.1.0 (beta) — Генератор счёта (invoice-gen)
+- **json-schema-gen** 0.1.0 (beta) — Генератор JSON Schema (json-schema-gen)
+- **keyword-density** 0.1.0 (beta) — Плотность ключевых слов (keyword-density)
+- **landing-composer** 0.1.0 (beta) — Landing Composer — сборка лендинга из брифа
+- **lead-qualifier** 0.1.0 (beta) — Lead Qualifier — скоринг и квалификация лидов
+- **lead-score** 0.1.0 (beta) — Lead Score — оценка лидов
+- **log-parser** 0.1.0 (beta) — Разбор логов
+- **markdown-toc** 0.1.0 (beta) — Оглавление Markdown (markdown-toc)
+- **market-report** 0.1.0 (beta) — Market Report — итоговый отчёт по рынку
+- **market-sizing** 0.1.0 (beta) — Market Sizing — оценка объёма рынка
+- **meeting-agenda** 0.1.0 (beta) — Meeting Agenda — повестка встречи
+- **meeting-notes** 0.1.0 (beta) — Конспекты встреч RU
+- **metric-defs** 0.1.0 (beta) — Metric Defs — словарь метрик
+- **minimal-code** 0.1.0 (beta) — Minimal Code — ревью лишнего кода
+- **model-router** 0.1.0 (beta) — Model Router — выбор модели и резервная маршрутизация
+- **motion-rules** 0.1.0 (beta) — Motion Rules — токены и правила анимации
+- **newsletter-draft** 0.1.0 (beta) — Черновик рассылки (newsletter-draft)
+- **office-docs** 0.1.0 (beta) — Office Docs — DOCX и PPTX без библиотек
+- **okr-draft** 0.1.0 (beta) — Черновик OKR (okr-draft)
+- **page-anatomy** 0.1.0 (beta) — Page Anatomy — карта страницы и чек-лист
+- **page-speed-checklist** 0.1.0 (beta) — Page Speed Checklist — чек-лист скорости
+- **palette-from-image** 0.1.0 (beta) — Палитра из картинки
+- **pdf-report** 0.1.0 (beta) — PDF Report — отчёт в PDF из Markdown/CSV/JSON
+- **pii-redactor** 0.1.0 (beta) — Маскировка персональных данных (pii-redactor)
+- **pivot-lite** 0.1.0 (beta) — Сводная таблица из CSV
+- **plain-translate** 0.1.0 (beta) — Plain Translate — простым языком
+- **plan-verify** 0.1.0 (beta) — Plan Verify — планирование с проверкой
+- **pr-description** 0.1.0 (beta) — Описание проекта (pr-description)
+- **price-positioning** 0.1.0 (beta) — Price Positioning — позиционирование по цене
+- **price-tracker** 0.1.0 (beta) — Price Tracker — мониторинг цен
+- **pricing-copy** 0.1.0 (beta) — Тексты о цене (pricing-copy)
+- **project-map** 0.1.0 (beta) — Project Map — карта проекта
+- **prompt-template** 0.1.0 (beta) — Prompt Template — шаблоны промптов
+- **quote-calc** 0.1.0 (beta) — Quote Calc — смета по прайсу
+- **quote-card** 0.1.0 (beta) — Quote Card — карточка цитаты
+- **readability** 0.1.0 (beta) — Readability — читаемость
+- **redirect-map** 0.1.0 (beta) — Redirect Map — карта редиректов
+- **research-brief** 0.1.0 (beta) — Research Brief — досье с перекрёстной проверкой
+- **robots-gen** 0.1.0 (beta) — Генератор robots.txt (robots-gen)
+- **secrets-scan** 0.1.0 (beta) — Secrets Scan — поиск секретов
+- **semver-check** 0.1.0 (beta) — SemVer Check — проверка версий
+- **sitemap-gen** 0.1.0 (beta) — Sitemap Gen — карта сайта
+- **skill-mcp-builder** 0.1.0 (beta) — Skill MCP Builder — генератор скилла и MCP-сервера
+- **spreadsheet-insights** 0.1.0 (beta) — Spreadsheet Insights — анализ CSV/XLSX без pandas
+- **sql-assistant** 0.1.0 (beta) — SQL-ассистент
+- **storyboard-cards** 0.1.0 (beta) — Карточки раскадровки (storyboard-cards)
+- **style-guide** 0.1.0 (beta) — Гайд по стилю (style-guide)
+- **subtitle-srt** 0.1.0 (beta) — Субтитры SRT
+- **summarize** 0.1.0 (beta) — Summarize — выжимка текста
+- **survey-parse** 0.1.0 (beta) — Разбор анкет (survey-parse)
+- **svg-icon-gen** 0.1.0 (beta) — Генератор SVG-иконок
+- **text-humanizer** 0.1.0 (beta) — Text Humanizer — чистка текста от AI-примет
+- **thumbnail-plan** 0.1.0 (beta) — Thumbnail Plan — план обложек
+- **tone-editor** 0.1.0 (beta) — Редактор тона (tone-editor)
+- **top-n-report** 0.1.0 (beta) — Отчёт топ-N
+- **trust-check** 0.1.0 (beta) — Trust Check — проверка перед отправкой
+- **unit-economics** 0.1.0 (beta) — Unit Economics — юнит-экономика
+- **video-studio** 0.1.0 (beta) — Видео-студия
+- **xlsx-formulas** 0.1.0 (beta) — Формулы в XLSX (xlsx-formulas)

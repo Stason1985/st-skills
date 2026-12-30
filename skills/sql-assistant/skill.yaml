@@ -1,0 +1,35 @@
+name: sql-assistant
+version: 0.1.0
+summary: "SQL-ассистент"
+description: "Read-only SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite."
+modes:
+  - cli
+  - npm
+  - mcp
+read_only: true
+network: false
+dry_run: true
+npm_package: "sql-assistant-spru"
+script: "_selftest.py"
+input_schema:
+  type: object
+  properties:
+    input:
+      type: string
+    demo:
+      type: boolean
+    text:
+      type: string
+output_schema:
+  type: object
+  required: []
+  properties: {}
+exit_codes:
+  ok: 0
+  data_error: 1
+  runtime_error: 2
+  contract_error: 3
+triggers:
+  - "Есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам»."
+  - "Нужно проверить, что запрос к неизвестной БД ничего не меняет."
+  - "Агент собирается сделать `UPDATE`/`DELETE`/`DROP` по чужой таблице — сначала сгенерируй read-only SELECT."

@@ -1,6 +1,6 @@
 ---
 name: readability
-description: "-h, --help show this help message and exit. Keywords: читаемость, сложность текста, читабельность."
+description: "Считает метрики читаемости русского текста: сложные слова, индекс в трудности. Keywords: читаемость, сложность, текст."
 license: MIT
 ---
 

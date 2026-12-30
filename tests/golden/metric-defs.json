@@ -1,0 +1,12 @@
+{
+  "skill": "metric-defs",
+  "entry": "metric_defs.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "93d0e15e6ea6fb23c30a25c703066bbfd9eee827a802196a576d987bcd4919d6",
+  "expect_stdout_lines": 11,
+  "expect_stderr_empty": true,
+  "snapshot": "# Словарь метрик\n\nКолонок: 5, строк: 5.\n\n| Колонка | Метрика | Тип | Агрегация | Формула | Пропуски | Уникальных | Диапазон |\n|---|---|---|---|---|---|---|---|\n| date | Date | дата | count | `COUNT(date)` | 0 (0 %) | 5 |  |\n| price | Price, ₽ | деньги | sum | `SUM(price)` | 0 (0 %) | 5 | 6400000.0 … 12500000.0 |\n| discount | Discount, % | процент | avg | `AVG(discount)` | 0 (0 %) | 5 | 5.0 … 20.0 |\n| views | Views | число | count_distinct | `COUNT(DISTINCT views)` | 0 (0 %) | 5 | 74.0 … 260.0 |\n| is_sold | Is sold | булево | count | `COUNT(is_sold)` | 0 (0 %) | 2 |  |"
+}

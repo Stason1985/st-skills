@@ -15,7 +15,7 @@
 ## Установка
 
 ```bash
-cp -r xlsx-formulas ~/.spru/skills/
+cp -r xlsx-formulas ~/.agents/skills/
 python3 xlsx-formulas/scripts/xlsx_formulas.py --self-test
 ```
 

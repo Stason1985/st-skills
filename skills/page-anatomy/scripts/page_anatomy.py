@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """page-anatomy: карта страницы под задачу + чек-лист перед публикацией."""
-import argparse, json, re, sys
 import sys as _sys
 if "--self-test" in _sys.argv:
     import os as _os
     _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
     from _selftest import run_self_test
     raise SystemExit(run_self_test(__file__))
+import argparse, json, re, sys
 BLOCKS=[("hero","Заголовок + один CTA + один визуал",40),
  ("problem","Как сейчас выглядит проблема клиента",70),
  ("solution","Что делаем и чем отличаемся",90),
@@ -42,3 +42,10 @@ def main():
     else: print(out)
     return 0
 if __name__=="__main__": sys.exit(main())
+
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))

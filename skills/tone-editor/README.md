@@ -16,7 +16,7 @@
 ## Установка
 
 ```bash
-cp -r tone-editor ~/.spru/skills/
+cp -r tone-editor ~/.agents/skills/
 python3 tone-editor/scripts/tone_editor.py --self-test
 ```
 

@@ -1,0 +1,12 @@
+{
+  "skill": "redirect-map",
+  "entry": "redirect_map.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "d9914310080449b1ea7edab69687d582cb0da39dd4c9ef4eef57cfee870b320f",
+  "expect_stdout_lines": 9,
+  "expect_stderr_empty": true,
+  "snapshot": "# Карта редиректов\n\nПравил: 3. Ошибок: 0, предупреждений: 0.\n\n| # | Откуда | Куда | Код |\n|---|---|---|---|\n| 1 | /old-page | /new-page | 301 |\n| 2 | /catalog/ | /catalog | 301 |\n| 3 | /blog/2024/post | /blog/post | 302 |"
+}

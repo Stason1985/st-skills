@@ -5,6 +5,12 @@
   python3 make_reel.py --tz tz.json --frames ./frames --out reel.mp4 [--music music.mp3] [--voice voice.wav]
 """
 from __future__ import annotations
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))
 
 import argparse
 import json
@@ -50,12 +56,6 @@ def make_badge(path: str, text: str = "S.T.", color=(245, 197, 24)) -> str:
     """Жёлтый круглый бейдж S.T. (PIL, если доступен; иначе — пустая строка)."""
     try:
         from PIL import Image, ImageDraw, ImageFont
-import sys as _sys
-if "--self-test" in _sys.argv:
-    import os as _os
-    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-    from _selftest import run_self_test
-    raise SystemExit(run_self_test(__file__))
     except Exception:
         return ""
     size = 220

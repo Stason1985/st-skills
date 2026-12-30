@@ -5,6 +5,12 @@
 Режим: read-only. Любые INSERT/UPDATE/DELETE/DDL отклоняются.
 """
 from __future__ import annotations
+import sys as _sys
+if "--self-test" in _sys.argv:
+    import os as _os
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from _selftest import run_self_test
+    raise SystemExit(run_self_test(__file__))
 
 import json
 import re
@@ -13,12 +19,6 @@ import sqlite3
 import tempfile
 import os
 from typing import Any
-import sys as _sys
-if "--self-test" in _sys.argv:
-    import os as _os
-    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-    from _selftest import run_self_test
-    raise SystemExit(run_self_test(__file__))
 
 # ---------------------------------------------------------------- утилиты
 
@@ -601,13 +601,14 @@ def main(argv: list[str]) -> int:
     p.add_argument("--format", default="sql", choices=["sql", "explain", "json"])
     p.add_argument("--execute", action="store_true", help="выполнить SELECT на временной sqlite-базе")
     p.add_argument("--check", action="store_true", help="демо-проверка: реальный локальный вызов")
+    p.add_argument("--demo", action="store_true", help="демо-проверка: реальный локальный вызов")
     p.add_argument("--version", action="store_true")
     args = p.parse_args(argv)
 
     if args.version:
         print(__version__ if "__version__" in globals() else "0.1.0")
         return 0
-    if args.check:
+    if args.check or args.demo:
         return do_check()
     if not args.schema or not args.question:
         p.error("нужны --schema и --question (или --check)")

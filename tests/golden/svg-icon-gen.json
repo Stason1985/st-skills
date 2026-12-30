@@ -1,0 +1,12 @@
+{
+  "skill": "svg-icon-gen",
+  "entry": "svg_icon_gen.py",
+  "input": {
+    "demo": true
+  },
+  "expect_exit_code": 0,
+  "expect_stdout_sha256": "d100e4e99dc3e450450e2522aec58c7222d3ad664bb4cd12853eabd204a973eb",
+  "expect_stdout_lines": 2,
+  "expect_stderr_empty": true,
+  "snapshot": "Демо: иконка «стрелка» 64×64\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" role=\"img\"><title>Стрелка</title><rect x=\"0\" y=\"0\" width=\"64\" height=\"64\" rx=\"4\" fill=\"#ffffff\"/><polygon points=\"2,20.48 44.8,20.48 44.8,12.8 62,32.0 44.8,51.2 44.8,43.519999999999996 2,43.519999999999996\" fill=\"#f5c518\" stroke=\"#111111\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>"
+}

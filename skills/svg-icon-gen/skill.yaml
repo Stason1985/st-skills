@@ -1,0 +1,41 @@
+name: svg-icon-gen
+version: 0.1.0
+summary: "Генератор SVG-иконок"
+description: "размер иконки, viewBox, заливка, обводка и её толщина. Применяй, когда задача из блока «Дизайн и креативы»: генератор svg-иконок. Keywords: иконки, svg, иконка, генерация."
+modes:
+  - cli
+  - npm
+  - mcp
+read_only: true
+network: false
+dry_run: true
+npm_package: "svg-icon-gen-spru"
+script: "svg_icon_gen.py"
+input_schema:
+  type: object
+  properties:
+    input:
+      type: string
+    demo:
+      type: boolean
+    text:
+      type: string
+output_schema:
+  type: object
+  required: []
+  properties: {}
+exit_codes:
+  ok: 0
+  data_error: 1
+  runtime_error: 2
+  contract_error: 3
+capabilities:
+  - "8 базовых фигур"
+  - "размер иконки, viewBox, заливка, обводка и её толщина"
+  - "скругление углов и необязательный фон"
+  - "проверка результата парсером XML"
+  - "вывод в stdout или запись в файл"
+triggers:
+  - "задача из блока «Дизайн и креативы»: генератор svg-иконок;"
+  - "вход — локальный файл, сеть и API-ключи не нужны;"
+  - "нужно понятное объяснение и код выхода, а не «магия» без отчёта."

@@ -5,18 +5,18 @@
 оценивает по шкале 0–100, выводит план исправлений. Только стандартная библиотека.
 """
 from __future__ import annotations
-
-import argparse
-import json
-import re
-from dataclasses import dataclass, field, asdict
-from pathlib import Path
 import sys as _sys
 if "--self-test" in _sys.argv:
     import os as _os
     _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
     from _selftest import run_self_test
     raise SystemExit(run_self_test(__file__))
+
+import argparse
+import json
+import re
+from dataclasses import dataclass, field, asdict
+from pathlib import Path
 
 MAX_PERMISSIONS = 10
 MAX_LOOKUPS = 10

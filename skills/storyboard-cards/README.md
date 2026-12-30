@@ -15,7 +15,7 @@
 ## Установка
 
 ```bash
-cp -r storyboard-cards ~/.spru/skills/
+cp -r storyboard-cards ~/.agents/skills/
 python3 storyboard-cards/scripts/storyboard_cards.py --self-test
 ```
 

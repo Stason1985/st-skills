@@ -15,7 +15,7 @@ S.T. skill from the "Операционка" block (ops).
 ## Install
 
 ```bash
-cp -r okr-draft ~/.spru/skills/
+cp -r okr-draft ~/.agents/skills/
 python3 okr-draft/scripts/okr_draft.py --self-test
 ```
 
