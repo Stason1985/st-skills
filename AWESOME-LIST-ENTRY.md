@@ -1,6 +1,6 @@
-## S.T. Skills — deterministic offline skills for AI agents
+## S.T. Skills — deterministic offline skills for agents
 
-83 deterministic, offline skills (Python 3.12 stdlib only, no API keys) plus one recipe "SEO-аудит за 4 шага" that ends in a client-ready PDF. Every skill ships a golden eval; the portfolio currently passes 83/84 with a 99.9 average.
+84 deterministic, offline skills (Python 3.12 stdlib only, no API keys) plus one recipe "SEO-аудит за 4 шага" that ends in a client-ready PDF. Every skill ships a golden eval; the portfolio currently passes 84/85 with a 99.9 average.
 
 - Repo: https://github.com/Stason1985/st-skills
 - Landing with a free, keyless live demo: https://st-skills.ru/demo/
