@@ -1410,7 +1410,7 @@
     {
       "name": "design-audit",
       "slug": "design-audit",
-      "task": "Design Audit — ревью вёрстки на «AI-паттерны»",
+      "task": "Design Audit — ревью вёрстки на шаблонные паттерны",
       "description": "Находит в HTML/CSS типичные признаки сгенерированного дизайна: градиентный текст, glassmorphism, пустые секции, одинаковые CTA, стены одинаковых карточек, теневой спам. Keywords: design audit, html linter, ui review, вёрстка, проверка лендинга.",
       "triggers": [],
       "capabilities": [],
@@ -4377,7 +4377,7 @@
       "name": "sql-explainer-optimizer",
       "slug": "sql-explainer-optimizer",
       "task": "SQL-ассистент",
-      "description": "SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table list) and a question, then runs it locally in a temporary SQLite database (CREATE TABLE/INDEX/VIEW only, temporary file is deleted). Keywords: sql, query, select, schema, sqlite.",
+      "description": "SQL assistant for agents: builds a safe SELECT query from a schema (DDL, table list) and a question, then runs it locally in a temporary SQLite database (CREATE TABLE/INDEX/VIEW only, temporary file is deleted). Keywords: sql, query, select, schema, sqlite.",
       "triggers": [
         "Есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам».",
         "Нужно проверить, что запрос к неизвестной БД ничего не меняет.",
@@ -5252,7 +5252,7 @@
       "description": "Сверяет цены, площади, даты, телефоны и ссылки в готовом тексте с исходными источниками. Применяй, когда объявление, пост или КП готовы, но в тексте есть цены, площади, даты и контакты. Keywords: проверка фактов, цифры, цены, перед публикацией.",
       "triggers": [
         "объявление, пост или КП готовы, но в тексте есть цены, площади, даты и контакты;",
-        "текст писал ИИ или переписывал человек — риск чужой цифры;",
+        "текст писал автомат или переписывал человек — риск чужой цифры;",
         "перед отправкой ссылки или файла: сначала проверь, что в тексте нет расхождений с источником;",
         "нужно понять, что конкретно «не готово» к публикации."
       ],
