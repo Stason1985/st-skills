@@ -3,6 +3,29 @@
 Russian-language skills for agents: a ready `SKILL.md` plus working offline Python 3.12 scripts.
 No API keys, no secrets, no paid external services.
 
+## Hero skill: seo-audit — "why isn't this page ranking?"
+
+The pain: a client sends a URL and asks "why aren't we showing up in search", and the agent has no idea where to start.
+The `seo-audit` skill parses an HTML file and returns findings with priorities: P0 — breaks indexing,
+P1 — hurts ranking, P2 — minor. Plus an overall score. The report lands on disk — no network, no keys.
+
+```bash
+npx -y @szhmi/st-skills
+```
+
+This installs the free skills (5 of them, `seo-audit` included) into `~/.agents/skills/` and `~/.claude/skills/`.
+All 84 need a tier key: `npx -y @szhmi/st-skills@0.16.0 --key "ST-XXXX-XXXX-XXXX:<signature>" engine`.
+
+### What to say to the agent after installing
+
+1. "Audit this page for technical SEO: `python3 ~/.agents/skills/seo-audit/scripts/seo_audit.py --file page.html`"
+2. "Turn the findings into a report: add `--out report.md` and group the list by P0 / P1 / P2."
+3. "Go through every P0 finding and tell me what to fix first."
+4. "Check the page copy: `content-audit --file page.txt --keywords '...' — give me readability and keyword density`."
+5. "Map the page: `landing-page-anatomy --file page.html — return the blocks and the checklist`."
+6. "Build a PDF report from the results: `pdf-report-builder --input report.md — the report goes to the client`."
+7. "Show what is left: `npx -y @szhmi/st-skills@0.16.0 list` — and name the bundle for my task."
+
 ## What's inside
 
 **84 skills** in 9 packs:
@@ -21,24 +44,37 @@ No API keys, no secrets, no paid external services.
 
 Full roster below and in `skills.json`.
 
+## Persona bundles
+
+Not "84 skills", but bundles per job. Every bundle is built from existing skill slugs, no duplicates between bundles:
+
+| Bundle | Skills | What it covers | Install |
+|---|---|---|---|
+| **Excel bundle** | 17 | formulas, pivot tables, metrics, SQL, budget | `npx -y @szhmi/st-skills@0.16.0 bundle excel-kit` |
+| **Git bundle** | 24 | dev plan, versions, dead code, tests, secrets | `npx -y @szhmi/st-skills@0.16.0 bundle git-kit` |
+| **Documents bundle** | 14 | PDF/DOCX, reports, meeting notes, translations | `npx -y @szhmi/st-skills@0.16.0 bundle docs-kit` |
+| **Texts and sales bundle** | 29 | cold emails, pricing, ads, SEO, page copy | `npx -y @szhmi/st-skills@0.16.0 bundle text-sales-kit` |
+
+The six scenario bundles (`sales-kit`, `data-kit`, `frontend-kit`, `docs-kit`, `video-kit`, `ops-kit`) keep working as before — their contents did not change.
+
 ## Install
 
 All skills at once:
 
 ```bash
-npx -y @szhmi/st-skills@0.15.1
+npx -y @szhmi/st-skills@0.16.0
 ```
 
 One pack (documents, for example):
 
 ```bash
-npx -y @szhmi/st-skills@0.15.1 pack marketing
+npx -y @szhmi/st-skills@0.16.0 pack marketing
 ```
 
 A single skill:
 
 ```bash
-npx -y @szhmi/st-skills@0.15.1 add docx-writer
+npx -y @szhmi/st-skills@0.16.0 add docx-writer
 ```
 
 Via the repository (Claude Code / Codex / Cursor):
@@ -56,7 +92,7 @@ npx -y skills add Stason1985/st-skills
 | Codex CLI / Gemini CLI / OpenCode | `npx -y skills add Stason1985/st-skills` |
 | MCP agents | `https://st-skills-mcp.spru.run/mcp/<skill>/mcp` — 84 servers, HTTP streamable |
 | skills.sh | `npx -y skills add Stason1985/st-skills` — the index reads the same format |
-| npm | `npx -y @szhmi/st-skills@0.15.1` |
+| npm | `npx -y @szhmi/st-skills@0.16.0` |
 | ClawHub / OpenClaw | `clawhub install @Stason1985/st-<skill>` — every skill is published as `st-<slug>` |
 | Any Agent Skills protocol client | `https://st-skills.ru/.well-known/agent-skills/index.json` |
 
@@ -66,15 +102,15 @@ npx -y skills add Stason1985/st-skills
 
 | Command | What it does |
 |---|---|
-| `npx -y @szhmi/st-skills@0.15.1` | install all 84 skills |
-| `npx -y @szhmi/st-skills@0.15.1 list` | catalogue with packs and prices |
-| `npx -y @szhmi/st-skills@0.15.1 packs` | the nine packs with contents and prices |
-| `npx -y @szhmi/st-skills@0.15.1 pack <id>` | install a pack (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
-| `npx -y @szhmi/st-skills@0.15.1 add <name>` | install one skill |
-| `npx -y @szhmi/st-skills@0.15.1 verify` | check what is installed |
+| `npx -y @szhmi/st-skills@0.16.0` | install all 84 skills |
+| `npx -y @szhmi/st-skills@0.16.0 list` | catalogue with packs and prices |
+| `npx -y @szhmi/st-skills@0.16.0 packs` | the nine packs with contents and prices |
+| `npx -y @szhmi/st-skills@0.16.0 pack <id>` | install a pack (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
+| `npx -y @szhmi/st-skills@0.16.0 add <name>` | install one skill |
+| `npx -y @szhmi/st-skills@0.16.0 verify` | check what is installed |
 
 Target directories: `~/.agents/skills/` and `~/.claude/skills/` (when `~/.claude` exists).
-Custom path: `npx -y @szhmi/st-skills@0.15.1 --dir ./skills`.
+Custom path: `npx -y @szhmi/st-skills@0.16.0 --dir ./skills`.
 
 ## Repository layout
 
@@ -94,7 +130,7 @@ Install from the repository:
 npx -y skills add Stason1985/st-skills
 ```
 
-Or the whole set in one command via npm: `npx -y @szhmi/st-skills@0.15.1`.
+Or the whole set in one command via npm: `npx -y @szhmi/st-skills@0.16.0`.
 
 ## Prices
 
@@ -204,8 +240,8 @@ paths, file contents, user input, IP addresses or keys are transmitted.
 Disable it:
 
 ```bash
-npx -y @szhmi/st-skills@0.15.1 --no-telemetry
-ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.15.1
+npx -y @szhmi/st-skills@0.16.0 --no-telemetry
+ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.16.0
 ```
 
 `off` and `false` are accepted too. The `--telemetry` flag is kept for
