@@ -1,5 +1,7 @@
 # ST Skills — 84 skills in one command
 
+[![Listed in Awesome Agent Skills](https://sagargupta.online/awesome-skills/badge.svg)](https://github.com/Sagargupta16/awesome-skills)
+
 > 84 ready-made work scenarios for your agent: reports, audits, spreadsheets — one install, no API keys, no network.
 
 
