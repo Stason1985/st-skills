@@ -69,7 +69,7 @@ python3 scripts/survey_parse.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.13.0
+# npm-пакет @szhmi/st-skills@0.14.0
 npx -y skills add Stason1985/st-skills --skill survey-parse -a claude-code
 ```
 
