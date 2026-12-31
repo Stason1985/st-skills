@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "st-skills",
   "displayName": "S.T. Skills",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "description": "84 детерминированных офлайн-навыка для агентов: SEO-аудит, разбор страниц, семантика, контент-аудит, PDF-отчёты, лиды, финансы, данные. Без API-ключей и без сети. Eval: 84 из 85 целей идеальны, средний балл 99.9.",
   "author": {
     "name": "Stas Shakun",
