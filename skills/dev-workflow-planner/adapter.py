@@ -18,7 +18,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-sys.path.insert(0, os.path.join(ROOT, "..", "..", "platform", "skill-core"))
+sys.path.insert(0, os.path.join(ROOT, ".."))  # корень пакета: там лежит пакет skill_core/
 
 from skill_core import SkillRunner, emit, load_manifest, main as core_main  # noqa: E402
 from skill_core.core import SkillError  # noqa: E402
