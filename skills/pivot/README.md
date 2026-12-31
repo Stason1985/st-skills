@@ -74,7 +74,7 @@ python3 scripts/pivot_lite.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.15.0
+# npm-пакет @szhmi/st-skills@0.15.1
 npx -y skills add Stason1985/st-skills --skill pivot -a claude-code
 ```
 
