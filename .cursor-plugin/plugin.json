@@ -1,8 +1,8 @@
 {
   "name": "st-skills",
   "displayName": "S.T. Skills",
-  "version": "0.4.0",
-  "description": "83 детерминированных офлайн-навыка для ИИ-агентов: SEO-аудит, разбор страниц, семантика, контент-аудит, PDF-отчёты, лиды, финансы, данные. Без API-ключей, без сети, eval 84/84.",
+  "version": "0.12.0",
+  "description": "84 детерминированных офлайн-навыка для агентов: SEO-аудит, разбор страниц, семантика, контент-аудит, PDF-отчёты, лиды, финансы, данные. Без API-ключей и без сети. Eval: 84 из 85 целей идеальны, средний балл 99.9.",
   "author": {
     "name": "Stas Shakun",
     "url": "https://github.com/Stason1985"
@@ -33,6 +33,7 @@
     "skills/deliverability",
     "skills/demand-trends",
     "skills/design-audit",
+    "skills/dev-workflow-planner",
     "skills/document-extractor",
     "skills/docx-writer",
     "skills/expense-categorizer",
