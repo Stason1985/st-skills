@@ -1,0 +1,22 @@
+{
+  "name": "st-skills",
+  "interface": {
+    "displayName": "S.T. Skills"
+  },
+  "plugins": [
+    {
+      "name": "st-skills",
+      "description": "84 детерминированных офлайн-навыка для агентов: SEO-аудит, разбор страниц, семантика, контент-аудит, PDF-отчёты, лиды, финансы, данные. Без API-ключей и без сети.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Stason1985/st-skills",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
