@@ -9,8 +9,10 @@ const req = createRequire(import.meta.url);
 
 export const ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 export const KEY_PREFIX = 'ST-';
-export const PLAN_CODES = { free: 1, pro: 2, lifetime: 3, team: 4 };
-export const CODE_PLANS = { 1: 'free', 2: 'pro', 3: 'lifetime', 4: 'team' };
+export const SINGLE_KEY_PREFIX = 'SK-';
+export const PLAN_CODES = { free: 1, pro: 2, lifetime: 3, team: 4, single: 5 };
+export const CODE_PLANS = { 1: 'free', 2: 'pro', 3: 'lifetime', 4: 'team', 5: 'single' };
+export const SINGLE_PLAN_CODE = 5;
 export const EPOCH_2020 = Date.UTC(2020, 0, 1);
 const DAY = 86400000;
 
@@ -30,8 +32,17 @@ export function loadPublicKey(pkgRootDir) {
 export function decodeKey(key) {
   const k = String(key || '').trim().toUpperCase();
   if (!k) return { ok: false, reason: 'empty' };
-  if (!k.startsWith(KEY_PREFIX)) return { ok: false, reason: 'bad_format' };
-  const body = k.slice(KEY_PREFIX.length).replace(/-/g, '');
+  let prefix;
+  let body;
+  if (k.startsWith(SINGLE_KEY_PREFIX)) {
+    prefix = SINGLE_KEY_PREFIX;
+    body = k.slice(SINGLE_KEY_PREFIX.length).replace(/-/g, '');
+  } else if (k.startsWith(KEY_PREFIX)) {
+    prefix = KEY_PREFIX;
+    body = k.slice(KEY_PREFIX.length).replace(/-/g, '');
+  } else {
+    return { ok: false, reason: 'bad_format' };
+  }
   if (body.length !== 12 || [...body].some((c) => !ALPHABET.includes(c))) return { ok: false, reason: 'bad_format' };
   let value = 0;
   for (const c of body) value = value * 32 + ALPHABET.indexOf(c);
@@ -40,18 +51,23 @@ export function decodeKey(key) {
   const nonce = value % 2 ** 42;
   const plan = CODE_PLANS[planCode];
   if (!plan) return { ok: false, reason: 'unknown_plan' };
+  if ((prefix === SINGLE_KEY_PREFIX) !== (planCode === SINGLE_PLAN_CODE)) {
+    return { ok: false, reason: 'prefix_plan_mismatch' };
+  }
   return {
-    ok: true, key: k, plan, planCode, expDay,
+    ok: true, key: k, plan, planCode, expDay, prefix,
     expiresAt: expDay ? new Date(EPOCH_2020 + expDay * DAY).toISOString().slice(0, 10) : '',
   };
 }
 
-export function signMessage(key, planCode, expDay) {
-  return Buffer.from(`ST-SKILLS-1|${String(key).trim().toUpperCase()}|${planCode}|${expDay}`, 'utf8');
+export function signMessage(key, planCode, expDay, skill = '') {
+  let base = `ST-SKILLS-1|${String(key).trim().toUpperCase()}|${planCode}|${expDay}`;
+  if (planCode === SINGLE_PLAN_CODE) base += `|${String(skill || '').trim()}`;
+  return Buffer.from(base, 'utf8');
 }
 
 // Проверка подписи Ed25519. Возвращает {ok, reason}.
-export function verifySignature(publicKey, key, planCode, expDay, signatureB64) {
+export function verifySignature(publicKey, key, planCode, expDay, signatureB64, skill = '') {
   if (!publicKey) return { ok: false, reason: 'no_public_key' };
   let sig;
   try {
@@ -61,7 +77,7 @@ export function verifySignature(publicKey, key, planCode, expDay, signatureB64) 
   }
   if (sig.length !== 64) return { ok: false, reason: 'bad_signature' };
   try {
-    const good = req('node:crypto').verify(null, signMessage(key, planCode, expDay), publicKey, sig);
+    const good = req('node:crypto').verify(null, signMessage(key, planCode, expDay, skill), publicKey, sig);
     return good ? { ok: true, reason: '' } : { ok: false, reason: 'bad_signature' };
   } catch {
     return { ok: false, reason: 'bad_signature' };
@@ -76,6 +92,10 @@ export function parseLicenseToken(value) {
     try { return JSON.parse(raw); } catch { return null; }
   }
   const parts = raw.split(/[:|]/);
+  if (parts.length >= 3) {
+    // Формат тарифа single: KEY:BASE64SIG:SKILL — навык тоже входит в подпись.
+    return { key: parts[0].trim(), signature: parts[1].trim(), skill: parts.slice(2).join(':').trim() };
+  }
   if (parts.length >= 2) return { key: parts[0].trim(), signature: parts.slice(1).join(':').trim() };
   return { key: raw, signature: '' };
 }
@@ -110,12 +130,13 @@ export function writeLicenseFile(license, file) {
 
 // Полная проверка лицензии: подпись, план, срок.
 export function checkLicense(pkgRootDir, license, now = new Date()) {
-  const res = { ok: false, reason: '', plan: '', key: '', expiresAt: '', daysLeft: 0, expired: false };
+  const res = { ok: false, reason: '', plan: '', key: '', expiresAt: '', daysLeft: 0, expired: false, skill: '' };
   if (!license || typeof license !== 'object') { res.reason = 'no_license'; return res; }
   const parsed = decodeKey(license.key);
   if (!parsed.ok) { res.reason = parsed.reason; return res; }
+  const skill = String((license && license.skill) || '');
   const pub = loadPublicKey(pkgRootDir);
-  const sig = verifySignature(pub, parsed.key, parsed.planCode, parsed.expDay, license.signature);
+  const sig = verifySignature(pub, parsed.key, parsed.planCode, parsed.expDay, license.signature, skill);
   if (!sig.ok) { res.reason = sig.reason; return res; }
   const declared = String(license.plan || parsed.plan).toLowerCase();
   if (declared && declared !== parsed.plan) { res.reason = 'plan_mismatch'; return res; }
@@ -133,6 +154,7 @@ export function checkLicense(pkgRootDir, license, now = new Date()) {
   res.expiresAt = parsed.expiresAt;
   res.daysLeft = daysLeft;
   res.expired = expired;
+  res.skill = skill;
   return res;
 }
 
@@ -151,6 +173,12 @@ export function allowedSkills(pkgRootDir, license, now = new Date()) {
   const tier = tiers.find((t) => t.id === check.plan);
   const known = new Set((skills.skills || []).map((s) => s.name));
   const names = new Set(free);
+  if (check.plan === 'single') {
+    const skill = String(check.skill || '');
+    if (!skill) return { allowed: freeList, status: 'bad_skill', plan: 'single', check };
+    names.add(skill);
+    return { allowed: [...names].sort(), status: 'ok', plan: 'single', check };
+  }
   if (tier && check.plan !== 'free') {
     for (const n of tier.skills || tier.includes || []) if (known.has(n)) names.add(n);
   }
