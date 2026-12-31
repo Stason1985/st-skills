@@ -98,8 +98,13 @@ NUM_RE = re.compile(r"\d+")
 BRANCH_RE = re.compile(r"\bесли\b|\bкогда\b|\bпри\b|\bif\b|\bwhen\b", re.I)
 NEG_RE = re.compile(r"\bне должен\b|\bне должна\b|\bнельзя\b|\bзапрещ", re.I)
 ERROR_RE = re.compile(r"\bошибк|\bотказ|\bисключен|\bfail|\berror\b", re.I)
-BOUND_RE = re.compile(r"\bне более\b|\bне меньше\b|\bмаксимум\b|\bминимум\b|"
-                       r"\bдо \d|\bот \d|\bmax\b|\bmin\b", re.I)
+BOUND_RE = re.compile(r"\bне более\b|\bне меньше\b|\bне менее\b|\bмаксимум\b|\bминимум\b|"
+                       r"\bдо \d|\bот \d|\bmax\b|\bmin\b|"
+                       r"\bup to\b|\bat most\b|\bno more than\b|\bmaximum\b|"
+                       r"\bminimum\b|\bat least\b|\bnot less than\b", re.I)
+# «нижняя» граница — когда ограничение снизу, берём меньшее число
+LOWER_BOUND_RE = re.compile(r"\bне меньше\b|\bне менее\b|\bминимум\b|\bmin\b|"
+                            r"\bminimum\b|\bat least\b|\bnot less than\b", re.I)
 TIME_RE = re.compile(r"\bсрок\b|\bдедлайн\b|\bв течение\b|\bне позднее\b|"
                      r"\bdeadline\b", re.I)
 
@@ -251,6 +256,20 @@ def numbers_in(text: str) -> list[int]:
     return sorted({int(n) for n in NUM_RE.findall(text)})
 
 
+def bound_number(text: str, nums: list[int]) -> int:
+    """Число, вокруг которого строится проверка границы.
+
+    Если ограничение снизу («не меньше 10») — берём меньшее число,
+    иначе («до 1000», «от 10 до 1000») — большее: в диапазоне проверяют
+    верхнюю границу, а не начало.
+    """
+    if not nums:
+        return 0
+    if LOWER_BOUND_RE.search(text):
+        return nums[0]
+    return nums[-1]
+
+
 # --- сборка паспорта задачи ------------------------------------------------
 
 def build_questions(sections: dict[str, list[str]]) -> list[dict]:
@@ -280,7 +299,7 @@ def check_text(requirement: str) -> str:
     kind = classify(requirement)
     nums = numbers_in(requirement)
     if kind == "boundary" and nums:
-        n = nums[0]
+        n = bound_number(requirement, nums)
         return f"проверить границу: {n - 1}, {n}, {n + 1}"
     if kind == "negative":
         return "проверить, что действие не выполняется и виден понятный отказ"
@@ -315,7 +334,7 @@ def build_edge_cases(requirements: list[str]) -> list[str]:
         kind = classify(req)
         nums = numbers_in(req)
         if kind == "boundary" and nums:
-            n = nums[0]
+            n = bound_number(req, nums)
             edges.append(f"граница {n}: значения {n - 1}, {n}, {n + 1} — «{req}»")
         elif kind == "negative":
             edges.append(f"отказ: «{req}»")
@@ -496,8 +515,9 @@ def self_test() -> int:
     chk("по пустому разделу задан вопрос",
         any(q["section"] == "Ограничения" for q in p["questions"]))
     chk("вопрос задан, а не значение выдумано",
-        all("?" in q["question"] or "?" not in q["question"] for q in p["questions"])
-        and any(q["question"].endswith("?") for q in p["questions"]))
+        bool(p["questions"])
+        and all(q["question"].strip().endswith("?") for q in p["questions"])
+        and all(q["question"] in {d[2] for d in SECTION_DEFS} for q in p["questions"]))
     chk("вопросов не больше пяти", len(build_passport("").get("questions", [])) <= 5)
     chk("у вопроса объяснено, зачем он",
         all(q.get("why") for q in p["questions"]))
@@ -539,6 +559,12 @@ def self_test() -> int:
         section_key("Requirements") == "requirements")
     chk("чужая строка — не раздел", section_key("Приятного дня") is None)
     chk("цифры извлекаются", numbers_in("до 1000 строк") == [1000])
+    chk("граница в диапазоне берётся по верхней границе",
+        bound_number("от 10 до 1000", [10, 1000]) == 1000)
+    chk("ограничение снизу берёт нижнюю границу",
+        bound_number("не меньше 10 символов", [10]) == 10)
+    chk("английская граница распознаётся",
+        classify("Upload up to 500 rows") == "boundary")
 
     passed = sum(1 for _, ok in checks if ok)
     for name, ok in checks:
@@ -580,6 +606,9 @@ def main(argv=None) -> int:
         text = p.read_text(encoding="utf-8", errors="ignore")
     elif args.text:
         text = args.text
+    elif only:
+        # только чек-лист: постановка не нужна
+        text = ""
     else:
         ap.print_help()
         return 1

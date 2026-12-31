@@ -13,7 +13,7 @@ If you are just getting started in development, a normal task looks like a mess:
 
 | Step | What happens | Why it helps |
 |---|---|---|
-| 1. Clarify | the skill asks up to 5 short questions about the brief | so you stop guessing and stop doing extra work |
+| 1. Clarify | the skill asks short questions about the brief (no more than 5) | so you stop guessing and stop doing extra work |
 | 2. Plan | requirements become steps S1, S2, S3… with a clear result | so you can see what to do and in which order |
 | 3. Check | every step gets one check and the rule "check first, code second" | so you are not afraid to break it and see errors right away |
 | 4. Hand over | definition of done and a review checklist | so the task is finished, not "almost" |
@@ -81,7 +81,7 @@ check fails again. That is "test first".
 | Feature | Status |
 |---|---|
 | splits a brief into sections: goal, requirements, constraints, acceptance criteria and others | implemented |
-| up to 5 plain questions about missing sections, each with a "why" | implemented |
+| no more than 5 plain questions about missing required sections (goal, requirements, constraints, acceptance criteria), each with a "why" | implemented |
 | splits requirements into steps with a verifiable result and a check | implemented |
 | types each requirement: rule, branch, negative, error, boundary, time | implemented |
 | test-first checklist: red check first, implementation second | implemented |
@@ -128,6 +128,7 @@ check fails again. That is "test first".
 
 - parsing is textual: sections are recognised by headings and synonyms, not by meaning;
 - steps come from the "Requirements" section; if it is missing, the skill asks instead of guessing;
-- checks in steps are formulations, not executable code.
+- checks in steps are formulations, not executable code;
+- the skill writes no code and runs no tests.
 
 Portfolio block: dev — Dev & quality.

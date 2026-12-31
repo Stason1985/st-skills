@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -20,6 +21,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "..", "..", "platform", "skill-core"))
 
 from skill_core import SkillRunner, emit, load_manifest, main as core_main  # noqa: E402
+from skill_core.core import SkillError  # noqa: E402
 
 SCRIPT = os.path.join(HERE, "scripts", "dev_flow.py")
 
@@ -28,9 +30,11 @@ FLAGS = {'--spec': 'SPEC', '--text': 'TEXT', '--format': 'FORMAT',
          '--checklist': 'CHECKLIST', '--out': 'OUT',
          '--demo': '', '--self-test': ''}
 # флаги, значение которых — путь к файлу или каталогу
-PATH_FLAGS = []
+PATH_FLAGS = ['--spec']
 # флаги, в которые навык пишет результат
 WRITE_FLAGS = ['--out']
+# флаги, у которых значение обязательно (берутся и после «--», и через «=»)
+VALUE_FLAGS = {'--spec', '--text', '--format', '--checklist', '--out'}
 # основной флаг входа из файла и основной флаг текстового входа
 FILE_FLAG = '--spec'
 TEXT_FLAG = '--text'
@@ -68,20 +72,51 @@ def _path_ok(value, write=False):
     return os.path.exists(path)
 
 
+def _path_safe(value):
+    """Проверить путь без требования существования файла.
+
+    Используется для --spec: если файла нет, сам скрипт честно сообщает
+    «файл не найден» и возвращает код 1, а не молчит и не пишет отчёт.
+    """
+    if not isinstance(value, str):
+        return False
+    value = value.strip()
+    if not value or len(value) > 400:
+        return False
+    if "\n" in value or "\x00" in value:
+        return False
+    if ".." in value.replace("\\", "/").split("/"):
+        return False
+    path = os.path.abspath(os.path.expanduser(value))
+    for denied in DENY_DIRS:
+        if path == denied or path.startswith(denied + os.sep):
+            return False
+    return True
+
+
 def _value_ok(flag, value):
     """Проверить значение флага: короткая строка без управляющих символов."""
     if not isinstance(value, str):
         return False
     if len(value) > 2000:
         return False
-    if "\n" in value or "\x00" in value:
+    if "\x00" in value:
         return False
+    if flag == '--text':
+        # это текст постановки: переносы строк допустимы, путь не проверяем
+        return True
+    if flag == '--spec':
+        return _path_safe(value)
     if flag in WRITE_FLAGS:
         return _path_ok(value, write=True)
-    if flag in PATH_FLAGS:
-        return _path_ok(value, write=False)
-    if value.startswith(("/", "./", "../", "~")) or ("/" in value and "." in value.split("/")[-1]):
-        return _path_ok(value, write=False)
+    if flag == '--format':
+        # неизвестный формат пусть разрулит сам скрипт (код выхода 2)
+        return bool(re.fullmatch(r"[A-Za-z0-9_.]{1,40}", value.strip()))
+    if flag == '--checklist':
+        # неизвестный чек-лист пусть разрулит сам скрипт (код выхода 3)
+        return bool(re.fullmatch(r"[A-Za-z0-9_.-]{1,40}", value.strip()))
+    if "\n" in value:
+        return False
     return True
 
 
@@ -103,7 +138,8 @@ def _sanitize(raw):
             continue
         if inline:
             value = inline
-        elif flag in PATH_FLAGS or flag in WRITE_FLAGS:
+        elif flag in VALUE_FLAGS:
+            # значение идёт отдельным словом: «--text значение»
             if i < len(items) and not items[i].startswith("--"):
                 value = items[i]
                 i += 1
@@ -128,8 +164,10 @@ def _run(payload, dry_run=False):
     if payload.get("demo"):
         args.append("--demo")
     raw_input = payload.get("input")
+    if not raw_input:
+        raw_input = payload.get("text")
     if isinstance(raw_input, str) and raw_input.strip():
-        if FILE_FLAG and _path_ok(raw_input):
+        if FILE_FLAG and _path_safe(raw_input) and os.path.exists(raw_input):
             args += [FILE_FLAG, raw_input]
         elif TEXT_FLAG:
             args += [TEXT_FLAG, raw_input]
@@ -158,7 +196,11 @@ def _run(payload, dry_run=False):
     proc = subprocess.run([sys.executable, SCRIPT] + args,
                           capture_output=True, text=True, timeout=120)
     if proc.returncode != 0:
-        raise RuntimeError(proc.stderr.strip()[:500] or f"код выхода {proc.returncode}")
+        message = proc.stderr.strip()[:500] or f"код выхода {proc.returncode}"
+        # коды скрипта совпадают с кодами контракта: 1 — плохой ввод,
+        # 2 — сбой во время работы, 3 — неверный запрос (чек-лист)
+        code = proc.returncode if proc.returncode in (1, 2, 3) else 2
+        raise SkillError(message, code)
     data = {"stdout": proc.stdout, "exit_code": proc.returncode}
     return data, warnings
 

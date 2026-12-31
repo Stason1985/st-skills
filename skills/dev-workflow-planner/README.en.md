@@ -27,7 +27,7 @@ run it before every task.
 
 | Step | What happens | Why it helps |
 |---|---|---|
-| 1. Clarify | up to 5 short questions about the brief | so you stop guessing and stop doing extra work |
+| 1. Clarify | short questions about the brief, no more than 5 | so you stop guessing and stop doing extra work |
 | 2. Plan | requirements become steps S1, S2… with a clear result | so you can see the order of work |
 | 3. Check | one check per step, rule "check first, code second" | so you see the error right away |
 | 4. Hand over | definition of done and a review checklist | so the task is finished, not "almost" |
@@ -58,7 +58,7 @@ run it before every task.
 | `--out` | path | write the report to this file |
 | `input` | string | main skill input |
 
-Output: a JSON object with `data`, `warnings` and `errors`; exit code 0 — success, 1 — input error, 2 — runtime error, 3 — unknown checklist.
+Output: a human-readable report (markdown, or json with `--format`); through the adapter — a JSON object with `data`, `warnings` and `errors`. Exit code 0 — success, 1 — input error, 2 — runtime error, 3 — unknown checklist.
 
 ## Example run
 
@@ -70,7 +70,7 @@ python3 scripts/dev_flow.py --spec task.md --out passport.md
 
 | Section | Content |
 |---|---|
-| Clarifying questions | up to 5 short questions about missing sections: goal, requirements, constraints, acceptance criteria — each with a "why" |
+| Clarifying questions | no more than 5 short questions about missing required sections: goal, requirements, constraints, acceptance criteria — each with a "why" |
 | Steps | S1, S2… taken from requirements: type, verifiable result, check, order "check first, code second" |
 | Test-first checklist | 9 points: red check → implementation → green check |
 | Edge cases | numeric boundaries, branches, negatives, empty and big input, repeated run |
@@ -90,7 +90,7 @@ python3 scripts/dev_flow.py --spec task.md --out passport.md
 - writing is allowed only to the file given in `--out`; no other file is changed;
 - `network: false` — network calls are blocked;
 - secrets and keys are never read and never logged;
-- `--dry-run` writes nothing: report writing is disabled;
+- `--dry-run` (a platform flag, not a script flag) writes nothing: report writing is disabled;
 - system directories are never read, a path with `..` is rejected.
 
 ## Permissions
