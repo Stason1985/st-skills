@@ -1,4 +1,4 @@
-# Design Audit — ревью вёрстки на «AI-паттерны»
+# Design Audit — ревью вёрстки на шаблонные паттерны
 
 **Находит в HTML/CSS типичные признаки сгенерированного дизайна: градиентный текст, glassmorphism, пустые секции, одинаковые CTA, стены одинаковых карточек, теневой спам. Keywords: design audit, html linter, ui review, вёрстка, проверка лендинга.**
 
@@ -67,7 +67,7 @@ python3 scripts/design_audit.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.12.0
+# npm-пакет @szhmi/st-skills@0.13.0
 npx -y skills add Stason1985/st-skills --skill design-audit -a claude-code
 ```
 
