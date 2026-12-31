@@ -74,7 +74,7 @@ python3 scripts/data_dictionary.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.14.0
+# npm-пакет @szhmi/st-skills@0.15.0
 npx -y skills add Stason1985/st-skills --skill data-dictionary -a claude-code
 ```
 
