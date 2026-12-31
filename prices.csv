@@ -1,0 +1,4 @@
+id,название,url,валюта,было,стало,изменение_процентов,дата,история
+obj-a,Объект А,https://example.com/a,₽,,,,,0
+obj-b,Объект Б,https://example.com/b,₽,,,,,0
+obj-c,Объект В,https://example.com/c,₽,,,,,0
