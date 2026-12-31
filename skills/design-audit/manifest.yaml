@@ -4,7 +4,7 @@ version: 0.1.0
 category: web-quality
 subgroup: audits
 description: "Находит в HTML/CSS типичные признаки сгенерированного дизайна: градиентный текст, glassmorphism, пустые секции, одинаковые CTA, стены одинаковых карточек, теневой спам. Keywords: design audit, html linter, ui review, вёрстка, проверка лендинга."
-summary: "Design Audit — ревью вёрстки на «AI-паттерны»"
+summary: "Design Audit — ревью вёрстки на шаблонные паттерны"
 inputs:
   - input
   - demo
