@@ -112,7 +112,7 @@ python3 scripts/dev_flow.py --spec task.md --out passport.md
 ## Install
 
 ```bash
-# npm package @szhmi/st-skills@0.14.0
+# npm package @szhmi/st-skills@0.15.0
 npx -y skills add Stason1985/st-skills --skill dev-workflow-planner -a claude-code
 ```
 
