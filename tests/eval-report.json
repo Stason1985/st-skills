@@ -24,7 +24,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.062,
+        "seconds": 0.093,
         "sha_mismatch": false,
         "stderr": "",
         "network_note": "сетевой режим офлайн-прогоном не проверяется",
@@ -51,7 +51,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.047,
+        "seconds": 0.038,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -77,7 +77,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -103,7 +103,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.088,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -129,7 +129,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
         "network": "генерирует сетевой код, сам в сеть не ходит",
@@ -156,7 +156,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.043,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -182,7 +182,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.031,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -208,7 +208,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.039,
+        "seconds": 0.074,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -234,7 +234,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.03,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -260,7 +260,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.031,
+        "seconds": 0.047,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -286,7 +286,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.057,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -312,7 +312,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.049,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -338,7 +338,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.039,
+        "seconds": 0.06,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -364,7 +364,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.029,
+        "seconds": 0.032,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -390,7 +390,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -416,7 +416,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.061,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -442,7 +442,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.049,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -468,7 +468,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -494,7 +494,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.045,
+        "seconds": 0.041,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -546,7 +546,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.044,
+        "seconds": 0.054,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -572,7 +572,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -598,7 +598,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.046,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -624,7 +624,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.039,
+        "seconds": 0.05,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -650,7 +650,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.042,
+        "seconds": 0.063,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -676,7 +676,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.061,
+        "seconds": 0.049,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -728,7 +728,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.033,
+        "seconds": 0.039,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -754,7 +754,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -780,7 +780,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.046,
+        "seconds": 0.049,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -806,7 +806,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.039,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -832,7 +832,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.042,
+        "seconds": 0.051,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -858,7 +858,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.033,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -884,7 +884,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.066,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -910,7 +910,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.033,
+        "seconds": 0.046,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -936,7 +936,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.033,
+        "seconds": 0.058,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -962,7 +962,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.028,
+        "seconds": 0.031,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -988,7 +988,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1014,7 +1014,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1040,7 +1040,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1066,7 +1066,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.031,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1092,7 +1092,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.043,
+        "seconds": 0.038,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1118,7 +1118,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.039,
+        "seconds": 0.052,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1144,7 +1144,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.04,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1170,7 +1170,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1222,7 +1222,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.049,
+        "seconds": 0.048,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1248,7 +1248,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.05,
+        "seconds": 0.053,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1274,7 +1274,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.048,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1300,7 +1300,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.044,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1326,7 +1326,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.664,
+        "seconds": 0.868,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1352,7 +1352,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.033,
+        "seconds": 0.043,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1378,7 +1378,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.033,
+        "seconds": 0.04,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1404,7 +1404,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1430,7 +1430,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.041,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1456,7 +1456,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.048,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1482,7 +1482,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.039,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1534,7 +1534,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.038,
+        "seconds": 0.041,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1560,7 +1560,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1586,7 +1586,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.046,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1612,7 +1612,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.038,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1638,7 +1638,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.031,
+        "seconds": 0.038,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1664,7 +1664,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.037,
+        "seconds": 0.044,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1690,7 +1690,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.044,
+        "seconds": 0.07,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1716,7 +1716,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.058,
+        "seconds": 0.072,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1742,7 +1742,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.56,
+        "seconds": 0.573,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1768,7 +1768,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.093,
+        "seconds": 0.096,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1794,7 +1794,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.031,
+        "seconds": 0.035,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1820,7 +1820,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.031,
+        "seconds": 0.037,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1846,7 +1846,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1872,7 +1872,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.03,
+        "seconds": 0.049,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1898,7 +1898,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.043,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1924,7 +1924,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.036,
+        "seconds": 0.043,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1950,7 +1950,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.041,
+        "seconds": 0.042,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -1976,7 +1976,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.033,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -2002,7 +2002,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.034,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -2028,7 +2028,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.039,
+        "seconds": 0.036,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -2054,7 +2054,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.04,
+        "seconds": 0.041,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -2080,7 +2080,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.032,
+        "seconds": 0.039,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -2106,7 +2106,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.034,
+        "seconds": 0.045,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -2132,7 +2132,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.038,
+        "seconds": 0.049,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -2158,7 +2158,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.045,
+        "seconds": 0.053,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -2184,7 +2184,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.035,
+        "seconds": 0.039,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
@@ -2210,7 +2210,7 @@
         "selftest_min_10": true
       },
       "detail": {
-        "seconds": 0.054,
+        "seconds": 0.079,
         "sha_mismatch": false,
         "stderr": "",
         "invented_fields_note": "не применимо: вывод — человекочитаемый отчёт, output_schema.properties пуст",
