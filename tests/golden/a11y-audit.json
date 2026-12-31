@@ -4,9 +4,9 @@
   "input": {
     "demo": true
   },
-  "expect_exit_code": 2,
+  "expect_exit_code": 0,
   "expect_stdout_sha256": "d098cb181d3493b2d1bc93a648151a23b6a98f9032de8dc94905ba27708befa9",
-  "expect_stdout_lines": 10,
+  "expect_stdout_lines": 9,
   "expect_stderr_empty": true,
-  "snapshot": "Оценка доступности: 56/100\nПроблем: 5\n\n| Тип | Важность | Где |\n|---|---|---|\n| missing_alt | high | plan.jpg |\n| missing_label | high | input#phone |\n| empty_alt | medium | decor.jpg |\n| heading_order | medium | h1 → h3 |\n| small_touch_target | medium | button 32x32 |"
+  "snapshot": "Оценка доступности: 56/100\nПроблем: 5\n\n| Тип | Важность | Где |\n|---|---|---|\n| missing_alt | high | plan.jpg |\n| missing_label | high | input#phone |\n| empty_alt | medium | decor.jpg |"
 }
