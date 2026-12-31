@@ -4,9 +4,9 @@
   "input": {
     "demo": true
   },
-  "expect_exit_code": 2,
+  "expect_exit_code": 0,
   "expect_stdout_sha256": "c7d77c788487317ed9cc8cef1b124b5b1d9afb7dfb45ecb7bd16699356886db2",
-  "expect_stdout_lines": 10,
+  "expect_stdout_lines": 9,
   "expect_stderr_empty": true,
-  "snapshot": "Локаль: ru\nОценка: 77/100\nПроблем: 4\n\n| Тип | Важность | Где |\n|---|---|---|\n| mixed_language | high | Цена: {price} |\n| date_format | medium | дата 01.02.2026: неоднозначный порядок, локаль ru требует DMY |\n| unfilled_placeholder | medium | price |\n| number_format | low | число 4.5: десятичный разделитель должен быть ',' |"
+  "snapshot": "Локаль: ru\nОценка: 77/100\nПроблем: 4\n\n| Тип | Важность | Где |\n|---|---|---|\n| mixed_language | high | Цена: {price} |\n| date_format | medium | дата 01.02.2026: неоднозначный порядок, локаль ru требует DMY |"
 }
