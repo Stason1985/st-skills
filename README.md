@@ -1,6 +1,6 @@
-# ST Skills — 84 AI-навыков одной командой
+# ST Skills — 84 навыков одной командой
 
-Русскоязычные навыки для ИИ-агентов: готовый `SKILL.md` + рабочие офлайн-скрипты на Python 3.12.
+Русскоязычные навыки для агентов: готовый `SKILL.md` + рабочие офлайн-скрипты на Python 3.12.
 Без API-ключей, без секретов, без платных внешних сервисов.
 
 ## Что внутри
@@ -23,22 +23,28 @@
 
 ## Установка
 
-Все навыки сразу:
+Бесплатные навыки (5 штук) — без ключа:
 
 ```bash
-npx -y @szhmi/st-skills@0.12.0
+npx -y @szhmi/st-skills@0.13.0
+```
+
+Полный набор по тарифу — с ключом:
+
+```bash
+npx -y @szhmi/st-skills@0.13.0 --key "ST-XXXX-XXXX-XXXX:<подпись>" engine
 ```
 
 Один блок (например, документы):
 
 ```bash
-npx -y @szhmi/st-skills@0.12.0 pack docs
+npx -y @szhmi/st-skills@0.13.0 pack docs
 ```
 
 Один навык:
 
 ```bash
-npx -y @szhmi/st-skills@0.12.0 add docx-writer
+npx -y @szhmi/st-skills@0.13.0 add docx-writer
 ```
 
 Через репозиторий (для Claude Code / Codex / Cursor):
@@ -56,7 +62,7 @@ npx -y skills add Stason1985/st-skills
 | Codex CLI / Gemini CLI / OpenCode | `npx -y skills add Stason1985/st-skills` |
 | MCP-агенты | `https://st-skills-mcp.spru.run/mcp/<навык>/mcp` — 84 сервера, HTTP streamable |
 | skills.sh | `npx -y skills add Stason1985/st-skills` — индекс читает тот же формат |
-| npm | `npx -y @szhmi/st-skills@0.12.0` |
+| npm | `npx -y @szhmi/st-skills@0.13.0` |
 | ClawHub / OpenClaw | `clawhub install @Stason1985/st-<навык>` — все навыки опубликованы как `st-<slug>` |
 | Любой агент по протоколу Agent Skills | `https://st-skills.ru/.well-known/agent-skills/index.json` |
 
@@ -66,15 +72,40 @@ npx -y skills add Stason1985/st-skills
 
 | Команда | Что делает |
 |---|---|
-| `npx -y @szhmi/st-skills@0.12.0` | установить все 84 навыков |
-| `npx -y @szhmi/st-skills@0.12.0 list` | каталог навыков с блоками и ценами |
-| `npx -y @szhmi/st-skills@0.12.0 packs` | девять блоков с составом и ценами |
-| `npx -y @szhmi/st-skills@0.12.0 pack <id>` | установить блок (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
-| `npx -y @szhmi/st-skills@0.12.0 add <name>` | установить один навык |
-| `npx -y @szhmi/st-skills@0.12.0 verify` | проверить, что навыки установлены |
+| `npx -y @szhmi/st-skills@0.13.0` | установить бесплатные навыки (5) — полный набор ставится по ключу |
+| `npx -y @szhmi/st-skills@0.13.0 list` | каталог навыков с блоками и ценами |
+| `npx -y @szhmi/st-skills@0.13.0 packs` | девять блоков с составом и ценами |
+| `npx -y @szhmi/st-skills@0.13.0 pack <id>` | установить блок (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
+| `npx -y @szhmi/st-skills@0.13.0 add <name>` | установить один навык |
+| `npx -y @szhmi/st-skills@0.13.0 verify` | проверить, что навыки установлены |
+| `npx -y @szhmi/st-skills@0.13.0 engine` | установить набор по тарифу из ключа и проверить каждый навык |
+| `npx -y @szhmi/st-skills@0.13.0 engine verify` | проверить установленные навыки (без установки) |
+| `npx -y @szhmi/st-skills@0.13.0 engine status` | что установлено, что разрешено ключом, срок и остаток дней |
+| `npx -y @szhmi/st-skills@0.13.0 engine update` | обновить установленные навыки до версии пакета |
 
 Куда ставится: `~/.agents/skills/` и `~/.claude/skills/` (если каталог `~/.claude` есть).
-Другой путь: `npx -y @szhmi/st-skills@0.12.0 --dir ./skills`.
+Другой путь: `npx -y @szhmi/st-skills@0.13.0 --dir ./skills`.
+
+### S.T. Engine — установка по купленному пакету
+
+Движок ставит набор по тарифу из ключа, проверяет каждый навык его собственным
+скриптом (`--self-test`) и держит установленное в актуальном состоянии.
+Проверка подписи идёт локально, без сети.
+
+```bash
+# сохранить лицензию (ключ + подпись)
+npx -y @szhmi/st-skills@0.13.0 --key "ST-XXXX-XXXX-XXXX:<подпись>" engine
+
+npx -y @szhmi/st-skills@0.13.0 engine         # установить набор по тарифу и проверить
+npx -y @szhmi/st-skills@0.13.0 engine verify  # только проверить установленные
+npx -y @szhmi/st-skills@0.13.0 engine status  # что установлено, что разрешено, срок
+npx -y @szhmi/st-skills@0.13.0 engine update  # обновить до версии пакета
+```
+
+Ключ — `ST-XXXX-XXXX-XXXX`, подписан Ed25519; в нём зашиты тариф и срок.
+Файл лицензии: `~/.st-skills/license.json` (или переменная `ST_SKILLS_LICENSE`).
+Без действующего ключа ставятся только бесплатные навыки, платные — с понятной
+ошибкой и ценой тарифа. Подробности: [`docs/engine.md`](docs/engine.md).
 
 ## Структура репозитория
 
@@ -94,14 +125,14 @@ bin/st-skills.mjs           — установщик (тот же, что в npm
 npx -y skills add Stason1985/st-skills
 ```
 
-Или весь набор одной командой через npm: `npx -y @szhmi/st-skills@0.12.0`.
+Или весь набор одной командой через npm: `npx -y @szhmi/st-skills@0.13.0` — без ключа ставятся бесплатные навыки, полный набор — через `engine` с ключом тарифа.
 
 ## Цены
 
-- **Free Starter Pack** — **0 ₽**, навсегда, без регистрации: 10 навыков + рецепт «SEO-аудит за 4 шага».
-- **Pro Pack** — **19 900 ₽** разово: 84 навыка, рецепты, eval-отчёты, обновления. Один платёж, без подписки.
-- **Lifetime** — **19 900 ₽** один раз: то же самое, но навсегда.
-- **Team** — **4 900 ₽/мес**: приватный реестр и поддержка. Открывается после того, как появятся внешние MCP-вызовы.
+- **Free Starter Pack** — **0 ₽**, навсегда, без регистрации: 5 навыков (без ключа).
+- **Pro Pack** — **19 900 ₽** разово: все навыки, рецепты, eval-отчёты, 12 месяцев обновлений. Один платёж, без подписки.
+- **Lifetime** — **39 900 ₽** один раз: то же самое, но навсегда.
+- **Team** — **4 900 ₽/мес**: приватный реестр и поддержка.
 
 Поштучных покупок нет: 84 отдельных платежа убивают конверсию. Скиллы и цены зафиксированы в `catalog.json`, `packs.json` и `skills.json`.
 
@@ -204,8 +235,8 @@ npx -y skills add Stason1985/st-skills
 Отключить:
 
 ```bash
-npx -y @szhmi/st-skills@0.12.0 --no-telemetry
-ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.12.0
+npx -y @szhmi/st-skills@0.13.0 --no-telemetry
+ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.13.0
 ```
 
 Также принимаются значения `off` и `false`. Флаг `--telemetry` оставлен для
