@@ -13,6 +13,13 @@
 - Итог блока: e-mail подтверждён **или** заведён тикет в GitHub Support.
 - Запись: файл `PLAN.md` (этот), раздел «Блок 1».
 
+### Блок 1 — прогресс 31.12 20:50 (вход в Gmail получен)
+- Квота Google освобождена (15,19 ГБ из 16,11 ГБ) → почта снова принимает входящие, доставка от GitHub больше не блокируется переполнением.
+- Вход в `stasshakun1985@gmail.com` выполнен браузером агента: пароль принят, push-2FA подтверждён (код 13, Galaxy S22 Ultra / Pixel 7), экран «Обнаружены подозрительные действия» пройден.
+- Сессия Gmail жива; остался один шаг: открыть письмо GitHub «Please verify your email address» и нажать ссылку подтверждения.
+- Ограничение 31.12 20:50: квота вызовов инструментов Spru исчерпана («the user's quota is used up») — вызовы `tools.*` из repl временно отказывали, включая browser, GMAIL_FETCH_EMAILS и schedule. Прямые вызовы exec/read/write/tool_search работают. Верификация и PR отложены до восстановления квоты, а не по логике сайтов.
+- Тикет в GitHub Support отправлен 31.12 18:53 с `stasshakun1985@yandex.ru` (тема «Cannot verify email address - primary email is Gmail, GitHub mail rejected»).
+
 ## Блок 2 — 01–02.01 (PR в awesome-skills + SkillsMP)
 - Ветка форка `Stason1985/awesome-skills:add/st-skills-collection` готова, README валиден (518 записей, без дублей), строка коллекции «84 offline agent skills».
 - Тело PR готово: `/workspace/files/внешний-каталог-1231/pr-body-awesome-skills-st-skills.md`.
@@ -48,3 +55,9 @@
 - Не ускорять YouTube.
 - Не считать «внешние установки» без воронки.
 - Не принимать решение «продолжать» без цифр — только по критерию из шапки.
+
+### Блок 2 — итог 31.12 22:30 (PR смержен, SkillsMP обновлён)
+- E-mail подтверждён 31.12 (ссылка «Your email was verified»), аккаунт Stason1985 разблокирован.
+- PR https://github.com/Sagargupta16/awesome-skills/pull/197 — **merged** 31.12 18:53 UTC, 1 файл, +1 строка README. Бот списка выдал бейдж — добавлен в README.md и README.en.md (коммит 7dd69c2).
+- SkillsMP: вход через GitHub OAuth, «Refresh from GitHub» для Stason1985/st-skills выполнен (1 ручное обновление в сутки, сброс 00:00 UTC).
+- Следующий шаг по этому блоку: перепубликация в Reddit — не раньше 05.01 и с другим заголовком, в r/LocalLLaMA или r/MCP.
