@@ -26,19 +26,19 @@ Full roster below and in `skills.json`.
 All skills at once:
 
 ```bash
-npx -y @szhmi/st-skills@0.15.0
+npx -y @szhmi/st-skills@0.14.0
 ```
 
 One pack (documents, for example):
 
 ```bash
-npx -y @szhmi/st-skills@0.15.0 pack marketing
+npx -y @szhmi/st-skills@0.14.0 pack docs
 ```
 
 A single skill:
 
 ```bash
-npx -y @szhmi/st-skills@0.15.0 add docx-writer
+npx -y @szhmi/st-skills@0.14.0 add docx-writer
 ```
 
 Via the repository (Claude Code / Codex / Cursor):
@@ -56,7 +56,7 @@ npx -y skills add Stason1985/st-skills
 | Codex CLI / Gemini CLI / OpenCode | `npx -y skills add Stason1985/st-skills` |
 | MCP agents | `https://st-skills-mcp.spru.run/mcp/<skill>/mcp` — 84 servers, HTTP streamable |
 | skills.sh | `npx -y skills add Stason1985/st-skills` — the index reads the same format |
-| npm | `npx -y @szhmi/st-skills@0.15.0` |
+| npm | `npx -y @szhmi/st-skills@0.14.0` |
 | ClawHub / OpenClaw | `clawhub install @Stason1985/st-<skill>` — every skill is published as `st-<slug>` |
 | Any Agent Skills protocol client | `https://st-skills.ru/.well-known/agent-skills/index.json` |
 
@@ -66,15 +66,15 @@ npx -y skills add Stason1985/st-skills
 
 | Command | What it does |
 |---|---|
-| `npx -y @szhmi/st-skills@0.15.0` | install all 84 skills |
-| `npx -y @szhmi/st-skills@0.15.0 list` | catalogue with packs and prices |
-| `npx -y @szhmi/st-skills@0.15.0 packs` | the nine packs with contents and prices |
-| `npx -y @szhmi/st-skills@0.15.0 pack <id>` | install a pack (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
-| `npx -y @szhmi/st-skills@0.15.0 add <name>` | install one skill |
-| `npx -y @szhmi/st-skills@0.15.0 verify` | check what is installed |
+| `npx -y @szhmi/st-skills@0.14.0` | install all 84 skills |
+| `npx -y @szhmi/st-skills@0.14.0 list` | catalogue with packs and prices |
+| `npx -y @szhmi/st-skills@0.14.0 packs` | the nine packs with contents and prices |
+| `npx -y @szhmi/st-skills@0.14.0 pack <id>` | install a pack (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
+| `npx -y @szhmi/st-skills@0.14.0 add <name>` | install one skill |
+| `npx -y @szhmi/st-skills@0.14.0 verify` | check what is installed |
 
 Target directories: `~/.agents/skills/` and `~/.claude/skills/` (when `~/.claude` exists).
-Custom path: `npx -y @szhmi/st-skills@0.15.0 --dir ./skills`.
+Custom path: `npx -y @szhmi/st-skills@0.14.0 --dir ./skills`.
 
 ## Repository layout
 
@@ -94,7 +94,7 @@ Install from the repository:
 npx -y skills add Stason1985/st-skills
 ```
 
-Or the whole set in one command via npm: `npx -y @szhmi/st-skills@0.15.0`.
+Or the whole set in one command via npm: `npx -y @szhmi/st-skills@0.14.0`.
 
 ## Prices
 
@@ -204,8 +204,8 @@ paths, file contents, user input, IP addresses or keys are transmitted.
 Disable it:
 
 ```bash
-npx -y @szhmi/st-skills@0.15.0 --no-telemetry
-ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.15.0
+npx -y @szhmi/st-skills@0.14.0 --no-telemetry
+ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.14.0
 ```
 
 `off` and `false` are accepted too. The `--telemetry` flag is kept for
