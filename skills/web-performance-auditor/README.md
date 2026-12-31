@@ -74,7 +74,7 @@ python3 scripts/page_speed_checklist.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.15.0
+# npm-пакет @szhmi/st-skills@0.15.1
 npx -y skills add Stason1985/st-skills --skill web-performance-auditor -a claude-code
 ```
 
