@@ -69,7 +69,7 @@ python3 scripts/storyboard_cards.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.16.0
+# npm-пакет @szhmi/st-skills@0.17.0
 npx -y skills add Stason1985/st-skills --skill storyboard-card-writer -a claude-code
 ```
 
