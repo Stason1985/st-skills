@@ -62,7 +62,7 @@ python3 tools/agent_link.py --copy     # то же обычными копиям
 папку. То же делает установщик пакета:
 
 ```bash
-npx -y @szhmi/st-skills@0.16.0 agent-link
+npx -y @szhmi/st-skills@0.17.0 agent-link
 ```
 
 Симлинков в репозитории нет — только обычные файлы, поэтому репозиторий
@@ -122,7 +122,7 @@ gemini extensions list
 ## Установка отдельных навыков (любой агент)
 
 ```bash
-npx -y @szhmi/st-skills@0.16.0 add seo-audit
+npx -y @szhmi/st-skills@0.17.0 add seo-audit
 ```
 
 Через npx-установщик навыков (без плагина и расширения):
