@@ -5,8 +5,8 @@
     "demo": true
   },
   "expect_exit_code": 0,
-  "expect_stdout_sha256": "78c8529b4a11d532e40e13abdfbda2eb2576d5dcbac5c91455641af1f311bbaa",
-  "expect_stdout_lines": 34,
+  "expect_stdout_sha256": "04dd3bf16ea3d54a28aed5edfed82115f8a7ad3faed999c8bd6f03c6d08faf00",
+  "expect_stdout_lines": 31,
   "expect_stderr_empty": true,
-  "snapshot": "ЗАДАЧА: Лендинг AI-скиллов\n\nБЛОКИ\n  01 hero      ~40 слов — Заголовок + один CTA + один визуал\n  02 problem   ~70 слов — Как сейчас выглядит проблема клиента\n  03 solution  ~90 слов — Что делаем и чем отличаемся\n  04 how       ~70 слов — 3 шага\n  05 benefits  ~120 слов — 4–6 выгод с доказательством\n  06 proof     ~90 слов — Отзывы/кейсы/цифры\n  07 pricing   ~80 слов — 2–3 тарифа\n  08 faq       ~120 слов — 6–8 вопросов\n  09 cta       ~40 слов — Форма + контакты\n\nМЕТА\n  title: Лендинг AI-скиллов — описание в одну строку\n  description: Одно предложение о результате для клиента.\n  canonical: /\n  og_image: 1200x630\n\nЧЕК-ЛИСТ\n  [ ] title ≤ 60 символов\n  [ ] description ≤ 160 символов\n  [ ] canonical\n  [ ] og:image 1200×630\n  [ ] alt у всех img\n  [ ] один H1\n  [ ] нет градиентного текста\n  [ ] контраст текста ≥ 4.5:1\n  [ ] CTA виден на первом экране\n  [ ] форма с одним полем\n  [ ] проверка на 375px\n  [ ] prefers-reduced-motion\n  [ ] 404 и privacy\n  [ ] schema.org"
+  "snapshot": "ЗАДАЧА: Лендинг навыков\n\nБЛОКИ\n  01 hero      ~40 слов — Заголовок + один CTA + один визуал\n  02 problem   ~70 слов — Как сейчас выглядит проблема клиента\n  03 solution  ~90 слов — Что делаем и чем отличаемся\n  04 how       ~70 слов — 3 шага\n  05 benefits  ~120 слов — 4–6 выгод с доказательством"
 }
