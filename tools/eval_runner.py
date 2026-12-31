@@ -186,6 +186,12 @@ def all_targets() -> list[Path]:
     return targets
 
 
+def forbidden_words_report() -> dict:
+    """Скан публичных текстов на запрещённые слова (AI, ИИ, нейросеть)."""
+    import forbidden_words_check as fwc
+    return fwc.scan(kit.ROOT)
+
+
 def eval_all() -> list[dict]:
     """Проверить все навыки репозитория."""
     results = [eval_skill(d) for d in all_targets()]
@@ -283,6 +289,8 @@ def self_test() -> int:
         ("платформа найдена или нет", lambda: platform_runner() is None or platform_runner().exists()),
         ("время прогона известно", lambda: "seconds" in one["detail"]),
         ("demo отрабатывает", lambda: demo() == 0),
+        ("скан запрещённых слов подключён", lambda: isinstance(forbidden_words_report().get("hits"), list)),
+        ("запрещённых слов в публичных текстах нет", lambda: forbidden_words_report().get("ok") is True),
     ]
     return kit.run_self_test(checks)
 
@@ -322,6 +330,7 @@ def main() -> int:
     else:
         results = eval_all()
 
+    forb = forbidden_words_report()
     path = write_report(results, merge=bool(args.slug))
     good = [r for r in results if r["score"] == 100]
     avg = round(sum(r["score"] for r in results) / max(len(results), 1), 1)
@@ -332,6 +341,14 @@ def main() -> int:
     print_table(results)
     print(f"навыков: {len(results)}, идеальных: {len(good)}, средний балл: {avg}")
     print(f"отчёт: {path}")
+    if forb.get("ok"):
+        print(f"запрещённых слов в публичных текстах: 0 (файлов проверено {forb.get('files_scanned')})")
+    else:
+        print(f"ЗАПРЕЩЁННЫЕ СЛОВА в публичных текстах: {len(forb.get('hits', []))}")
+        for h in forb.get("hits", [])[:50]:
+            print(f"  {h['file']}:{h['line']}: [{h['word']}] {h['text']}")
+    if not forb.get("ok"):
+        return 1
     if args.strict and not all(r["score"] == 100 for r in results):
         return 1
     return 0
