@@ -25,7 +25,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOKEN = os.environ["GH_TOKEN"]
 BRANCH = "main"
 MESSAGE = os.environ.get(
-    "GH_MESSAGE", "0.15.0: слой .agents/skills без симлинков (индекс + agent_link), полное зеркало репозитория"
+    "GH_MESSAGE", "0.15.1: слой .agents/skills без симлинков (индекс + agent_link), полное зеркало репозитория"
 )
 
 STATS = {"ok": 0, "skip": 0, "fail": 0, "retries": 0}
