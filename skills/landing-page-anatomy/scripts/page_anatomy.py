@@ -30,7 +30,7 @@ def main():
     ap.add_argument("--json",action="store_true")
     ap.add_argument("--out",help="файл для сохранения")
     a=ap.parse_args()
-    task=a.task or ("Лендинг AI-скиллов" if a.demo else "")
+    task=a.task or ("Лендинг навыков" if a.demo else "")
     r=build(task)
     if a.json: out=json.dumps(r,ensure_ascii=False,indent=2)
     else:
