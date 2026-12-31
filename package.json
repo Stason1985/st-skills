@@ -1,6 +1,6 @@
 {
-  "name": "st-skills",
-  "version": "0.14.0",
+  "name": "@szhmi/st-skills",
+  "version": "0.15.0",
   "description": "84 deterministic offline S.T. skills + 1 recipe (SEO-аудит за 4 шага): golden eval 84/85, no network, no API keys, Python 3.12 stdlib only",
   "license": "MIT",
   "keywords": [
@@ -10,7 +10,7 @@
     "claude-skills",
     "claude-code",
     "cursor",
-    "ai-skill",
+    "agent-skill",
     "mcp",
     "mcp-server",
     "offline",
@@ -49,10 +49,16 @@
     "plugin.json",
     ".codex-plugin/plugin.json",
     "gemini-extension.json",
-    "AGENTS.md"
+    ".agents/skills.json",
+    "tools/agent_link.py",
+    "AGENTS.md",
+    "skill_core/"
   ],
   "bin": {
     "st-skills": "bin/st-skills.mjs"
+  },
+  "scripts": {
+    "agent-link": "python3 tools/agent_link.py"
   },
   "engines": {
     "node": ">=18"
