@@ -8,8 +8,7 @@
 * ``gemini-extension.json`` — манифест расширения Gemini CLI;
 * ``AGENTS.md`` — контекстный файл, на который ссылается расширение;
 * ``.agents/plugins/marketplace.json`` — маркетплейс Codex;
-* ``.agents/skills.json`` — индекс слоя навыков, который читают Codex и OpenClaw;
-* ``tools/agent_link.py`` — материализация слоя из обычных файлов.
+* ``.agents/skills/`` — слой навыков, который читают Codex и OpenClaw.
 
 Только стандартная библиотека Python 3.12, без сети и без API-ключей.
 """
@@ -34,8 +33,6 @@ GEMINI_PLUGIN = ROOT / "gemini-extension.json"
 AGENTS_MD = ROOT / "AGENTS.md"
 CODEX_MARKETPLACE = ROOT / ".agents" / "plugins" / "marketplace.json"
 AGENTS_SKILLS = ROOT / ".agents" / "skills"
-AGENTS_INDEX = ROOT / ".agents" / "skills.json"
-AGENT_LINK = ROOT / "tools" / "agent_link.py"
 PACKAGE_JSON = ROOT / "package.json"
 SERVER_JSON = ROOT / "server.json"
 
@@ -230,46 +227,28 @@ def check_codex_marketplace() -> list[str]:
 
 
 def check_agents_skills_layer() -> list[str]:
-    """Слой .agents/skills: индекс .agents/skills.json + материализатор agent_link.py.
-
-    Слой — обычные файлы: индекс перечисляет все навыки репозитория,
-    а tools/agent_link.py разворачивает .agents/skills из skills/ при
-    необходимости (копиями или ссылками). Симлинки в репозитории не нужны.
-    """
+    """Слой .agents/skills: по симлинку на каждый навык репозитория."""
     problems: list[str] = []
-    if not AGENTS_INDEX.exists():
-        return [f"файл не найден: {AGENTS_INDEX.relative_to(ROOT)}"]
-    if not AGENT_LINK.exists():
-        problems.append(f"файл не найден: {AGENT_LINK.relative_to(ROOT)}")
-    data, err = _load(AGENTS_INDEX)
-    if err:
-        return problems + [err]
-    items = data.get("skills") or []
-    indexed = {}
-    for item in items:
-        slug = str(item.get("slug", "")).strip()
-        path = str(item.get("path", "")).strip()
-        if not slug:
-            problems.append(".agents/skills.json: запись без slug")
-            continue
-        if slug in indexed:
-            problems.append(f".agents/skills.json: дубль навыка «{slug}»")
-        indexed[slug] = path or f"skills/{slug}"
+    if not AGENTS_SKILLS.is_dir():
+        return [f"каталог не найден: {AGENTS_SKILLS.relative_to(ROOT)}"]
     slugs = {d.name for d in kit.skill_dirs(ROOT)}
-    for slug in sorted(slugs - set(indexed)):
-        problems.append(f".agents/skills.json: нет навыка «{slug}»")
-    for slug in sorted(set(indexed) - slugs):
-        problems.append(f".agents/skills.json: лишний навык «{slug}»")
-    for slug, path in sorted(indexed.items()):
-        if not (ROOT / path / "SKILL.md").exists():
-            problems.append(f".agents/skills.json: «{slug}» → {path}: нет SKILL.md")
-    # Если слой уже развёрнут, он должен совпадать с индексом.
-    if AGENTS_SKILLS.is_dir():
-        present = {p.name for p in AGENTS_SKILLS.iterdir() if not p.name.startswith(".")}
-        for slug in sorted(present - set(indexed)):
-            problems.append(f".agents/skills: лишний каталог «{slug}»")
-        for slug in sorted(set(indexed) - present):
-            problems.append(f".agents/skills: не развёрнут навык «{slug}» (python3 tools/agent_link.py)")
+    linked = set()
+    for entry in AGENTS_SKILLS.iterdir():
+        if entry.name.startswith("."):
+            continue
+        linked.add(entry.name)
+        if not entry.is_symlink():
+            problems.append(f".agents/skills/{entry.name}: это не симлинк")
+            continue
+        target = (entry / "SKILL.md")
+        if not target.exists():
+            problems.append(f".agents/skills/{entry.name}: симлинк ведёт не в каталог навыка")
+    missing = sorted(slugs - linked)
+    for slug in missing:
+        problems.append(f".agents/skills: нет симлинка на навык «{slug}»")
+    extra = sorted(linked - slugs)
+    for slug in extra:
+        problems.append(f".agents/skills: лишний симлинк «{slug}»")
     return problems
 
 
@@ -373,7 +352,7 @@ def self_test() -> int:
         ("codex: русские и английские подсказки", lambda: check_codex_manifest() == []),
         ("gemini: контекстный файл существует", lambda: (ROOT / str(_load(GEMINI_PLUGIN)[0].get("contextFileName"))).exists()),
         ("marketplace: политика и категория", lambda: check_codex_marketplace() == []),
-        ("слой .agents/skills полон (индекс + agent_link.py)", lambda: check_agents_skills_layer() == []),
+        ("слой .agents/skills полон", lambda: check_agents_skills_layer() == []),
         ("запрещённые слова не найдены", lambda: check_no_banned_words() == []),
         ("детектор запрещённых слов работает", lambda: _banned("текст писал ИИ") != []),
         ("детектор слова AI работает", lambda: _banned("plain AI text") != []),
@@ -394,10 +373,8 @@ def demo() -> int:
         state = "есть" if path.exists() else "нет"
         print(f"- {path.relative_to(ROOT)}: {state}")
     slugs = kit.skill_dirs(ROOT)
-    index, _ = _load(AGENTS_INDEX)
-    indexed = len((index or {}).get("skills") or [])
-    layered = len([p for p in AGENTS_SKILLS.iterdir() if not p.name.startswith(".")]) if AGENTS_SKILLS.is_dir() else 0
-    print(f"навыков: {len(slugs)}; в индексе .agents/skills.json: {indexed}; развёрнуто в .agents/skills: {layered}")
+    linked = [p for p in AGENTS_SKILLS.iterdir()] if AGENTS_SKILLS.is_dir() else []
+    print(f"навыков: {len(slugs)}; ссылок в .agents/skills: {len(linked)}")
     problems = run_checks()
     print(f"ошибок: {len(problems)}")
     for p in problems:
