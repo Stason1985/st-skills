@@ -1,0 +1,11 @@
+{
+  "name": "st-skills",
+  "version": "0.13.0",
+  "description": "84 детерминированных офлайн-навыка для агентов: SEO-аудит, разбор страниц, семантика, контент-аудит, PDF-отчёты, лиды, финансы, данные. Без API-ключей и без сети.",
+  "contextFileName": "AGENTS.md",
+  "mcpServers": {
+    "seo-audit": {
+      "httpUrl": "https://st-skills-mcp.spru.run/mcp/seo-audit/mcp"
+    }
+  }
+}
