@@ -16,7 +16,14 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-sys.path.insert(0, os.path.join(ROOT, ".."))  # корень пакета: там лежит пакет skill_core/
+# skill_core ищем в нескольких местах: корень пакета (на два уровня выше навыка),
+# родитель каталога skills, сам каталог навыка и его родитель — берём первый,
+# где пакет skill_core реально лежит (после установки навыка он лежит рядом).
+for _core_root in (os.path.join(ROOT, ".."), os.path.dirname(ROOT), ROOT, HERE):
+    if os.path.isdir(os.path.join(_core_root, "skill_core")):
+        if _core_root not in sys.path:
+            sys.path.insert(0, _core_root)
+        break
 
 from skill_core import SkillRunner, emit, load_manifest, main as core_main  # noqa: E402
 
