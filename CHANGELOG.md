@@ -1,3 +1,12 @@
+## 0.18.0 — Тариф Starter: один навык за 490 ₽
+
+- Новый план `single` (код 5) с префиксом ключа `SK-XXXX-XXXX-XXXX`. Подпись Ed25519 та же, в payload — `plan: "single"` и `skill`; навык входит в подпись, подмена отклоняется.
+- Старые ключи `ST-` не сломаны: проверка по префиксу, `ST-` идёт по-старому.
+- Поддержано в Python (`tools/st_license.py`, `tools/sign_license.py`) и в JS-CLI (`bin/st-license.mjs`): `single` открывает 5 бесплатных навыков + купленный.
+- Выдача: `выдать-ключ.py --plan single --skill price-monitoring-tracker` (490 ₽, ручная оплата по СБП).
+- Страница навыка: `/skills/price-monitoring-tracker/`, кнопка «Купить Starter 490 ₽» → `/purchase/?plan=single`.
+- Редирект `/skills/price-tracker/` → `/skills/price-monitoring-tracker/`.
+
 # Changelog S.T. Skills
 
 Формат: SemVer. Версия скилла растёт при изменении поведения.
