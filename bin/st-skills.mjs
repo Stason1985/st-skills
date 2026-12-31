@@ -13,6 +13,11 @@
 // npx -y @szhmi/st-skills doctor     → диагностика установки
 // npx -y @szhmi/st-skills run <name>  → запустить навык (с отчётом о прогоне)
 // npx -y @szhmi/st-skills add <name> --dry-run → план без установки
+// npx -y @szhmi/st-skills engine            → установить набор по тарифу из ключа и проверить каждый навык
+// npx -y @szhmi/st-skills engine verify     → только проверить установленные навыки
+// npx -y @szhmi/st-skills engine status     → что установлено, что разрешено ключом, сколько дней осталось
+// npx -y @szhmi/st-skills engine update     → обновить установленные навыки до версии пакета
+// npx -y @szhmi/st-skills --key "ST-XXXX-XXXX-XXXX:<подпись>" → сохранить лицензию
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
@@ -36,6 +41,8 @@ const bundledDir = path.join(pkgRootDir, 'skills');
 const recipesDir = path.join(pkgRootDir, 'recipes');
 const recipesManifest = (manifest.recipes || []);
 const req = createRequire(import.meta.url);
+import { allowedSkills, checkLicense, decodeKey, parseLicenseToken, readLicense, tierInfo, writeLicenseFile } from './st-license.mjs';
+import { runEngine } from './st-engine.mjs';
 
 function npmPkgRoot(pkg) {
   try {
@@ -150,17 +157,66 @@ function sendTelemetry(event, target, block) {
 }
 
 const args = process.argv.slice(2);
-const cmd = args[0] && !args[0].startsWith('-') ? args[0] : 'install';
+// Команда — первый аргумент, не являющийся флагом и не значением флага.
+const VALUE_FLAGS = new Set(['--key', '--sig', '--dir', '--pack', '--plan', '--days', '--now']);
+function detectCmd(list) {
+  for (let i = 0; i < list.length; i++) {
+    const a = list[i];
+    if (a.startsWith('--')) {
+      if (VALUE_FLAGS.has(a) && list[i + 1] !== undefined) i++;
+      continue;
+    }
+    return a;
+  }
+  return 'install';
+}
+const cmd = detectCmd(args);
+const cmdIndex = args.indexOf(cmd);
+// Позиционный аргумент после команды (без учёта флагов).
+function positional(i) {
+  let n = 0;
+  for (let j = cmdIndex + 1; j < args.length; j++) {
+    const a = args[j];
+    if (a.startsWith('--')) {
+      if (VALUE_FLAGS.has(a) && args[j + 1] !== undefined) j++;
+      continue;
+    }
+    if (n === i) return a;
+    n++;
+  }
+  return undefined;
+}
 const opt = (n, d) => {
   const i = args.indexOf('--' + n);
   return i >= 0 && args[i + 1] ? args[i + 1] : d;
 };
 
-async function install(names, targets) {
+async function install(names, targets, license) {
   let ok = 0, fail = 0;
   const dry = args.includes('--dry-run');
   if (dry) console.log('Режим --dry-run: ничего не устанавливается, показан план.\n');
-  const wanted = names.length ? names : manifest.skills.map((s) => s.name);
+  const gate = allowedSkills(pkgRootDir, license);
+  const allowed = new Set(gate.allowed);
+  const explicit = names.length > 0;
+  const requested = explicit ? names : manifest.skills.map((s) => s.name);
+  const wanted = [];
+  for (const name of requested) {
+    if (allowed.has(name)) { wanted.push(name); continue; }
+    if (!explicit && !license) continue; // без ключа по умолчанию — только бесплатные
+    const p = priceForSkill(name);
+    const who = p.plan ? ` тарифа «${p.title}»` : ' платного тарифа';
+    const price = p.price ? `, ${p.price} ₽` : '';
+    console.error(`  ✗ ${name}: нужен действующий ключ${who}${price}`);
+    fail++;
+  }
+  if (fail && !explicit) {
+    console.error('\nУстановлено только бесплатное: ' + gate.allowed.filter((n) => requested.includes(n)).join(', '));
+    console.error('Без ключа платные навыки не ставятся. Тарифы:');
+    for (const t of (packsManifest.pricing && packsManifest.pricing.tiers) || []) {
+      console.error(`  ${String(t.title).padEnd(26)} ${t.priceRub ? t.priceRub + ' ₽' : 'бесплатно'}${t.period ? ' — ' + t.period : ''}`);
+    }
+    console.error('Ключ: npx -y @szhmi/st-skills --key "ST-XXXX-XXXX-XXXX:<подпись>"');
+  }
   for (const s of manifest.skills) {
     if (!wanted.includes(s.name)) continue;
     const src = skillSource(s);
@@ -180,10 +236,14 @@ async function install(names, targets) {
   }
   if (!dry) await sendTelemetry('install', ok);
   console.log(`\n${dry ? 'Запланировано' : 'Установлено'} навыков: ${ok}${fail ? `, с ошибками: ${fail}` : ''}`);
+  if (!license) {
+    const tiers = (packsManifest.pricing && packsManifest.pricing.tiers) || [];
+    console.log('Без ключа доступны только бесплатные навыки. Тарифы: ' + tiers.map((t) => `${t.id} — ${t.priceRub ? t.priceRub + ' ₽' : 'бесплатно'}`).join(', ') + '.');
+  }
   if (!dry) console.log('Каталоги: ' + targets.join(', '));
   if (!dry && telemetryEnabled()) console.log('Телеметрия включена (opt-out): анонимные счётчики установки на st-skills-mcp.spru.run. Отключить: --no-telemetry или ST_SKILLS_TELEMETRY=0.');
   console.log('Проверка: npx -y @szhmi/st-skills verify');
-  return ok;
+  return { ok, fail };
 }
 
 function verify(targets) {
@@ -261,6 +321,51 @@ async function runSkill(name, rest) {
 const targets = opt('dir') ? [opt('dir')] : defaultTargets();
 const byName = new Map(manifest.skills.map((s) => [s.name, s]));
 
+// --- лицензия S.T. Engine -----------------------------------------------------
+// Ключ приходит как токен "ST-XXXX-XXXX-XXXX:<подпись base64>" или как JSON.
+// Файл лицензии: ~/.st-skills/license.json. Переменная: ST_SKILLS_LICENSE.
+function licenseFromArgs() {
+  const keyArg = opt('key');
+  if (!keyArg) return null;
+  const sigArg = opt('sig');
+  let token = null;
+  if (sigArg) token = { key: keyArg.trim(), signature: sigArg.trim() };
+  else token = parseLicenseToken(keyArg);
+  if (!token || !token.key) return null;
+  const parsed = parseLicenseToken(token.key);
+  if (parsed && parsed.signature) { token.key = parsed.key; token.signature = parsed.signature; }
+  return token;
+}
+
+function resolveLicense() {
+  const fromArgs = licenseFromArgs();
+  if (fromArgs) {
+    const decoded = decodeKey(fromArgs.key);
+    const file = writeLicenseFile({
+      key: fromArgs.key,
+      plan: decoded.ok ? decoded.plan : '',
+      expires_at: decoded.ok ? decoded.expiresAt : '',
+      signature: fromArgs.signature || '',
+    });
+    console.log(`Лицензия сохранена: ${file}`);
+    return fromArgs;
+  }
+  return readLicense(pkgRootDir);
+}
+
+// Цена тарифа, покрывающего навык (из packs.json — источник правды).
+function priceForSkill(name) {
+  const tiers = (packsManifest.pricing && packsManifest.pricing.tiers) || [];
+  for (const t of tiers) {
+    const list = t.skills || t.includes || [];
+    if (list.includes(name)) return { plan: t.id, title: t.title, price: t.priceRub || 0, period: t.period || '' };
+  }
+  const s = byName.get(name);
+  return { plan: '', title: '', price: (s && s.priceRub) || 0, period: '' };
+}
+
+const license = resolveLicense();
+
 if (cmd === 'list') {
   console.log(`S.T. skills — ${manifest.skills.length} навыков:\n`);
   for (const s of manifest.skills) {
@@ -285,21 +390,35 @@ if (cmd === 'list') {
   console.log('Установка блока: npx -y @szhmi/st-skills pack <id>');
   console.log('Установка всего: npx -y @szhmi/st-skills');
 } else if (cmd === 'pack') {
-  const id = args[1];
+  const id = positional(0);
   const pk = packsManifest.packs.find((x) => x.id === id);
   if (!pk) {
     console.error(`Пакет '${id}' не найден. Доступные: ${packsManifest.packs.map((x) => x.id).join(', ')}`);
     process.exit(1);
   }
   console.log(`Пакет «${pk.title}» — ${pk.count} навыков${pk.priceRub ? `, ${pk.priceRub} ₽` : ''}\n`);
-  await install(pk.skills.map((x) => x.name), targets);
+  const r = await install(pk.skills.map((x) => x.name), targets, license);
+  if (r.fail) process.exit(1);
 } else if (cmd === 'add') {
-  const names = args.slice(1).filter((a) => !a.startsWith('--'));
+  const names = [];
+  for (let j = cmdIndex + 1; j < args.length; j++) {
+    const a = args[j];
+    if (a.startsWith('--')) {
+      if (VALUE_FLAGS.has(a) && args[j + 1] !== undefined) j++;
+      continue;
+    }
+    names.push(a);
+  }
   const unknown = names.filter((n) => !byName.has(n));
   if (unknown.length) console.error('Неизвестные навыки: ' + unknown.join(', '));
-  await install(names.filter((n) => byName.has(n)), targets);
+  const r = await install(names.filter((n) => byName.has(n)), targets, license);
+  if (r.fail) process.exit(1);
+} else if (cmd === 'engine') {
+  const sub = positional(0) || 'install';
+  const code = runEngine(pkgRootDir, targets, sub, { license, force: args.includes('--force') });
+  process.exit(code);
 } else if (cmd === 'search') {
-  const q = (args.slice(1).filter((a) => !a.startsWith('--')) || []).join(' ').toLowerCase();
+  const q = (args.slice(cmdIndex + 1).filter((a) => !a.startsWith('--')) || []).join(' ').toLowerCase();
   if (!q) {
     console.error('Использование: npx -y @szhmi/st-skills search "нужно письмо"');
     process.exit(1);
@@ -322,32 +441,33 @@ if (cmd === 'list') {
   }
   console.log('\nУстановка рецепта: npx -y @szhmi/st-skills recipe <id>');
 } else if (cmd === 'recipe') {
-  const id = args[1];
+  const id = positional(0);
   const r = recipesManifest.find((x) => x.name === id);
   if (!r) {
     console.error(`Рецепт '${id}' не найден. Доступные: ${recipesManifest.map((x) => x.name).join(', ')}`);
     process.exit(1);
   }
   console.log(`Рецепт «${r.name}» — компоненты: ${(r.components || []).join(', ')}\n`);
-  await install(r.components || [], targets);
+  await install(r.components || [], targets, license);
   installRecipe(r, targets);
   console.log('\nЗапуск: python3 <каталог рецепта>/scripts/*.py --demo');
 } else if (cmd === 'bundle') {
-  const id = args[1];
+  const id = positional(0);
   const b = bundles[id];
   if (!b) {
     console.error(`Бандл '${id}' не найден. Доступные: ${Object.keys(bundles).join(', ')}`);
     process.exit(1);
   }
   console.log(`Бандл «${b.title}» — ${b.count} навыков, ${b.price_rub} ₽\n${b.summary}\n`);
-  await install(b.skills, targets);
+  const r = await install(b.skills, targets, license);
+  if (r.fail) process.exit(1);
 } else if (cmd === 'run') {
-  const name = args[1];
+  const name = positional(0);
   if (!name) {
     console.error('Использование: npx -y @szhmi/st-skills run <name> [аргументы навыка]');
     process.exit(1);
   }
-  const rest = args.slice(2).filter((a) => a !== '--telemetry' && a !== '--no-telemetry');
+  const rest = args.slice(cmdIndex + 2).filter((a) => a !== '--telemetry' && a !== '--no-telemetry');
   await runSkill(name, rest);
 } else if (cmd === 'doctor') {
   let problems = 0;
@@ -365,5 +485,6 @@ if (cmd === 'list') {
 } else if (cmd === 'catalog') {
   console.log(JSON.stringify(catalog, null, 2));
 } else {
-  await install([], targets);
+  const r = await install([], targets, license);
+  if (r.fail) process.exit(1);
 }
