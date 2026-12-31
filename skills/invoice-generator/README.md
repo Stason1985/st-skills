@@ -73,7 +73,7 @@ python3 scripts/invoice_gen.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.16.0
+# npm-пакет @szhmi/st-skills@0.17.0
 npx -y skills add Stason1985/st-skills --skill invoice-generator -a claude-code
 ```
 
