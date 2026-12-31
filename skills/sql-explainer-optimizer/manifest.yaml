@@ -3,7 +3,7 @@ slug: sql-explainer-optimizer
 version: 0.1.0
 category: data
 subgroup: -
-description: "SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table list) and a question, then runs it locally in a temporary SQLite database (CREATE TABLE/INDEX/VIEW only, temporary file is deleted). Keywords: sql, query, select, schema, sqlite."
+description: "SQL assistant for agents: builds a safe SELECT query from a schema (DDL, table list) and a question, then runs it locally in a temporary SQLite database (CREATE TABLE/INDEX/VIEW only, temporary file is deleted). Keywords: sql, query, select, schema, sqlite."
 summary: "SQL-ассистент"
 inputs:
   - input
