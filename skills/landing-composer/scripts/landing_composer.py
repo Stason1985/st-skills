@@ -64,7 +64,7 @@ def main():
     ap.add_argument("--plan",action="store_true",help="только план секций")
     ap.add_argument("--lang",default="ru",choices=["ru","en"])
     a=ap.parse_args()
-    demo="product: S.T. Skills\nheadline: 22 AI-скилла для агентов\nsubheadline: Установка одной командой, работают офлайн\ncta: Получить доступ\nprice: 300 ₽\nfeatures: Работают без интернета|Есть MCP-эндпоинты|Лицензия на 30 дней"
+    demo="product: S.T. Skills\nheadline: 22 навыка для агентов\nsubheadline: Установка одной командой, работают офлайн\ncta: Получить доступ\nprice: 300 ₽\nfeatures: Работают без интернета|Есть MCP-эндпоинты|Лицензия на 30 дней"
     text=open(a.brief,encoding="utf-8").read() if a.brief and not a.demo else demo
     b=parse_brief(text)
     if a.plan:
