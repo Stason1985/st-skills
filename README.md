@@ -26,25 +26,25 @@
 Бесплатные навыки (5 штук) — без ключа:
 
 ```bash
-npx -y @szhmi/st-skills@0.15.0
+npx -y @szhmi/st-skills@0.14.0
 ```
 
 Полный набор по тарифу — с ключом:
 
 ```bash
-npx -y @szhmi/st-skills@0.15.0 --key "ST-XXXX-XXXX-XXXX:<подпись>" engine
+npx -y @szhmi/st-skills@0.14.0 --key "ST-XXXX-XXXX-XXXX:<подпись>" engine
 ```
 
 Один блок (например, документы):
 
 ```bash
-npx -y @szhmi/st-skills@0.15.0 pack marketing
+npx -y @szhmi/st-skills@0.14.0 pack docs
 ```
 
 Один навык:
 
 ```bash
-npx -y @szhmi/st-skills@0.15.0 add docx-writer
+npx -y @szhmi/st-skills@0.14.0 add docx-writer
 ```
 
 Через репозиторий (для Claude Code / Codex / Cursor):
@@ -62,7 +62,7 @@ npx -y skills add Stason1985/st-skills
 | Codex CLI / Gemini CLI / OpenCode | `npx -y skills add Stason1985/st-skills` |
 | MCP-агенты | `https://st-skills-mcp.spru.run/mcp/<навык>/mcp` — 84 сервера, HTTP streamable |
 | skills.sh | `npx -y skills add Stason1985/st-skills` — индекс читает тот же формат |
-| npm | `npx -y @szhmi/st-skills@0.15.0` |
+| npm | `npx -y @szhmi/st-skills@0.14.0` |
 | ClawHub / OpenClaw | `clawhub install @Stason1985/st-<навык>` — все навыки опубликованы как `st-<slug>` |
 | Любой агент по протоколу Agent Skills | `https://st-skills.ru/.well-known/agent-skills/index.json` |
 
@@ -72,19 +72,19 @@ npx -y skills add Stason1985/st-skills
 
 | Команда | Что делает |
 |---|---|
-| `npx -y @szhmi/st-skills@0.15.0` | установить бесплатные навыки (5) — полный набор ставится по ключу |
-| `npx -y @szhmi/st-skills@0.15.0 list` | каталог навыков с блоками |
-| `npx -y @szhmi/st-skills@0.15.0 packs` | девять блоков с составом |
-| `npx -y @szhmi/st-skills@0.15.0 pack <id>` | установить блок (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
-| `npx -y @szhmi/st-skills@0.15.0 add <name>` | установить один навык |
-| `npx -y @szhmi/st-skills@0.15.0 verify` | проверить, что навыки установлены |
-| `npx -y @szhmi/st-skills@0.15.0 engine` | установить набор по тарифу из ключа и проверить каждый навык |
-| `npx -y @szhmi/st-skills@0.15.0 engine verify` | проверить установленные навыки (без установки) |
-| `npx -y @szhmi/st-skills@0.15.0 engine status` | что установлено, что разрешено ключом, срок и остаток дней |
-| `npx -y @szhmi/st-skills@0.15.0 engine update` | обновить установленные навыки до версии пакета |
+| `npx -y @szhmi/st-skills@0.14.0` | установить бесплатные навыки (5) — полный набор ставится по ключу |
+| `npx -y @szhmi/st-skills@0.14.0 list` | каталог навыков с блоками и ценами |
+| `npx -y @szhmi/st-skills@0.14.0 packs` | девять блоков с составом и ценами |
+| `npx -y @szhmi/st-skills@0.14.0 pack <id>` | установить блок (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
+| `npx -y @szhmi/st-skills@0.14.0 add <name>` | установить один навык |
+| `npx -y @szhmi/st-skills@0.14.0 verify` | проверить, что навыки установлены |
+| `npx -y @szhmi/st-skills@0.14.0 engine` | установить набор по тарифу из ключа и проверить каждый навык |
+| `npx -y @szhmi/st-skills@0.14.0 engine verify` | проверить установленные навыки (без установки) |
+| `npx -y @szhmi/st-skills@0.14.0 engine status` | что установлено, что разрешено ключом, срок и остаток дней |
+| `npx -y @szhmi/st-skills@0.14.0 engine update` | обновить установленные навыки до версии пакета |
 
 Куда ставится: `~/.agents/skills/` и `~/.claude/skills/` (если каталог `~/.claude` есть).
-Другой путь: `npx -y @szhmi/st-skills@0.15.0 --dir ./skills`.
+Другой путь: `npx -y @szhmi/st-skills@0.14.0 --dir ./skills`.
 
 ### S.T. Engine — установка по купленному пакету
 
@@ -94,12 +94,12 @@ npx -y skills add Stason1985/st-skills
 
 ```bash
 # сохранить лицензию (ключ + подпись)
-npx -y @szhmi/st-skills@0.15.0 --key "ST-XXXX-XXXX-XXXX:<подпись>" engine
+npx -y @szhmi/st-skills@0.14.0 --key "ST-XXXX-XXXX-XXXX:<подпись>" engine
 
-npx -y @szhmi/st-skills@0.15.0 engine         # установить набор по тарифу и проверить
-npx -y @szhmi/st-skills@0.15.0 engine verify  # только проверить установленные
-npx -y @szhmi/st-skills@0.15.0 engine status  # что установлено, что разрешено, срок
-npx -y @szhmi/st-skills@0.15.0 engine update  # обновить до версии пакета
+npx -y @szhmi/st-skills@0.14.0 engine         # установить набор по тарифу и проверить
+npx -y @szhmi/st-skills@0.14.0 engine verify  # только проверить установленные
+npx -y @szhmi/st-skills@0.14.0 engine status  # что установлено, что разрешено, срок
+npx -y @szhmi/st-skills@0.14.0 engine update  # обновить до версии пакета
 ```
 
 Ключ — `ST-XXXX-XXXX-XXXX`, подписан Ed25519; в нём зашиты тариф и срок.
@@ -115,7 +115,7 @@ skills/<slug>/SKILL.en.md   — английская версия
 skills/<slug>/scripts/      — рабочие офлайн-скрипты (Python 3.12)
 skills/<slug>/examples/     — примеры и демо
 skills.json                 — манифест навыков (84)
-packs.json                  — 9 блоков и цены
+packs.json                  — 10 блоков и цены
 bin/st-skills.mjs           — установщик (тот же, что в npm-пакете)
 ```
 
@@ -125,7 +125,7 @@ bin/st-skills.mjs           — установщик (тот же, что в npm
 npx -y skills add Stason1985/st-skills
 ```
 
-Или весь набор одной командой через npm: `npx -y @szhmi/st-skills@0.15.0` — без ключа ставятся бесплатные навыки, полный набор — через `engine` с ключом тарифа.
+Или весь набор одной командой через npm: `npx -y @szhmi/st-skills@0.14.0` — без ключа ставятся бесплатные навыки, полный набор — через `engine` с ключом тарифа.
 
 ## Цены
 
@@ -235,31 +235,12 @@ npx -y skills add Stason1985/st-skills
 Отключить:
 
 ```bash
-npx -y @szhmi/st-skills@0.15.0 --no-telemetry
-ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.15.0
+npx -y @szhmi/st-skills@0.14.0 --no-telemetry
+ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.14.0
 ```
 
 Также принимаются значения `off` и `false`. Флаг `--telemetry` оставлен для
 совместимости и просто включает телеметрию.
-
-### Метка окружения: внутренние тесты vs внешние пользователи
-
-Каждая установка помечается окружением, чтобы внутренние проверочные прогоны
-нельзя было выдать за пользователей:
-
-| Метка | Когда ставится | Как считается |
-|---|---|---|
-| `internal` | `ST_SKILLS_TELEMETRY_ENV=internal`, CI (`CI=true`, `GITHUB_ACTIONS=true`) или контейнер агента (hostname из 12 hex + переменные `SPRU_*`) | внутренние тесты |
-| `external` | всё остальное (обычная установка у человека) | внешние пользователи |
-
-**Любой прогон для проверки обязан выполняться с `ST_SKILLS_TELEMETRY_ENV=internal`:**
-
-```bash
-ST_SKILLS_TELEMETRY_ENV=internal npx -y @szhmi/st-skills@0.15.0 --list
-```
-
-Открытые счётчики с честным разделением внешних и внутренних — на странице
-<https://st-skills.ru/stats/> (данные: `GET /funnel` и `GET /stats` API).
 
 ## Лицензия
 
