@@ -69,7 +69,7 @@ python3 scripts/newsletter_draft.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.16.0
+# npm-пакет @szhmi/st-skills@0.17.0
 npx -y skills add Stason1985/st-skills --skill newsletter-draft-writer -a claude-code
 ```
 
