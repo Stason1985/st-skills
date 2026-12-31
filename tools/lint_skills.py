@@ -151,6 +151,27 @@ def load_categories() -> set[str]:
     return _CATEGORY_CACHE
 
 
+def _fwc_find_forbidden(text: str):
+    """Локальный доступ к поиску запрещённых слов (для самопроверки линтера)."""
+    import forbidden_words_check as fwc
+    return fwc.find_forbidden(text)
+
+
+def forbidden_words_report(root: Path | None = None) -> dict:
+    """Проверка публичных текстов на запрещённые слова (AI, ИИ, нейросеть).
+
+    Отдельный инструмент tools/forbidden_words_check.py; здесь он
+    подключается к линтеру, чтобы запрещённое слово блокировало публикацию.
+    """
+    try:
+        import forbidden_words_check as fwc
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "hits": [], "error": f"{type(exc).__name__}: {exc}"}
+    base = Path(root) if root else Path(__file__).resolve().parents[1]
+    report = fwc.scan(base)
+    return {"ok": bool(report["ok"]), "hits": report["hits"], "files_scanned": report["files_scanned"]}
+
+
 def lint(root: Path | None = None, only: str | None = None) -> dict:
     """Проверить все навыки и вернуть отчёт."""
     tax = load_taxonomy(root)
@@ -171,6 +192,7 @@ def lint(root: Path | None = None, only: str | None = None) -> dict:
             "warnings": warns,
             "problems": problems,
         })
+    forbidden = forbidden_words_report(root)
     return {
         "root": str(root or Path(__file__).resolve().parents[1]),
         "skills": len(results),
@@ -178,6 +200,7 @@ def lint(root: Path | None = None, only: str | None = None) -> dict:
         "errors": sum(r["errors"] for r in results),
         "warnings": sum(r["warnings"] for r in results),
         "results": results,
+        "forbidden_words": forbidden,
     }
 
 
@@ -191,6 +214,11 @@ def print_report(report: dict, only_problems: bool = False) -> None:
         print(f"  {r['slug']}: {'OK' if r['ok'] else 'ЕСТЬ ОШИБКИ'}")
         for p in r["problems"]:
             print(f"    [{p['level']}] {p['message']}")
+    forb = report.get("forbidden_words") or {}
+    if forb and not forb.get("ok"):
+        print("Запрещённые слова в публичных текстах:")
+        for h in forb.get("hits", [])[:50]:
+            print(f"  {h['file']}:{h['line']}: [{h['word']}] {h['text']}")
     print(f"Итог: без ошибок — {report['ok']}, ошибок — {report['errors']}, предупреждений — {report['warnings']}")
 
 
@@ -239,6 +267,12 @@ def self_test() -> int:
          lambda: lint(only="__нет_такого__")["skills"] == 0),
         ("каждая проблема имеет уровень",
          lambda: all(p["level"] in ("ERROR", "WARNING") for r in report["results"] for p in r["problems"])),
+        ("проверка запрещённых слов подключена",
+         lambda: isinstance(report.get("forbidden_words"), dict)),
+        ("запрещённых слов в публичных текстах нет",
+         lambda: bool(report["forbidden_words"].get("ok"))),
+        ("скан запрещённых слов ловит AI",
+         lambda: _fwc_find_forbidden("скрипт AI-примет") != []),
     ]
     return run_self_test(checks)
 
@@ -261,6 +295,9 @@ def main() -> int:
         print(json.dumps(report, ensure_ascii=False, indent=2))
     else:
         print_report(report, args.only_problems)
+    forb = report.get("forbidden_words") or {}
+    if forb and not forb.get("ok"):
+        return 1
     return 1 if report["errors"] else 0
 
 
