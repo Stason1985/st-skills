@@ -6,31 +6,22 @@
       "title": "Набор для продаж",
       "summary": "Холодные письма, скрипты звонков, разбор объявлений, квалификация лидов",
       "blocks": [
-        "lead",
-        "content"
+        "sales"
       ],
       "skills": [
-        "competitor-deep-dive",
-        "demand-trends",
-        "document-extractor",
-        "docx-writer",
-        "growth-plan-90d",
-        "markdown-toc",
-        "meeting-notes-summarizer",
-        "office-doc-generator",
-        "pdf-report-builder",
-        "plain-translate",
-        "storyboard-card-writer",
-        "tam-sam-som-calculator",
-        "text-summarizer",
-        "tone-of-voice-editor"
+        "cold-call-script-writer",
+        "cold-email-writer",
+        "lead-scoring-rubric",
+        "price-monitoring-tracker",
+        "pricing-page-copywriter",
+        "quote-calc"
       ],
-      "count": 14,
+      "count": 6,
       "price_rub": 0,
       "priceNote": "входит в Pro Pack",
       "status": "stable",
       "version": "1.0.0",
-      "install": "npx -y @szhmi/st-skills@0.12.0 bundle sales-kit",
+      "install": "npx -y @szhmi/st-skills@0.13.0 bundle sales-kit",
       "page": "https://st-skills.ru/bundles/sales-kit/"
     },
     "data-kit": {
@@ -59,7 +50,7 @@
       "priceNote": "входит в Pro Pack",
       "status": "stable",
       "version": "1.0.0",
-      "install": "npx -y @szhmi/st-skills@0.12.0 bundle data-kit",
+      "install": "npx -y @szhmi/st-skills@0.13.0 bundle data-kit",
       "page": "https://st-skills.ru/bundles/data-kit/"
     },
     "frontend-kit": {
@@ -67,16 +58,26 @@
       "title": "Набор для веба",
       "summary": "Лендинги, вёрстка, SEO, API-контракты, токены дизайна, аудит",
       "blocks": [
-        "web",
-        "design"
+        "web-quality"
       ],
-      "skills": [],
-      "count": 0,
+      "skills": [
+        "a11y-audit",
+        "browser-qa-check",
+        "content-audit",
+        "design-audit",
+        "frontend-ui-review",
+        "keyword-research",
+        "landing-composer",
+        "landing-page-anatomy",
+        "seo-audit",
+        "web-performance-auditor"
+      ],
+      "count": 10,
       "price_rub": 0,
       "priceNote": "входит в Pro Pack",
       "status": "stable",
       "version": "1.0.0",
-      "install": "npx -y @szhmi/st-skills@0.12.0 bundle frontend-kit",
+      "install": "npx -y @szhmi/st-skills@0.13.0 bundle frontend-kit",
       "page": "https://st-skills.ru/bundles/frontend-kit/"
     },
     "docs-kit": {
@@ -84,15 +85,30 @@
       "title": "Набор для документов",
       "summary": "Извлечение из PDF/DOCX, отчёты, конспекты, глоссарии, переводы",
       "blocks": [
-        "docs"
+        "content"
       ],
-      "skills": [],
-      "count": 0,
+      "skills": [
+        "competitor-deep-dive",
+        "demand-trends",
+        "document-extractor",
+        "docx-writer",
+        "growth-plan-90d",
+        "markdown-toc",
+        "meeting-notes-summarizer",
+        "office-doc-generator",
+        "pdf-report-builder",
+        "plain-translate",
+        "storyboard-card-writer",
+        "tam-sam-som-calculator",
+        "text-summarizer",
+        "tone-of-voice-editor"
+      ],
+      "count": 14,
       "price_rub": 0,
       "priceNote": "входит в Pro Pack",
       "status": "stable",
       "version": "1.0.0",
-      "install": "npx -y @szhmi/st-skills@0.12.0 bundle docs-kit",
+      "install": "npx -y @szhmi/st-skills@0.13.0 bundle docs-kit",
       "page": "https://st-skills.ru/bundles/docs-kit/"
     },
     "video-kit": {
@@ -100,15 +116,29 @@
       "title": "Набор для видео",
       "summary": "Сценарии, раскадровки, субтитры, ритм и правила анимации",
       "blocks": [
-        "video"
+        "marketing"
       ],
-      "skills": [],
-      "count": 0,
+      "skills": [
+        "ad-copy-generator",
+        "blog-outline-builder",
+        "brand-system",
+        "motion-rules",
+        "newsletter-draft-writer",
+        "palette-from-image",
+        "pr-description",
+        "redirect-map",
+        "robots-txt-generator",
+        "sitemap-xml-generator",
+        "style-guide",
+        "svg-icon-gen",
+        "thumbnail-plan"
+      ],
+      "count": 13,
       "price_rub": 0,
       "priceNote": "входит в Pro Pack",
       "status": "stable",
       "version": "1.0.0",
-      "install": "npx -y @szhmi/st-skills@0.12.0 bundle video-kit",
+      "install": "npx -y @szhmi/st-skills@0.13.0 bundle video-kit",
       "page": "https://st-skills.ru/bundles/video-kit/"
     },
     "ops-kit": {
@@ -116,22 +146,48 @@
       "title": "Набор для операций",
       "summary": "Логи, расходы, версии, конфиги, секреты, доверие к результату",
       "blocks": [
-        "ops"
+        "ops",
+        "agent-infra",
+        "risk",
+        "finance"
       ],
       "skills": [
+        "api-client-generator",
+        "budget-check",
         "calendar-plan",
+        "citation-fact-checker",
+        "code-redundancy-auditor",
         "decision-log",
+        "deliverability",
+        "dev-workflow-planner",
+        "expense-categorizer",
+        "ffmpeg-recipe",
+        "forecast-simple",
+        "i18n-audit",
+        "invoice-generator",
+        "json-schema-generator",
+        "llm-model-router",
         "market-research-report",
+        "mcp-skill-builder",
         "okr-drafting-assistant",
+        "pii-redactor",
         "plan-verification-check",
-        "project-map"
+        "project-map",
+        "secrets-scan",
+        "semver-check",
+        "subtitle-srt",
+        "survey-parse",
+        "test-case-generator",
+        "trust-signal-auditor",
+        "unit-economics-calculator",
+        "video-studio"
       ],
-      "count": 6,
+      "count": 29,
       "price_rub": 0,
       "priceNote": "входит в Pro Pack",
       "status": "stable",
       "version": "1.0.0",
-      "install": "npx -y @szhmi/st-skills@0.12.0 bundle ops-kit",
+      "install": "npx -y @szhmi/st-skills@0.13.0 bundle ops-kit",
       "page": "https://st-skills.ru/bundles/ops-kit/"
     }
   }
