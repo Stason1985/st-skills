@@ -108,7 +108,7 @@ gemini extensions list
 ## Установка отдельных навыков (любой агент)
 
 ```bash
-npx -y @szhmi/st-skills@0.13.0 add seo-audit
+npx -y @szhmi/st-skills@0.14.0 add seo-audit
 ```
 
 Через npx-установщик навыков (без плагина и расширения):
