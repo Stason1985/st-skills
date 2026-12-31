@@ -1,0 +1,47 @@
+{
+  "name": "st-skills",
+  "displayName": "S.T. Skills",
+  "version": "0.13.0",
+  "description": "84 детерминированных офлайн-навыка для агентов: SEO-аудит, разбор страниц, семантика, контент-аудит, PDF-отчёты, лиды, финансы, данные. Без API-ключей и без сети. Eval: 84 из 85 целей идеальны, средний балл 99.9.",
+  "author": {
+    "name": "Stas Shakun",
+    "url": "https://github.com/Stason1985"
+  },
+  "homepage": "https://st-skills.ru/",
+  "repository": "https://github.com/Stason1985/st-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "agents",
+    "offline",
+    "deterministic",
+    "seo",
+    "skills",
+    "mcp",
+    "automation"
+  ],
+  "skills": "./skills/",
+  "suggestedPrompts": [
+    "Проверь SEO страницы и верни список замечаний по приоритету",
+    "Разбери объявление: выдели лиды, возражения и следующий шаг",
+    "Собери PDF-отчёт по аудиту с таблицей замечаний",
+    "Run the SEO audit skill on my page and list the critical findings",
+    "Qualify this lead and draft a reply with the next step",
+    "Build a PDF report with a table of findings"
+  ],
+  "interface": {
+    "displayName": "S.T. Skills",
+    "shortDescription": "84 offline agent skills",
+    "longDescription": "84 детерминированных офлайн-навыка для агентов: SEO-аудит, разбор страниц, семантика, контент-аудит, PDF-отчёты, лиды, финансы, данные. Работают без API-ключей и без сети.",
+    "developerName": "Stas Shakun",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://st-skills.ru/",
+    "defaultPrompt": "Проверь SEO страницы и верни список замечаний по приоритету",
+    "brandColor": "#F5C518",
+    "screenshots": []
+  }
+}
