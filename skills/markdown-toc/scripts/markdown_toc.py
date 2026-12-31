@@ -148,7 +148,7 @@ def self_test() -> int:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="markdown-toc — оглавление для Markdown")
     ap.add_argument("--file", help="Markdown-файл")
-    ap.add_argument("--out", help="куда записать (по умолчанию перезаписывает --file)")
+    ap.add_argument("--out", help="куда записать; без --out результат печатается в stdout и входной файл не меняется")
     ap.add_argument("--max-level", type=int, default=3)
     ap.add_argument("--numbered", action="store_true")
     ap.add_argument("--no-toc", action="store_true", help="только вывести оглавление")
@@ -184,7 +184,7 @@ def main(argv=None) -> int:
         print(toc)
         return 0
     updated = insert_toc(text, toc)
-    out_path = Path(args.out) if args.out else (Path(args.file) if args.file else None)
+    out_path = Path(args.out) if args.out else None
     if out_path:
         out_path.expanduser().write_text(updated, encoding="utf-8")
         print(f"Оглавление обновлено: {out_path}")
