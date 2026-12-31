@@ -23,7 +23,7 @@
 - **decision-log** 0.1.0 (beta) — Decision Log — журнал решений
 - **deliverability** 0.1.0 (beta) — Deliverability — SPF, DKIM, DMARC и риск баунса
 - **demand-trends** 0.1.0 (beta) — Demand Trends — спрос, тренд, прогноз
-- **design-audit** 0.1.0 (beta) — Design Audit — ревью вёрстки на «AI-паттерны»
+- **design-audit** 0.1.0 (beta) — Design Audit — ревью вёрстки на шаблонные паттерны
 - **dev-workflow-planner** 0.1.0 (beta) — Планировщик системной разработки (dev-workflow-planner)
 - **document-extractor** 0.1.0 (beta) — Doc Extract — документы в markdown + оценка токенов
 - **docx-writer** 0.1.0 (beta) — DOCX Writer — сборка документа
