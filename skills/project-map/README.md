@@ -70,7 +70,7 @@ python3 scripts/project_map.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.14.0
+# npm-пакет @szhmi/st-skills@0.15.0
 npx -y skills add Stason1985/st-skills --skill project-map -a claude-code
 ```
 
