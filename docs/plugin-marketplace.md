@@ -5,7 +5,7 @@
 третьих сторон.
 
 - Маркетплейс: `.claude-plugin/marketplace.json` (имя `st-skills`).
-- Плагин: `.claude-plugin/plugin.json` (имя `st-skills`, версия 0.15.0).
+- Плагин: `.claude-plugin/plugin.json` (имя `st-skills`, версия 0.15.1).
 - Навыки: `skills/<slug>/SKILL.md` — 84 навыка, стандартная раскладка Claude Code.
 
 ## Установка
