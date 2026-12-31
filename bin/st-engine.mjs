@@ -71,6 +71,24 @@ function copyDir(src, dst) {
   }
 }
 
+// skill_core рядом с каталогом навыков: адаптеры ищут пакет skill_core рядом с собой.
+export function ensureSkillCore(pkgRootDir, targets, force) {
+  const src = path.join(pkgRootDir, 'skill_core');
+  if (!fs.existsSync(src)) return { copied: 0, skipped: 0 };
+  let copied = 0, skipped = 0;
+  const seen = new Set();
+  for (const t of targets) {
+    const dst = path.join(path.dirname(path.resolve(t)), 'skill_core');
+    if (seen.has(dst)) continue;
+    seen.add(dst);
+    if (fs.existsSync(dst) && !force) { skipped++; continue; }
+    fs.rmSync(dst, { recursive: true, force: true });
+    copyDir(src, dst);
+    copied++;
+  }
+  return { copied, skipped };
+}
+
 // Установка навыка в целевые каталоги. Возвращает true/false.
 export function installSkill(srcDir, name, targets) {
   for (const t of targets) {
@@ -168,6 +186,7 @@ export function runEngine(pkgRootDir, targets, sub, opts) {
         same++;
         continue;
       }
+      ensureSkillCore(pkgRootDir, targets, opts.force);
       installSkill(src, name, targets);
       const st = selfTest(path.join(targets[0], name));
       if (st.ok) {
@@ -210,6 +229,7 @@ export function runEngine(pkgRootDir, targets, sub, opts) {
     installSkill(sourceOf(name), name, targets);
     installedCount++;
   }
+  ensureSkillCore(pkgRootDir, targets, opts.force);
   console.log(`Установлено: ${installedCount}, уже было: ${skippedCount}`);
   if (missing) console.log(`Нет в пакете: ${missingNames.join(', ')}`);
 
