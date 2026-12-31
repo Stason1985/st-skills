@@ -9,7 +9,7 @@ license: MIT
 ## When to use
 
 - A listing, post or proposal is ready but contains prices, areas, dates and contacts.
-- The text was written or rewritten by AI — the risk of a foreign number.
+- The text was written or rewritten by a model — the risk of a foreign number.
 - Before sending a link or file, verify that the text matches the source.
 - You need to know exactly what is not ready to publish.
 
