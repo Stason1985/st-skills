@@ -1,6 +1,6 @@
 {
   "name": "st-skills",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "description": "84 deterministic offline S.T. skills + 1 recipe (SEO-аудит за 4 шага): golden eval 84/85, no network, no API keys, Python 3.12 stdlib only",
   "license": "MIT",
   "keywords": [
@@ -36,12 +36,20 @@
     "bundles.json",
     "skills.json",
     "bin/",
+    "keys/",
+    "tools/sign_license.py",
+    "tools/st_license.py",
+    "docs/",
     "README.md",
     "README.en.md",
     "LICENSE",
     "skills.sh.json",
     "server.json",
-    "glama.json"
+    "glama.json",
+    "plugin.json",
+    ".codex-plugin/plugin.json",
+    "gemini-extension.json",
+    "AGENTS.md"
   ],
   "bin": {
     "st-skills": "bin/st-skills.mjs"
