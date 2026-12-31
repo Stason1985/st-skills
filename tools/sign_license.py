@@ -70,7 +70,8 @@ def cmd_sign(args: argparse.Namespace) -> int:
         print("Укажите файл: ST_SKILLS_SIGNING_KEY=/путь/к/ключу", file=sys.stderr)
         return 2
     try:
-        lic = L.make_license(args.plan, days=days, now=now, seed=seed)
+        lic = L.make_license(args.plan, days=days, now=now, seed=seed,
+                             skill=getattr(args, "skill", "") or "")
     except ValueError as exc:
         print(f"Ошибка: {exc}", file=sys.stderr)
         return 2
@@ -100,6 +101,14 @@ def cmd_demo(args: argparse.Namespace) -> int:
     for tier in L.load_tiers().values():
         print(f"  {tier['id']:9} {tier['title']:26} {tier['price_rub']:>6} ₽  навыков: {len(tier['skills'])}")
     return 0
+
+
+def _raises(fn) -> bool:
+    try:
+        fn()
+        return False
+    except Exception:
+        return True
 
 
 def cmd_self_test(args: argparse.Namespace) -> int:
@@ -169,6 +178,23 @@ def cmd_self_test(args: argparse.Namespace) -> int:
     check("Гейт: поддельная лицензия — только 5",
           len(L.allowed_skills(bad, now=now, public_key=pub)[0]) == 5)
 
+    sing = L.make_license("single", now=now, seed=seed, skill="price-monitoring-tracker")
+    sing_ok = L.verify_license(sing, now=now, public_key=pub)
+    check("Single: ключ с префиксом SK-", sing["key"].startswith("SK-"))
+    check("Single: подпись сходится", sing_ok["ok"] and sing_ok["plan"] == "single")
+    check("Single: навык в payload", sing.get("skill") == "price-monitoring-tracker")
+    check("Single: подмена навыка не проходит",
+          L.verify_license(dict(sing, skill="video-studio"), now=now, public_key=pub)["reason"] == "bad_signature")
+    check("Single: без навыка не выпускается",
+          _raises(lambda: L.make_license("single", now=now, seed=seed, skill="")))
+    check("Single: неизвестный навык не выпускается",
+          _raises(lambda: L.make_license("single", now=now, seed=seed, skill="no-such-skill")))
+    single_names, single_status, _ = L.allowed_skills(sing, now=now, public_key=pub)
+    check("Single: гейт открывает навык и не больше",
+          "price-monitoring-tracker" in single_names and "video-studio" not in single_names)
+    check("Single: ST-префикс с кодом single отклоняется",
+          L.decode_key(sing["key"].replace("SK-", "ST-"))["reason"] == "prefix_plan_mismatch")
+
     failed = [n for n, ok in checks if not ok]
     for name, ok in checks:
         print(f"  {'✓' if ok else '✗'} {name}")
@@ -182,7 +208,9 @@ def main(argv: list[str] | None = None) -> int:
         description="Выпуск ключей S.T. Engine (подпись Ed25519, всё локально).",
         epilog="Закрытый ключ берётся из ST_SKILLS_SIGNING_KEY (файл вне репозитория).",
     )
-    p.add_argument("--plan", choices=sorted(L.PLAN_CODES), help="тариф: free, pro, lifetime, team")
+    p.add_argument("--plan", choices=sorted(L.PLAN_CODES),
+                   help="тариф: free, pro, lifetime, team, single (490 ₽, один навык)")
+    p.add_argument("--skill", default="", help="навык для тарифа single (например price-monitoring-tracker)")
     p.add_argument("--days", type=int, default=None, help="срок в днях; 0 — бессрочно")
     p.add_argument("--now", default=None, help="базовая дата (YYYY-MM-DD) вместо сегодняшней")
     p.add_argument("--key-file", default=None, help="файл закрытого ключа (по умолчанию ST_SKILLS_SIGNING_KEY)")
@@ -199,7 +227,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.gen_key:
         return cmd_gen_key(args)
     if not args.plan:
-        p.error("нужен --plan (free, pro, lifetime, team)")
+        p.error("нужен --plan (free, pro, lifetime, team, single)")
+    if args.plan == "single" and not args.skill:
+        p.error("для тарифа single нужен --skill <название навыка>")
     return cmd_sign(args)
 
 
