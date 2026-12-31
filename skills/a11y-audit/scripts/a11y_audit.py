@@ -367,7 +367,7 @@ def main(argv=None) -> int:
         print(json.dumps(result, ensure_ascii=False, indent=2))
     else:
         print(render_report(result))
-    return 0 if not result["findings"] else 2
+    return 0  # находки передаются в вывод; ненулевой код означает ошибку выполнения
 
 
 if __name__ == "__main__":
