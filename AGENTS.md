@@ -25,7 +25,7 @@ python3 skills/<slug>/scripts/<script>.py --demo
 ## Установка
 
 ```
-npx -y @szhmi/st-skills@0.14.0 add <slug>
+npx -y @szhmi/st-skills@0.15.0 add <slug>
 ```
 
 Полный список слагов — в `catalog.json` и `skills.json`, наборы — в `packs.json`.
