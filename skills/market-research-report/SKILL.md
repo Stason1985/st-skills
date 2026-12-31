@@ -59,7 +59,7 @@ python3 scripts/market_report.py --demo
 python3 scripts/competitor_deep_dive.py --input competitors.json --json > comp.json
 python3 scripts/market_sizing.py --input market.json --json > sizing.json
 python3 scripts/demand_trends.py --input demand.csv --json > trends.json
-python3 scripts/price_positioning.py --input prices.json --json > pricing.json
+python3 scripts/research-brief.py --input prices.json --json > pricing.json
 python3 scripts/growth_plan_fast.py --input plan.json --json > plan.json
 python3 scripts/market_report.py --competitors comp.json --sizing sizing.json \
     --trends trends.json --pricing pricing.json --plan plan.json --out report/
