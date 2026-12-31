@@ -379,6 +379,19 @@
         ]
       },
       {
+        "id": "single",
+        "title": "Starter (один навык)",
+        "priceRub": 490,
+        "period": "один платёж",
+        "what": "Один навык по выбору: мониторинг цен по ссылкам, скачки в %, CSV",
+        "includes": [
+          "price-monitoring-tracker"
+        ],
+        "skills": [
+          "price-monitoring-tracker"
+        ]
+      },
+      {
         "id": "pro",
         "title": "Pro Pack",
         "priceRub": 19900,
