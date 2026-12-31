@@ -46,7 +46,7 @@ Full roster below and in `skills.json`.
 
 ## Persona bundles
 
-Not "84 skills", but bundles per job. Every bundle is built from existing skill slugs, no duplicates between bundles:
+Not "84 skills", but bundles per job. Every bundle is built from existing skill slugs. The four persona bundles contain no duplicates among themselves: together they cover all 84 skills exactly once.
 
 | Bundle | Skills | What it covers | Install |
 |---|---|---|---|
@@ -55,7 +55,13 @@ Not "84 skills", but bundles per job. Every bundle is built from existing skill 
 | **Documents bundle** | 14 | PDF/DOCX, reports, meeting notes, translations | `npx -y @szhmi/st-skills@0.16.0 bundle docs-kit` |
 | **Texts and sales bundle** | 29 | cold emails, pricing, ads, SEO, page copy | `npx -y @szhmi/st-skills@0.16.0 bundle text-sales-kit` |
 
-The six scenario bundles (`sales-kit`, `data-kit`, `frontend-kit`, `docs-kit`, `video-kit`, `ops-kit`) keep working as before — their contents did not change.
+These skills are paid (included in Pro Pack), so install them with a tier key:
+
+```
+npx -y @szhmi/st-skills@0.16.0 --key "ST-XXXX-XXXX-XXXX:<signature>" bundle excel-kit
+```
+
+The six scenario bundles (`sales-kit`, `data-kit`, `frontend-kit`, `docs-kit`, `video-kit`, `ops-kit`) keep working as before — their ids and contents did not change; they are a second view over the same 84 skills.
 
 ## Install
 
