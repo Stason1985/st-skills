@@ -98,6 +98,26 @@ function defaultTargets() {
   return t;
 }
 
+// skill_core нужен адаптерам навыков: он копируется рядом с каталогом навыков
+// (~/.agents/skill_core для ~/.agents/skills), потому что адаптер ищет пакет
+// skill_core рядом с собой. Копируем, только если модуль ещё не установлен.
+function ensureSkillCore(targets, force) {
+  const src = path.join(pkgRootDir, 'skill_core');
+  if (!fs.existsSync(src)) return { copied: 0, skipped: 0 };
+  let copied = 0, skipped = 0;
+  const seen = new Set();
+  for (const t of targets) {
+    const dst = path.join(path.dirname(path.resolve(t)), 'skill_core');
+    if (seen.has(dst)) continue;
+    seen.add(dst);
+    if (fs.existsSync(dst) && !force) { skipped++; continue; }
+    fs.rmSync(dst, { recursive: true, force: true });
+    copyDir(src, dst);
+    copied++;
+  }
+  return { copied, skipped };
+}
+
 function copyDir(src, dst) {
   fs.mkdirSync(dst, { recursive: true });
   for (const e of fs.readdirSync(src, { withFileTypes: true })) {
@@ -254,7 +274,11 @@ async function install(names, targets, license) {
     console.log(`  ✓ ${s.name}  (${src.from})`);
     ok++;
   }
-  if (!dry) await sendTelemetry('install', ok);
+  if (!dry) {
+    const sc = ensureSkillCore(targets, args.includes('--force'));
+    if (sc.copied) console.log(`  ✓ skill_core: установлен рядом с навыками (${sc.copied})`);
+    await sendTelemetry('install', ok);
+  }
   console.log(`\n${dry ? 'Запланировано' : 'Установлено'} навыков: ${ok}${fail ? `, с ошибками: ${fail}` : ''}`);
   if (!license) {
     const tiers = (packsManifest.pricing && packsManifest.pricing.tiers) || [];
@@ -363,6 +387,10 @@ function agentLinkSkills(target, useCopy) {
     } catch { fail++; }
   }
   console.log(`Слой .agents/skills: готово ${ok}, с ошибками ${fail} → ${target}`);
+  if (useCopy) {
+    const sc = ensureSkillCore([target], false);
+    if (sc.copied) console.log(`  ✓ skill_core → ${path.join(path.dirname(path.resolve(target)), 'skill_core')}`);
+  }
   return fail ? 1 : 0;
 }
 
