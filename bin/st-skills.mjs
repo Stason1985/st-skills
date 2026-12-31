@@ -11,6 +11,7 @@
 // npx -y @szhmi/st-skills recipe <id> → установить рецепт и его навыки
 // npx -y @szhmi/st-skills recipes    → показать рецепты
 // npx -y @szhmi/st-skills doctor     → диагностика установки
+// npx -y @szhmi/st-skills agent-link [--target DIR] [--copy] → развернуть слой .agents/skills
 // npx -y @szhmi/st-skills run <name>  → запустить навык (с отчётом о прогоне)
 // npx -y @szhmi/st-skills add <name> --dry-run → план без установки
 // npx -y @szhmi/st-skills engine            → установить набор по тарифу из ключа и проверить каждый навык
@@ -135,12 +136,31 @@ function telemetryId() {
   } catch { return ''; }
 }
 
+// Метка окружения для телеметрии.
+//   internal — наши собственные прогоны и проверки (CI, контейнер агента);
+//   external — обычная установка у пользователя.
+// Явно заданный ST_SKILLS_TELEMETRY_ENV всегда важнее автоопределения.
+// Если окружение не распознано как наше — установка считается внешней,
+// чтобы внутренние проверки нельзя было выдать за пользователей.
+function telemetryEnv() {
+  const env = String(process.env.ST_SKILLS_TELEMETRY_ENV || '').trim().toLowerCase();
+  if (env === 'internal' || env === 'external') return env;
+  try {
+    const host = String(os.hostname() || '');
+    const isContainer = /^[a-f0-9]{12}$/.test(host);
+    const isSpru = Object.keys(process.env).some((k) => k.startsWith('SPRU_'));
+    if (process.env.GITHUB_ACTIONS === 'true' || process.env.CI === 'true') return 'internal';
+    if (isContainer && isSpru) return 'internal';
+  } catch { /* определяем как внешнее окружение */ }
+  return 'external';
+}
+
 function sendTelemetry(event, target, block) {
   if (!telemetryEnabled()) return Promise.resolve();
   const body = JSON.stringify({
     event, target: String(target || ''),
     block: String(block || ''), method: 'cli', ref: telemetryId(),
-    ua: 'st-skills/' + (pkgVersion || manifest.version || '') + (process.env.ST_SKILLS_TELEMETRY_ENV === 'internal' ? ' internal' : ''),
+    ua: 'st-skills/' + (pkgVersion || manifest.version || '') + ' ' + telemetryEnv(),
   });
   return new Promise((resolve) => {
     try {
@@ -158,7 +178,7 @@ function sendTelemetry(event, target, block) {
 
 const args = process.argv.slice(2);
 // Команда — первый аргумент, не являющийся флагом и не значением флага.
-const VALUE_FLAGS = new Set(['--key', '--sig', '--dir', '--pack', '--plan', '--days', '--now']);
+const VALUE_FLAGS = new Set(['--key', '--sig', '--dir', '--pack', '--plan', '--days', '--now', '--target']);
 function detectCmd(list) {
   for (let i = 0; i < list.length; i++) {
     const a = list[i];
@@ -318,6 +338,34 @@ async function runSkill(name, rest) {
   process.exit(code);
 }
 
+
+function agentLinkSkills(target, useCopy) {
+  // Материализация слоя .agents/skills из индекса .agents/skills.json (обычные файлы, без симлинков в репозитории).
+  const indexPath = path.join(pkgRootDir, '.agents', 'skills.json');
+  let slugs = [];
+  if (fs.existsSync(indexPath)) {
+    const idx = JSON.parse(fs.readFileSync(indexPath, 'utf8'));
+    slugs = (idx.skills || []).map((s) => s.slug).filter(Boolean);
+  } else {
+    slugs = manifest.skills.map((s) => s.name);
+  }
+  fs.mkdirSync(target, { recursive: true });
+  let ok = 0, fail = 0;
+  for (const slug of slugs) {
+    const src = path.join(bundledDir, slug);
+    if (!fs.existsSync(path.join(src, 'SKILL.md'))) { fail++; continue; }
+    const dst = path.join(target, slug);
+    fs.rmSync(dst, { recursive: true, force: true });
+    try {
+      if (useCopy) copyDir(src, dst);
+      else fs.symlinkSync(path.relative(target, src), dst, 'dir');
+      ok++;
+    } catch { fail++; }
+  }
+  console.log(`Слой .agents/skills: готово ${ok}, с ошибками ${fail} → ${target}`);
+  return fail ? 1 : 0;
+}
+
 const targets = opt('dir') ? [opt('dir')] : defaultTargets();
 const byName = new Map(manifest.skills.map((s) => [s.name, s]));
 
@@ -469,6 +517,9 @@ if (cmd === 'list') {
   }
   const rest = args.slice(cmdIndex + 2).filter((a) => a !== '--telemetry' && a !== '--no-telemetry');
   await runSkill(name, rest);
+} else if (cmd === 'agent-link') {
+  const target = path.resolve(opt('target', path.join(process.cwd(), '.agents', 'skills')));
+  process.exit(agentLinkSkills(target, args.includes('--copy')));
 } else if (cmd === 'doctor') {
   let problems = 0;
   console.log('Проверка установки:\n');
