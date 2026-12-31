@@ -27,7 +27,7 @@ python3 skills/pdf-report-builder/scripts/extract.py --demo
 Алгоритм:
 
 1. Подготовить Markdown (или --data CSV/JSON).
-2. Запустить extract.py --md file.md --out report.pdf.
+2. Запустить pdf-report.py --md file.md --out report.pdf.
 3. Проверить результат извлечением текста.
 4. Приложить PDF к лиду.
 
