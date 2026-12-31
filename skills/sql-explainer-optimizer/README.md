@@ -1,6 +1,6 @@
 # SQL-ассистент
 
-**SQL assistant for AI agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite.**
+**SQL assistant for agents: builds a safe SELECT query from a schema (DDL, table. Применяй, когда есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам». Keywords: sql, query, select, schema, sqlite.**
 
 Категория: **data**. Версия: 0.1.0. Лицензия: MIT.
 
@@ -75,7 +75,7 @@ python3 scripts/sql_assistant.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.12.0
+# npm-пакет @szhmi/st-skills@0.13.0
 npx -y skills add Stason1985/st-skills --skill sql-explainer-optimizer -a claude-code
 ```
 
