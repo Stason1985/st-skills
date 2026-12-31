@@ -73,7 +73,7 @@ python3 scripts/budget_check.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.15.1
+# npm-пакет @szhmi/st-skills@0.16.0
 npx -y skills add Stason1985/st-skills --skill budget-check -a claude-code
 ```
 
