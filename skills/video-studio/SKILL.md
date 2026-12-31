@@ -107,7 +107,7 @@ video-studio demo           # пример: размытая просьба → 
 
 | Файл | Когда читать |
 |---|---|
-| `references/prompts-video.md` | библиотека промтов: 10 сцен AI-видео, негативный промт, параметры переходов, шаблон ТЗ, правило работы с размытой просьбой |
+| `references/prompts-video.md` | библиотека промтов: 10 сцен видео, негативный промт, параметры переходов, шаблон ТЗ, правило работы с размытой просьбой |
 | `references/glossary-3d-video.md` | сленг и аббревиатуры 3D-видео (Cycles/Eevee, HDRI, PBR, dolly, xfade, LUFS, YAVG, dollhouse…) и типовые ошибки новичка |
 | `references/cli-recipes.md` | готовые команды: `blender -b` рендер (preview 32 / final 128–256 samples + denoise), цепочка ffmpeg xfade 0.5 с на 6 кадров, музыка + голос с `sidechaincompress`, наложение бейджа и текста с `enable='between(t,3,7)'`, обязательный QC с YAVG/SATAVG |
 
