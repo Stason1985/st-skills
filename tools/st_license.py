@@ -27,14 +27,18 @@ from pathlib import Path
 
 ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
 KEY_PREFIX = "ST-"
+SINGLE_KEY_PREFIX = "SK-"
 EPOCH_2020 = date(2020, 1, 1)
 
 # Коды планов. Списки навыков по планам берутся из packs.json (pricing.tiers).
-PLAN_CODES = {"free": 1, "pro": 2, "lifetime": 3, "team": 4}
+PLAN_CODES = {"free": 1, "pro": 2, "lifetime": 3, "team": 4, "single": 5}
 CODE_PLANS = {v: k for k, v in PLAN_CODES.items()}
 
 # Стандартные дни по умолчанию для планов (срок в ключе задаётся --days).
-PLAN_DEFAULT_DAYS = {"free": 0, "pro": 365, "lifetime": 0, "team": 30}
+PLAN_DEFAULT_DAYS = {"free": 0, "pro": 365, "lifetime": 0, "team": 30, "single": 0}
+# План «single» — разовый тариф на один навык (490 ₽). Навык зашит в подпись,
+# поэтому подменить его в payload нельзя.
+SINGLE_PLAN_CODE = 5
 
 LICENSE_VERSION = 1
 SIGN_MESSAGE_PREFIX = "ST-SKILLS-1"
@@ -168,7 +172,10 @@ def ed25519_verify(public_key: bytes, message: bytes, signature: bytes) -> bool:
 
 # --- формат ключа -----------------------------------------------------------
 def encode_key(plan_code: int, exp_day: int, nonce: int) -> str:
-    """Собрать ключ ST-XXXX-XXXX-XXXX из кода плана, дня срока и случайной части."""
+    """Собрать ключ из кода плана, дня срока и случайной части.
+
+    Префикс зависит от плана: ST- для free/pro/lifetime/team, SK- для single.
+    """
     if not 1 <= plan_code <= 7:
         raise ValueError("bad plan code")
     if not 0 <= exp_day < (1 << 15):
@@ -178,21 +185,25 @@ def encode_key(plan_code: int, exp_day: int, nonce: int) -> str:
     payload = (plan_code << 57) | (exp_day << 42) | nonce
     chars = [ALPHABET[(payload >> (5 * (11 - i))) & 31] for i in range(12)]
     body = "".join(chars)
-    return f"{KEY_PREFIX}{body[0:4]}-{body[4:8]}-{body[8:12]}"
+    prefix = SINGLE_KEY_PREFIX if plan_code == SINGLE_PLAN_CODE else KEY_PREFIX
+    return f"{prefix}{body[0:4]}-{body[4:8]}-{body[8:12]}"
 
 
 def decode_key(key: str) -> dict:
     """Разобрать ключ. Возвращает dict: ok, plan, plan_code, exp_day, expires_at, nonce, reason."""
     out = {"ok": False, "key": "", "plan": "", "plan_code": 0, "exp_day": 0,
-           "expires_at": "", "nonce": 0, "reason": ""}
+           "expires_at": "", "nonce": 0, "prefix": "", "reason": ""}
     k = (key or "").strip().upper()
     if not k:
         out["reason"] = "empty"
         return out
-    if not k.startswith(KEY_PREFIX):
+    if k.startswith(SINGLE_KEY_PREFIX):
+        prefix, body = SINGLE_KEY_PREFIX, k[len(SINGLE_KEY_PREFIX):].replace("-", "")
+    elif k.startswith(KEY_PREFIX):
+        prefix, body = KEY_PREFIX, k[len(KEY_PREFIX):].replace("-", "")
+    else:
         out["reason"] = "bad_format"
         return out
-    body = k[len(KEY_PREFIX):].replace("-", "")
     if len(body) != 12 or any(c not in ALPHABET for c in body):
         out["reason"] = "bad_format"
         return out
@@ -206,16 +217,23 @@ def decode_key(key: str) -> dict:
     if not plan:
         out["reason"] = "unknown_plan"
         return out
+    # Префикс и код плана должны совпадать: SK- только для single, ST- — для остальных.
+    if (prefix == SINGLE_KEY_PREFIX) != (plan_code == SINGLE_PLAN_CODE):
+        out["reason"] = "prefix_plan_mismatch"
+        return out
     expires = EPOCH_2020 + timedelta(days=exp_day) if exp_day else None
-    out.update({"ok": True, "key": k, "plan": plan, "plan_code": plan_code,
+    out.update({"ok": True, "key": k, "plan": plan, "plan_code": plan_code, "prefix": prefix,
                 "exp_day": exp_day, "expires_at": expires.isoformat() if expires else "",
                 "nonce": nonce, "reason": ""})
     return out
 
 
-def sign_message(key: str, plan_code: int, exp_day: int) -> bytes:
+def sign_message(key: str, plan_code: int, exp_day: int, skill: str = "") -> bytes:
     """Каноническое сообщение, которое подписывается."""
-    return f"{SIGN_MESSAGE_PREFIX}|{key.upper().strip()}|{plan_code}|{exp_day}".encode("utf-8")
+    base = f"{SIGN_MESSAGE_PREFIX}|{key.upper().strip()}|{plan_code}|{exp_day}"
+    if plan_code == SINGLE_PLAN_CODE:
+        base += f"|{str(skill or '').strip()}"
+    return base.encode("utf-8")
 
 
 # --- тарифы и списки навыков (источник правды — packs.json) -------------------
@@ -309,10 +327,21 @@ def public_key_pem(public_key: bytes) -> str:
 
 
 def make_license(plan: str, days: int | None = None, now: datetime | None = None,
-                 nonce: int | None = None, seed: bytes | None = None) -> dict:
-    """Выпустить лицензию: вернуть dict key/plan/expires_at/signature."""
+                 nonce: int | None = None, seed: bytes | None = None,
+                 skill: str = "") -> dict:
+    """Выпустить лицензию: вернуть dict key/plan/expires_at/signature.
+
+    Для плана single обязателен skill — имя навыка, который открывает ключ.
+    """
     if plan not in PLAN_CODES:
         raise ValueError(f"unknown plan: {plan}")
+    if plan == "single":
+        skill = str(skill or "").strip()
+        if not skill:
+            raise ValueError("plan single requires skill")
+        known = set(all_skill_names())
+        if skill not in known:
+            raise ValueError(f"unknown skill: {skill}")
     d = PLAN_DEFAULT_DAYS[plan] if days is None else int(days)
     base = now or datetime.now(timezone.utc).replace(tzinfo=None)
     exp_day = 0 if d <= 0 else (base.date() - EPOCH_2020).days + d
@@ -320,21 +349,24 @@ def make_license(plan: str, days: int | None = None, now: datetime | None = None
         nonce = int.from_bytes(os.urandom(8), "big") & ((1 << 42) - 1)
     key = encode_key(PLAN_CODES[plan], exp_day, nonce)
     s = seed if seed is not None else load_seed()
-    signature = ed25519_sign(s, sign_message(key, PLAN_CODES[plan], exp_day))
-    return {
+    signature = ed25519_sign(s, sign_message(key, PLAN_CODES[plan], exp_day, skill))
+    out = {
         "version": LICENSE_VERSION,
         "key": key,
         "plan": plan,
         "expires_at": (EPOCH_2020 + timedelta(days=exp_day)).isoformat() if exp_day else "",
         "signature": base64.b64encode(signature).decode("ascii"),
     }
+    if plan == "single":
+        out["skill"] = skill
+    return out
 
 
 def verify_license(license_data: dict, now: datetime | None = None,
                    public_key: bytes | None = None) -> dict:
     """Проверить лицензию: подпись, план, срок. Возвращает dict ok/reason/plan/days_left."""
     res = {"ok": False, "reason": "", "plan": "", "key": "", "expires_at": "",
-           "days_left": 0, "expired": False}
+           "days_left": 0, "expired": False, "skill": ""}
     if not isinstance(license_data, dict):
         res["reason"] = "bad_license"
         return res
@@ -350,7 +382,8 @@ def verify_license(license_data: dict, now: datetime | None = None,
         res["reason"] = "bad_signature_encoding"
         return res
     pub = public_key if public_key is not None else load_public_key()
-    message = sign_message(key, parsed["plan_code"], parsed["exp_day"])
+    skill = str(license_data.get("skill", "") or "")
+    message = sign_message(key, parsed["plan_code"], parsed["exp_day"], skill)
     if not ed25519_verify(pub, message, signature):
         res["reason"] = "bad_signature"
         return res
@@ -368,7 +401,7 @@ def verify_license(license_data: dict, now: datetime | None = None,
         expired = days_left < 0
     res.update({"ok": not expired, "reason": "expired" if expired else "",
                 "plan": plan, "key": key, "expires_at": parsed["expires_at"],
-                "days_left": days_left, "expired": expired})
+                "days_left": days_left, "expired": expired, "skill": skill})
     return res
 
 
@@ -383,6 +416,12 @@ def allowed_skills(license_data: dict | None, now: datetime | None = None,
         return free, check["reason"] or "invalid", check["plan"] or "free"
     plan = check["plan"]
     names = set(free)
+    if plan == "single":
+        skill = str(check.get("skill", "") or "")
+        if not skill:
+            return sorted(names), "bad_skill", plan
+        names.add(skill)
+        return sorted(names), "ok", plan
     if plan != "free":
         names.update(n for n in plan_skills(plan) if n)
     return sorted(names), "ok", plan
