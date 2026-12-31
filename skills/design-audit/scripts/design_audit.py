@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""design-audit: ищет типичные «AI-паттерны» дизайна в HTML/CSS."""
+"""design-audit: ищет типичные шаблонные паттерны дизайна в HTML/CSS."""
 import sys as _sys
 if "--self-test" in _sys.argv:
     import os as _os
