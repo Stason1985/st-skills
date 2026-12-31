@@ -36,6 +36,10 @@ jobs:
         run: |
           python tools/lint_skills.py
 
+      - name: Запрещённые слова в публичных текстах (блокирует публикацию)
+        run: |
+          python tools/forbidden_words_check.py
+
       - name: Самопроверка служебных инструментов
         run: |
           set -e
