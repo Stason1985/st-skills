@@ -67,7 +67,7 @@ python3 scripts/price-tracker.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.12.0
+# npm-пакет @szhmi/st-skills@0.13.0
 npx -y skills add Stason1985/st-skills --skill price-monitoring-tracker -a claude-code
 ```
 
