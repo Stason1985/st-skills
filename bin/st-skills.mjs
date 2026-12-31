@@ -135,6 +135,26 @@ function copyDir(src, dst) {
 // Никаких путей, содержимого файлов, ввода пользователя, IP-адресов и ключей.
 const TELEMETRY_URL = process.env.ST_SKILLS_TELEMETRY_URL || 'https://st-skills-mcp.spru.run/click';
 const TELEMETRY_OFF_VALUES = new Set(['0', 'off', 'false']);
+// Источник трафика (атрибуция): откуда пришёл пользователь.
+// Белый список тот же, что на сервере счётчиков.
+const SRC_WHITELIST = ['reddit', 'clawhub', 'github', 'youtube', 'npm', 'direct',
+  'telegram', 'max', 'instagram', 'unknown'];
+const SRC_DEFAULT = 'direct';
+
+// Источник трафика: --src <значение>, --src=<значение>, ST_SKILLS_SRC.
+// Неизвестное значение -> 'direct' (прямой заход).
+function telemetrySrc() {
+  let raw = '';
+  const eq = args.find((a) => typeof a === 'string' && a.startsWith('--src='));
+  if (eq) raw = eq.slice('--src='.length);
+  else {
+    const i = args.indexOf('--src');
+    if (i >= 0 && args[i + 1] && !String(args[i + 1]).startsWith('--')) raw = String(args[i + 1]);
+  }
+  if (!raw) raw = String(process.env.ST_SKILLS_SRC || '').trim();
+  raw = raw.toLowerCase();
+  return SRC_WHITELIST.includes(raw) ? raw : SRC_DEFAULT;
+}
 
 function telemetryEnabled() {
   if (args.includes('--telemetry')) return true;
@@ -181,6 +201,7 @@ function sendTelemetry(event, target, block) {
     event, target: String(target || ''),
     block: String(block || ''), method: 'cli', ref: telemetryId(),
     ua: 'st-skills/' + (pkgVersion || manifest.version || '') + ' ' + telemetryEnv(),
+    src: telemetrySrc(),
   });
   return new Promise((resolve) => {
     try {
@@ -198,7 +219,7 @@ function sendTelemetry(event, target, block) {
 
 const args = process.argv.slice(2);
 // Команда — первый аргумент, не являющийся флагом и не значением флага.
-const VALUE_FLAGS = new Set(['--key', '--sig', '--dir', '--pack', '--plan', '--days', '--now', '--target']);
+const VALUE_FLAGS = new Set(['--key', '--sig', '--dir', '--pack', '--plan', '--days', '--now', '--target', '--src']);
 function detectCmd(list) {
   for (let i = 0; i < list.length; i++) {
     const a = list[i];
@@ -543,7 +564,14 @@ if (cmd === 'list') {
     console.error('Использование: npx -y @szhmi/st-skills run <name> [аргументы навыка]');
     process.exit(1);
   }
-  const rest = args.slice(cmdIndex + 2).filter((a) => a !== '--telemetry' && a !== '--no-telemetry');
+  const rest = [];
+  for (let j = cmdIndex + 2; j < args.length; j++) {
+    const a = args[j];
+    if (a === '--telemetry' || a === '--no-telemetry') continue;
+    if (a === '--src') { j++; continue; }
+    if (typeof a === 'string' && a.startsWith('--src=')) continue;
+    rest.push(a);
+  }
   await runSkill(name, rest);
 } else if (cmd === 'agent-link') {
   const target = path.resolve(opt('target', path.join(process.cwd(), '.agents', 'skills')));
