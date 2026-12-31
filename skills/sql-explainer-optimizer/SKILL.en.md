@@ -1,6 +1,6 @@
 ---
 name: sql-explainer-optimizer
-description: "SQL assistant for AI agents: builds a safe SELECT from a schema (DDL, table list) and a natural-language question, then runs it locally in a temporary SQLite database (CREATE TABLE/INDEX/VIEW only, temporary file is deleted). Keywords: sql, query, select, schema, sqlite."
+description: "SQL assistant for agents: builds a safe SELECT from a schema (DDL, table list) and a natural-language question, then runs it locally in a temporary SQLite database (CREATE TABLE/INDEX/VIEW only, temporary file is deleted). Keywords: sql, query, select, schema, sqlite."
 license: MIT
 ---
 
