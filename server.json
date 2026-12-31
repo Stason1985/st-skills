@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stason1985/st-skills",
   "description": "84 deterministic offline agent skills (Python 3.12 standard library only) plus an end-to-end SEO-audit recipe that returns a client-ready PDF.",
-  "version": "0.16.0",
+  "version": "0.17.0",
   "title": "St Skills — 84 offline agent skills + SEO audit recipe",
   "websiteUrl": "https://st-skills.ru/",
   "remotes": [
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "@szhmi/st-skills",
-      "version": "0.16.0"
+      "version": "0.17.0"
     }
   ]
 }
