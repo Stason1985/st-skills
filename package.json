@@ -1,7 +1,7 @@
 {
   "name": "st-skills",
-  "version": "0.11.0",
-  "description": "83 deterministic offline S.T. skills + 1 recipe (SEO-аудит за 4 шага): golden eval 83/84, no network, no API keys, Python 3.12 stdlib only",
+  "version": "0.12.0",
+  "description": "84 deterministic offline S.T. skills + 1 recipe (SEO-аудит за 4 шага): golden eval 84/85, no network, no API keys, Python 3.12 stdlib only",
   "license": "MIT",
   "keywords": [
     "skills",

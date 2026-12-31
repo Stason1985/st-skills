@@ -1,11 +1,11 @@
-# ST Skills — 83 AI-навыков одной командой
+# ST Skills — 84 AI-навыков одной командой
 
 Русскоязычные навыки для ИИ-агентов: готовый `SKILL.md` + рабочие офлайн-скрипты на Python 3.12.
 Без API-ключей, без секретов, без платных внешних сервисов.
 
 ## Что внутри
 
-**83 навыков** в 9 блоках:
+**84 навыков** в 9 блоках:
 
 | Блок | Навыков | Цена | Для кого |
 |---|---|---|---|
@@ -15,7 +15,7 @@
 | **Данные и аналитика** (`data`) | 12 | входит в Pro | 12 навыков |
 | **Финансы и расчёты** (`finance`) | 5 | входит в Pro | 5 навыков |
 | **Операции и планирование** (`ops`) | 6 | входит в Pro | 6 навыков |
-| **Инфраструктура агента** (`agent-infra`) | 10 | входит в Pro | 10 навыков |
+| **Инфраструктура агента** (`agent-infra`) | 11 | входит в Pro | 11 навыков |
 | **Контент и документы** (`content`) | 14 | входит в Pro | 14 навыков |
 | **Безопасность и риск** (`risk`) | 7 | входит в Pro | 7 навыков |
 
@@ -26,19 +26,19 @@
 Все навыки сразу:
 
 ```bash
-npx -y @szhmi/st-skills@0.11.0
+npx -y @szhmi/st-skills@0.12.0
 ```
 
 Один блок (например, документы):
 
 ```bash
-npx -y @szhmi/st-skills@0.11.0 pack docs
+npx -y @szhmi/st-skills@0.12.0 pack docs
 ```
 
 Один навык:
 
 ```bash
-npx -y @szhmi/st-skills@0.11.0 add docx-writer
+npx -y @szhmi/st-skills@0.12.0 add docx-writer
 ```
 
 Через репозиторий (для Claude Code / Codex / Cursor):
@@ -54,9 +54,9 @@ npx -y skills add Stason1985/st-skills
 | Claude Code | `/plugin marketplace add Stason1985/st-skills`, затем `/plugin install st-skills` |
 | Cursor | `npx -y skills add Stason1985/st-skills` — навыки попадут в `~/.cursor/skills` |
 | Codex CLI / Gemini CLI / OpenCode | `npx -y skills add Stason1985/st-skills` |
-| MCP-агенты | `https://st-skills-mcp.spru.run/mcp/<навык>/mcp` — 83 сервера, HTTP streamable |
+| MCP-агенты | `https://st-skills-mcp.spru.run/mcp/<навык>/mcp` — 84 сервера, HTTP streamable |
 | skills.sh | `npx -y skills add Stason1985/st-skills` — индекс читает тот же формат |
-| npm | `npx -y @szhmi/st-skills@0.11.0` |
+| npm | `npx -y @szhmi/st-skills@0.12.0` |
 | ClawHub / OpenClaw | `clawhub install @Stason1985/st-<навык>` — все навыки опубликованы как `st-<slug>` |
 | Любой агент по протоколу Agent Skills | `https://st-skills.ru/.well-known/agent-skills/index.json` |
 
@@ -66,15 +66,15 @@ npx -y skills add Stason1985/st-skills
 
 | Команда | Что делает |
 |---|---|
-| `npx -y @szhmi/st-skills@0.11.0` | установить все 83 навыков |
-| `npx -y @szhmi/st-skills@0.11.0 list` | каталог навыков с блоками и ценами |
-| `npx -y @szhmi/st-skills@0.11.0 packs` | девять блоков с составом и ценами |
-| `npx -y @szhmi/st-skills@0.11.0 pack <id>` | установить блок (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
-| `npx -y @szhmi/st-skills@0.11.0 add <name>` | установить один навык |
-| `npx -y @szhmi/st-skills@0.11.0 verify` | проверить, что навыки установлены |
+| `npx -y @szhmi/st-skills@0.12.0` | установить все 84 навыков |
+| `npx -y @szhmi/st-skills@0.12.0 list` | каталог навыков с блоками и ценами |
+| `npx -y @szhmi/st-skills@0.12.0 packs` | девять блоков с составом и ценами |
+| `npx -y @szhmi/st-skills@0.12.0 pack <id>` | установить блок (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
+| `npx -y @szhmi/st-skills@0.12.0 add <name>` | установить один навык |
+| `npx -y @szhmi/st-skills@0.12.0 verify` | проверить, что навыки установлены |
 
 Куда ставится: `~/.agents/skills/` и `~/.claude/skills/` (если каталог `~/.claude` есть).
-Другой путь: `npx -y @szhmi/st-skills@0.11.0 --dir ./skills`.
+Другой путь: `npx -y @szhmi/st-skills@0.12.0 --dir ./skills`.
 
 ## Структура репозитория
 
@@ -83,7 +83,7 @@ skills/<slug>/SKILL.md      — инструкция навыка
 skills/<slug>/SKILL.en.md   — английская версия
 skills/<slug>/scripts/      — рабочие офлайн-скрипты (Python 3.12)
 skills/<slug>/examples/     — примеры и демо
-skills.json                 — манифест навыков (83)
+skills.json                 — манифест навыков (84)
 packs.json                  — 10 блоков и цены
 bin/st-skills.mjs           — установщик (тот же, что в npm-пакете)
 ```
@@ -94,16 +94,16 @@ bin/st-skills.mjs           — установщик (тот же, что в npm
 npx -y skills add Stason1985/st-skills
 ```
 
-Или весь набор одной командой через npm: `npx -y @szhmi/st-skills@0.11.0`.
+Или весь набор одной командой через npm: `npx -y @szhmi/st-skills@0.12.0`.
 
 ## Цены
 
 - **Free Starter Pack** — **0 ₽**, навсегда, без регистрации: 10 навыков + рецепт «SEO-аудит за 4 шага».
-- **Pro Pack** — **19 900 ₽** разово: 83 навыка, рецепты, eval-отчёты, обновления. Один платёж, без подписки.
+- **Pro Pack** — **19 900 ₽** разово: 84 навыка, рецепты, eval-отчёты, обновления. Один платёж, без подписки.
 - **Lifetime** — **19 900 ₽** один раз: то же самое, но навсегда.
 - **Team** — **4 900 ₽/мес**: приватный реестр и поддержка. Открывается после того, как появятся внешние MCP-вызовы.
 
-Поштучных покупок нет: 83 отдельных платежа убивают конверсию. Скиллы и цены зафиксированы в `catalog.json`, `packs.json` и `skills.json`.
+Поштучных покупок нет: 84 отдельных платежа убивают конверсию. Скиллы и цены зафиксированы в `catalog.json`, `packs.json` и `skills.json`.
 
 ## Состав навыков
 
@@ -111,6 +111,7 @@ npx -y skills add Stason1985/st-skills
 |---|---|---|---|
 | `api-client-generator` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
 | `code-redundancy-auditor` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
+| `dev-workflow-planner` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
 | `ffmpeg-recipe` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
 | `json-schema-generator` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
 | `llm-model-router` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
@@ -203,8 +204,8 @@ npx -y skills add Stason1985/st-skills
 Отключить:
 
 ```bash
-npx -y @szhmi/st-skills@0.11.0 --no-telemetry
-ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.11.0
+npx -y @szhmi/st-skills@0.12.0 --no-telemetry
+ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.12.0
 ```
 
 Также принимаются значения `off` и `false`. Флаг `--telemetry` оставлен для

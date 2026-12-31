@@ -79,7 +79,7 @@ python3 scripts/cold_email.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.11.0
+# npm-пакет @szhmi/st-skills@0.12.0
 npx -y skills add Stason1985/st-skills --skill cold-email-writer -a claude-code
 ```
 

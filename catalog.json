@@ -1,7 +1,7 @@
 {
   "version": "1.2.0",
   "generated": "auto",
-  "count": 83,
+  "count": 84,
   "skills": [
     {
       "name": "a11y-audit",
@@ -1465,6 +1465,71 @@
         "clawhub": "@Stason1985/st-design-audit",
         "page": "https://st-skills.ru/skills/design-audit/",
         "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/design-audit"
+      }
+    },
+    {
+      "name": "dev-workflow-planner",
+      "slug": "dev-workflow-planner",
+      "task": "Планировщик системной разработки (dev-workflow-planner)",
+      "description": "Помогает разобрать одну задачу по шагам: задаёт короткие уточняющие вопросы, превращает требования в понятные шаги с проверяемым результатом, даёт простой чек-лист «сначала тест», граничные случаи и критерии готовности. Для тех, кто только начинает разбираться. Keywords: план разработки, спецификация, шаги, критерии готовности, ревью, TDD.",
+      "triggers": [
+        "составь план задачи / разбери задачу по шагам",
+        "что мне спросить заказчика / задай уточняющие вопросы по постановке",
+        "нужен список шагов с проверяемым результатом, а не список дел",
+        "перед сдачей нужен чек-лист ревью и критерии готовности"
+      ],
+      "capabilities": [],
+      "block": "agent-infra",
+      "category": "agent-infra",
+      "subgroup": "",
+      "version": "0.1.0",
+      "status": "beta",
+      "eval_score": 100,
+      "free": false,
+      "access": "pro",
+      "permissions": {
+        "network": false,
+        "read_only": false,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "modes": [
+        "cli",
+        "npm",
+        "mcp"
+      ],
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "demo": {
+            "type": "boolean"
+          },
+          "text": {
+            "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "links": {
+        "npm": "@szhmi/st-skills",
+        "mcp": "https://st-skills-mcp.spru.run/mcp/dev-workflow-planner/mcp",
+        "clawhub": "@Stason1985/st-dev-workflow-planner",
+        "page": "https://st-skills.ru/skills/dev-workflow-planner/",
+        "repo": "https://github.com/Stason1985/st-skills/tree/main/skills/dev-workflow-planner"
       }
     },
     {
@@ -5556,5 +5621,5 @@
     }
   ],
   "eval_avg": 99.9,
-  "eval_perfect": 83
+  "eval_perfect": 84
 }

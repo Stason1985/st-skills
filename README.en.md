@@ -1,11 +1,11 @@
-# ST Skills — 83 AI skills in one command
+# ST Skills — 84 AI skills in one command
 
 Russian-language skills for AI agents: a ready `SKILL.md` plus working offline Python 3.12 scripts.
 No API keys, no secrets, no paid external services.
 
 ## What's inside
 
-**83 skills** in 9 packs:
+**84 skills** in 9 packs:
 
 | Блок | Навыков | Цена | Для кого |
 |---|---|---|---|
@@ -15,7 +15,7 @@ No API keys, no secrets, no paid external services.
 | **Данные и аналитика** (`data`) | 12 | входит в Pro | 12 навыков |
 | **Финансы и расчёты** (`finance`) | 5 | входит в Pro | 5 навыков |
 | **Операции и планирование** (`ops`) | 6 | входит в Pro | 6 навыков |
-| **Инфраструктура агента** (`agent-infra`) | 10 | входит в Pro | 10 навыков |
+| **Инфраструктура агента** (`agent-infra`) | 11 | входит в Pro | 11 навыков |
 | **Контент и документы** (`content`) | 14 | входит в Pro | 14 навыков |
 | **Безопасность и риск** (`risk`) | 7 | входит в Pro | 7 навыков |
 
@@ -26,19 +26,19 @@ Full roster below and in `skills.json`.
 All skills at once:
 
 ```bash
-npx -y @szhmi/st-skills@0.11.0
+npx -y @szhmi/st-skills@0.12.0
 ```
 
 One pack (documents, for example):
 
 ```bash
-npx -y @szhmi/st-skills@0.11.0 pack docs
+npx -y @szhmi/st-skills@0.12.0 pack docs
 ```
 
 A single skill:
 
 ```bash
-npx -y @szhmi/st-skills@0.11.0 add docx-writer
+npx -y @szhmi/st-skills@0.12.0 add docx-writer
 ```
 
 Via the repository (Claude Code / Codex / Cursor):
@@ -54,9 +54,9 @@ npx -y skills add Stason1985/st-skills
 | Claude Code | `/plugin marketplace add Stason1985/st-skills`, then `/plugin install st-skills` |
 | Cursor | `npx -y skills add Stason1985/st-skills` — skills land in `~/.cursor/skills` |
 | Codex CLI / Gemini CLI / OpenCode | `npx -y skills add Stason1985/st-skills` |
-| MCP agents | `https://st-skills-mcp.spru.run/mcp/<skill>/mcp` — 83 servers, HTTP streamable |
+| MCP agents | `https://st-skills-mcp.spru.run/mcp/<skill>/mcp` — 84 servers, HTTP streamable |
 | skills.sh | `npx -y skills add Stason1985/st-skills` — the index reads the same format |
-| npm | `npx -y @szhmi/st-skills@0.11.0` |
+| npm | `npx -y @szhmi/st-skills@0.12.0` |
 | ClawHub / OpenClaw | `clawhub install @Stason1985/st-<skill>` — every skill is published as `st-<slug>` |
 | Any Agent Skills protocol client | `https://st-skills.ru/.well-known/agent-skills/index.json` |
 
@@ -66,15 +66,15 @@ npx -y skills add Stason1985/st-skills
 
 | Command | What it does |
 |---|---|
-| `npx -y @szhmi/st-skills@0.11.0` | install all 83 skills |
-| `npx -y @szhmi/st-skills@0.11.0 list` | catalogue with packs and prices |
-| `npx -y @szhmi/st-skills@0.11.0 packs` | the nine packs with contents and prices |
-| `npx -y @szhmi/st-skills@0.11.0 pack <id>` | install a pack (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
-| `npx -y @szhmi/st-skills@0.11.0 add <name>` | install one skill |
-| `npx -y @szhmi/st-skills@0.11.0 verify` | check what is installed |
+| `npx -y @szhmi/st-skills@0.12.0` | install all 84 skills |
+| `npx -y @szhmi/st-skills@0.12.0 list` | catalogue with packs and prices |
+| `npx -y @szhmi/st-skills@0.12.0 packs` | the nine packs with contents and prices |
+| `npx -y @szhmi/st-skills@0.12.0 pack <id>` | install a pack (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
+| `npx -y @szhmi/st-skills@0.12.0 add <name>` | install one skill |
+| `npx -y @szhmi/st-skills@0.12.0 verify` | check what is installed |
 
 Target directories: `~/.agents/skills/` and `~/.claude/skills/` (when `~/.claude` exists).
-Custom path: `npx -y @szhmi/st-skills@0.11.0 --dir ./skills`.
+Custom path: `npx -y @szhmi/st-skills@0.12.0 --dir ./skills`.
 
 ## Repository layout
 
@@ -94,16 +94,16 @@ Install from the repository:
 npx -y skills add Stason1985/st-skills
 ```
 
-Or the whole set in one command via npm: `npx -y @szhmi/st-skills@0.11.0`.
+Or the whole set in one command via npm: `npx -y @szhmi/st-skills@0.12.0`.
 
 ## Prices
 
 - **Free Starter Pack** — **0 RUB**, forever, no registration: 10 skills plus the "SEO audit in 4 steps" recipe.
-- **Pro Pack** — **19,900 RUB** one-time: 83 skills, recipes, eval reports, updates. One payment, no subscription.
+- **Pro Pack** — **19,900 RUB** one-time: 84 skills, recipes, eval reports, updates. One payment, no subscription.
 - **Lifetime** — **19,900 RUB** once: the same, forever.
 - **Team** — **4,900 RUB/month**: private registry and support. Opens once external MCP calls exist.
 
-No per-skill purchases: 83 separate payments kill conversion. Prices are pinned in `catalog.json`, `packs.json` and `skills.json`.
+No per-skill purchases: 84 separate payments kill conversion. Prices are pinned in `catalog.json`, `packs.json` and `skills.json`.
 
 ## Skill roster
 
@@ -111,6 +111,7 @@ No per-skill purchases: 83 separate payments kill conversion. Prices are pinned 
 |---|---|---|---|
 | `api-client-generator` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
 | `code-redundancy-auditor` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
+| `dev-workflow-planner` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
 | `ffmpeg-recipe` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
 | `json-schema-generator` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
 | `llm-model-router` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
@@ -203,8 +204,8 @@ paths, file contents, user input, IP addresses or keys are transmitted.
 Disable it:
 
 ```bash
-npx -y @szhmi/st-skills@0.11.0 --no-telemetry
-ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.11.0
+npx -y @szhmi/st-skills@0.12.0 --no-telemetry
+ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.12.0
 ```
 
 `off` and `false` are accepted too. The `--telemetry` flag is kept for

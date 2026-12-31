@@ -233,9 +233,9 @@
       "id": "agent-infra",
       "title": "Инфраструктура агента",
       "what": "MCP, роутеры, тесты, API и видео",
-      "who": "10 навыков",
+      "who": "11 навыков",
       "packNpm": "@szhmi/pack-agent-infra",
-      "count": 10,
+      "count": 11,
       "priceRub": 0,
       "priceNote": "входит в Pro Pack",
       "skills": [
@@ -244,6 +244,9 @@
         },
         {
           "name": "code-redundancy-auditor"
+        },
+        {
+          "name": "dev-workflow-planner"
         },
         {
           "name": "ffmpeg-recipe"
@@ -361,7 +364,7 @@
   ],
   "pricing": {
     "note": "Тариф вместо отдельных покупок навыков: один платёж — один ключ. Категории не продаются по отдельности.",
-    "fullCollectionNote": "Полная коллекция: 83 навыков и 1 рецептов одним установщиком",
+    "fullCollectionNote": "Полная коллекция: 84 навыков и 1 рецептов одним установщиком",
     "tiers": [
       {
         "id": "free",
@@ -413,6 +416,7 @@
           "deliverability",
           "demand-trends",
           "design-audit",
+          "dev-workflow-planner",
           "document-extractor",
           "docx-writer",
           "expense-categorizer",
@@ -509,6 +513,7 @@
           "deliverability",
           "demand-trends",
           "design-audit",
+          "dev-workflow-planner",
           "document-extractor",
           "docx-writer",
           "expense-categorizer",
@@ -601,6 +606,7 @@
           "deliverability",
           "demand-trends",
           "design-audit",
+          "dev-workflow-planner",
           "document-extractor",
           "docx-writer",
           "expense-categorizer",

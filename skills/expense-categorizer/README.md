@@ -73,7 +73,7 @@ python3 scripts/expense_categorize.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.11.0
+# npm-пакет @szhmi/st-skills@0.12.0
 npx -y skills add Stason1985/st-skills --skill expense-categorizer -a claude-code
 ```
 

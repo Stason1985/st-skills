@@ -70,7 +70,7 @@ python3 scripts/minimal_code.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.11.0
+# npm-пакет @szhmi/st-skills@0.12.0
 npx -y skills add Stason1985/st-skills --skill code-redundancy-auditor -a claude-code
 ```
 

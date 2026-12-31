@@ -71,6 +71,7 @@
       "json-schema-generator",
       "code-redundancy-auditor",
       "test-case-generator",
+      "dev-workflow-planner",
       "semver-check",
       "video-studio",
       "ffmpeg-recipe",

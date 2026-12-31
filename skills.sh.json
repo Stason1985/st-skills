@@ -61,6 +61,7 @@
       "skills": [
         "api-client-generator",
         "code-redundancy-auditor",
+        "dev-workflow-planner",
         "ffmpeg-recipe",
         "json-schema-generator",
         "llm-model-router",

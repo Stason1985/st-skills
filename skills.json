@@ -1,6 +1,6 @@
 {
   "version": "0.3.0",
-  "count": 83,
+  "count": 84,
   "skills": [
     {
       "name": "a11y-audit",
@@ -479,6 +479,28 @@
       "permissions": {
         "network": false,
         "read_only": true,
+        "secrets": "none",
+        "filesystem": "read-only",
+        "dry_run": true
+      },
+      "bundled": false,
+      "published": false
+    },
+    {
+      "name": "dev-workflow-planner",
+      "npm": "@szhmi/st-skills",
+      "repo": "Stason1985/st-skills",
+      "skillsAdd": "npx -y skills add Stason1985/st-skills --skill dev-workflow-planner",
+      "mcp": "https://st-skills-mcp.spru.run/mcp/dev-workflow-planner/mcp",
+      "landing": "https://st-skills.ru/skills/dev-workflow-planner/",
+      "block": "agent-infra",
+      "free": false,
+      "access": "pro",
+      "status": "beta",
+      "evalScore": 100,
+      "permissions": {
+        "network": false,
+        "read_only": false,
         "secrets": "none",
         "filesystem": "read-only",
         "dry_run": true
