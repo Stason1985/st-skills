@@ -76,7 +76,7 @@ python3 scripts/market_report.py --demo
 ## Установка
 
 ```bash
-# npm-пакет @szhmi/st-skills@0.15.1
+# npm-пакет @szhmi/st-skills@0.16.0
 npx -y skills add Stason1985/st-skills --skill market-research-report -a claude-code
 ```
 
