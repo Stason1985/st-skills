@@ -1,6 +1,6 @@
 {
   "name": "@szhmi/st-skills",
-  "version": "0.18.0",
+  "version": "0.19.0",
   "description": "84 deterministic offline S.T. skills + 1 recipe (SEO-аудит за 4 шага): golden eval 84/85, no network, no API keys, Python 3.12 stdlib only",
   "license": "MIT",
   "keywords": [
