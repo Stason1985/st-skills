@@ -2,10 +2,6 @@
 name: budget-check
 description: "Сравнивает план и факт по бюджету из CSV: отклонения, итоги, перерасход. Keywords: бюджет, план-факт, csv, отчёт."
 license: MIT
-reward:
-  star: "+1 month of Pro"
-  review: "lifetime -50% (promo code 19950 RUB)"
-  case: "pro forever"
 
 ---
 
