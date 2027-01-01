@@ -25,7 +25,7 @@ python3 scripts/seo_audit_4.py --file page.html --out report.pdf
       "p0": 1,
       "p1": 1,
       "p2": 3,
-      "title": "Квартира 46,9 м2 в Ялте у моря — новостройка ЖК Крокус",
+      "title": "Квартира 46,9 м2 у моря — новостройка",
       "failed": [
         "[P0] Нет meta description — Добавить description со сниппетом и ключевым запросом",
         "[P2] Нет meta robots — Уточнить индексацию правилом robots meta",

@@ -272,14 +272,14 @@ DEMO_HTML = """<!DOCTYPE html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Квартира 46,9 м2 в Ялте у моря — новостройка ЖК Крокус</title>
+  <title>Квартира 46,9 м2 у моря — новостройка</title>
   <link rel="canonical" href="https://example.com/flat">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <h1>Квартира 46,9 м2 в Ялте у моря</h1>
-  <p>Цена квартиры известна. Ипотека подходит. Квартира в Ялте у моря — лучший вариант.
-  Цена квартиры 8 900 000 рублей. Квартира в Ялте у моря ипотека 8 процентов.</p>
+  <h1>Квартира 46,9 м2 у моря</h1>
+  <p>Цена квартиры известна. Ипотека подходит. Квартира у моря — лучший вариант.
+  Цена квартиры 8 900 000 рублей. Квартира у моря ипотека 8 процентов.</p>
   <img src="/plan.jpg" alt="Планировка квартиры" width="800" height="600" loading="lazy">
   <img src="/decor.jpg">
   <h3>Подбор по цене</h3>

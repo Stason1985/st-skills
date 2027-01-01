@@ -173,15 +173,15 @@ def render(res: dict) -> str:
 DEMO_HTML = """<!DOCTYPE html>
 <html lang="ru">
 <head>
-<title>Квартиры в Ялте у моря — купить новостройку</title>
-<meta name="description" content="Квартиры в Ялте у моря: новостройки и вторичка, цены от 4 млн рублей, ипотека 8 процентов, подбор объектов за один день.">
+<title>Квартиры у моря — купить новостройку</title>
+<meta name="description" content="Квартиры у моря: новостройки и вторичка, цены от 4 млн рублей, ипотека 8 процентов, подбор объектов за один день.">
 </head>
 <body>
-<h1>Квартиры в Ялте у моря</h1>
-<p>Квартиры в Ялте у моря: новостройки и вторичка. Цены от 4 млн рублей.
-Квартиры в Ялте у моря — самый ликвидный вариант в Крыму. Ипотека 8 процентов.</p>
+<h1>Квартиры у моря</h1>
+<p>Квартиры у моря: новостройки и вторичка. Цены от 4 млн рублей.
+Квартиры у моря — самый ликвидный вариант на побережье. Ипотека 8 процентов.</p>
 <h2>Районы у моря</h2>
-<p>В Ялте у моря много вариантов. Квартиры у моря дороже.</p>
+<p>У моря много вариантов. Квартиры у моря дороже.</p>
 </body>
 </html>
 """
@@ -200,18 +200,18 @@ def selftest() -> int:
 
     res = analyze(DEMO_HTML)
     terms = {t["term"] for t in res["terms"]}
-    check("заголовок извлечён", res["title"].startswith("Квартиры в Ялте"))
-    check("h1 извлечён", res["h1"].startswith("Квартиры в Ялте"))
-    check("description извлечён", "Ялте" in res["description"])
+    check("заголовок извлечён", res["title"].startswith("Квартиры у моря"))
+    check("h1 извлечён", res["h1"].startswith("Квартиры у моря"))
+    check("description извлечён", "Квартиры у моря" in res["description"])
     check("стоп-слова убраны", "квартиры" in terms and "это" not in terms)
     check("частота посчитана", any(t["count"] >= 3 for t in res["terms"]))
     check("вес в title больше", all(
-        next(t["weight"] for t in res["terms"] if t["term"] == "ялте") >
+        next(t["weight"] for t in res["terms"] if t["term"] == "моря") >
         next(t["weight"] for t in res["terms"] if t["term"] == "вариант")
         for _ in [0]))
     check("сочетания найдены", len(res["phrases"]) > 0)
     check("плотность считается", all("density" in t for t in res["terms"]))
-    check("перебор найден", "квартиры" in res["overuse"] or "ялте" in res["overuse"])
+    check("перебор найден", "квартиры" in res["overuse"] or "моря" in res["overuse"])
     check("совет по title непустой", isinstance(res["add_to_title"], list))
     check("markdown рендерится", "# Семантика страницы" in render(res))
     check("json-сериализуется", json.dumps(res, ensure_ascii=False) != "")

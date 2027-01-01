@@ -192,14 +192,14 @@ def render(res: dict) -> str:
 DEMO_HTML = """<!DOCTYPE html>
 <html>
 <head>
-<title>Купить квартиру в Ялте у моря — агентство недвижимости</title>
-<meta name="description" content="Квартиры в Ялте у моря: новостройки, вторичка, цены от 4 млн ₽, ипотека 8%. Подбор и показ за один день.">
+<title>Купить квартиру у моря — агентство недвижимости</title>
+<meta name="description" content="Квартиры у моря: новостройки, вторичка, цены от 4 млн ₽, ипотека 8%. Подбор и показ за один день.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="canonical" href="https://example.com/yalta/">
-<meta property="og:title" content="Квартиры в Ялте">
+<link rel="canonical" href="https://example.com/sea/">
+<meta property="og:title" content="Квартиры у моря">
 </head>
 <body>
-<h1>Квартиры в Ялте</h1>
+<h1>Квартиры у моря</h1>
 <h3>Подбор объектов</h3>
 <h2>Районы у моря</h2>
 <img src="a.jpg">
