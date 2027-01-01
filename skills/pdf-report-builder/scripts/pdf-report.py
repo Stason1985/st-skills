@@ -386,7 +386,7 @@ class PdfBuilder:
                     "/DescendantFonts [%d 0 R] /ToUnicode %d 0 R >>" % (cid_font, tounicode)).encode("latin-1"))
 
         title_hex = b"\xfe\xff" + title.encode("utf-16-be")
-        info = add(("<< /Title <%s> /Author (Spru) /Creator (pdf-report-builder-builder skill) >>"
+        info = add(("<< /Title <%s> /Author (ST Skills contributors) /Creator (pdf-report-builder skill) >>"
                     % title_hex.hex()).encode("latin-1"))
 
         page_ids = []

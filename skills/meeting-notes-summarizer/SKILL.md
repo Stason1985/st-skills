@@ -58,7 +58,7 @@ npm-пакеты не нужны.
 Инструменты: `extract_meeting`, `meeting_notes_markdown`, `transcribe_audio`,
 `meeting_notes_from_audio`.
 
-### 4. Общий MCP-эндпоинт Spru
+### 4. Общий MCP-эндпоинт
 
 `https://<общее-приложение>/mcp/meeting-notes-summarizer` — тот же набор инструментов
 по Streamable HTTP.

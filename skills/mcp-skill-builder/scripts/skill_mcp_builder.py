@@ -413,7 +413,7 @@ def package_json(name: str, desc: str, title: str) -> dict:
         "license": "MIT",
         "type": "module",
         "keywords": ["mcp", "agent-skills", "offline", "russian", name],
-        "author": "Spru <szhmi@pm.me>",
+        "author": "ST Skills contributors",
         "homepage": f"https://spru-skills-mcp.spru.run/mcp/{name}/mcp",
         "repository": {"type": "git", "url": f"git+https://github.com/Stason1985/{name}.git"},
         "files": ["skills/", "README.md", "README.en.md", "LICENSE", "INSTALL.md",
